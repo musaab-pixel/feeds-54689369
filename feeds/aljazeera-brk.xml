@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 29 Nov 2026 09:53:01 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 10:06:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[التحالف: ننفذ ردا عسكريا على استهداف المليشيا الحوثية الإرهابية المدنيين…]]></title>
+            <link>https://t.me/aljazeeraBrk/246905</link>
+            <guid isPermaLink="false">af10173c1dd9b89c4d1e36bb56895dc31cd25feb7998b1c3f167227d5817792e</guid>
+            <pubDate>Sun, 29 Nov 2026 10:00:02 GMT</pubDate>
+            <description><![CDATA[التحالف: ننفذ ردا عسكريا على استهداف المليشيا الحوثية الإرهابية المدنيين والأعيان المدنية]]></description>
+            <content:encoded><![CDATA[التحالف: ننفذ ردا عسكريا على استهداف المليشيا الحوثية الإرهابية المدنيين والأعيان المدنية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مستشارية الأمن القومي بالعراق: العبودي وعراقجي بحثا ملف الجماعات الإيرانية…]]></title>
             <link>https://t.me/aljazeeraBrk/246904</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 27 Nov 2026 15:08:03 GMT</pubDate>
             <description><![CDATA[مصدر في الإسعاف والطوارئ: مصابون في غارة من مسيرة إسرائيلية على مواصي رفح جنوبي قطاع غزة]]></description>
             <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ: مصابون في غارة من مسيرة إسرائيلية على مواصي رفح جنوبي قطاع غزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: غارة من مسيرة إسرائيلية على منطقة مواصي رفح جنوبي قطاع غزة]]></title>
-            <link>https://t.me/aljazeeraBrk/246658</link>
-            <guid isPermaLink="false">821fc517fccb07348cb03251c8677beddc582d8b5f8b72ccfc64304efa933d06</guid>
-            <pubDate>Fri, 27 Nov 2026 15:06:03 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: غارة من مسيرة إسرائيلية على منطقة مواصي رفح جنوبي قطاع غزة]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: غارة من مسيرة إسرائيلية على منطقة مواصي رفح جنوبي قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
