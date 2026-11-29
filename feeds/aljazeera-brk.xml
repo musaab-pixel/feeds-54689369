@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 29 Nov 2026 07:04:07 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 07:17:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الإسعاف والطوارئ: إصابة طفل برصاص قوات الاحتلال خارج مناطق سيطرتها في…]]></title>
+            <link>https://t.me/aljazeeraBrk/246892</link>
+            <guid isPermaLink="false">d552ca794d94a6d091b7473471bd7b246d76f221cbab47b15c3e3c10abab01fe</guid>
+            <pubDate>Sun, 29 Nov 2026 07:06:02 GMT</pubDate>
+            <description><![CDATA[مصدر في الإسعاف والطوارئ: إصابة طفل برصاص قوات الاحتلال خارج مناطق سيطرتها في خان يونس جنوبي قطاع غزة]]></description>
+            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ: إصابة طفل برصاص قوات الاحتلال خارج مناطق سيطرتها في خان يونس جنوبي قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[شبكة الإعلام العراقي عن هيئة النزاهة: قرار بسجن مدير شعبة النفط في نينوى 7…]]></title>
             <link>https://t.me/aljazeeraBrk/246891</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 27 Nov 2026 14:17:02 GMT</pubDate>
             <description><![CDATA[الحكومة البريطانية: أوقفنا خدمات بوزارة العمل عبر الإنترنت احترازيا بعد اكتشاف حادثة أثرت على أنظمتنا]]></description>
             <content:encoded><![CDATA[الحكومة البريطانية: أوقفنا خدمات بوزارة العمل عبر الإنترنت احترازيا بعد اكتشاف حادثة أثرت على أنظمتنا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الحكومة البريطانية: انقطاع مؤقت لبعض الخدمات الإلكترونية التابعة لوزارة العمل…]]></title>
-            <link>https://t.me/aljazeeraBrk/246645</link>
-            <guid isPermaLink="false">437c265d5e82fc497bd9d7840ec140a600bd49b51fcfdb80d30f296cbda4b81a</guid>
-            <pubDate>Fri, 27 Nov 2026 14:16:02 GMT</pubDate>
-            <description><![CDATA[الحكومة البريطانية: انقطاع مؤقت لبعض الخدمات الإلكترونية التابعة لوزارة العمل والمعاشات]]></description>
-            <content:encoded><![CDATA[الحكومة البريطانية: انقطاع مؤقت لبعض الخدمات الإلكترونية التابعة لوزارة العمل والمعاشات]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
