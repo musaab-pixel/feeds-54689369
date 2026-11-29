@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 29 Nov 2026 04:29:40 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 04:42:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش الإيراني: إصابة شخصين وفقدان ثالث في هجوم بمسيرة أمريكية على قارب صيد…]]></title>
+            <link>https://t.me/aljazeeraBrk/246881</link>
+            <guid isPermaLink="false">c954c1677c02fe25454504c2111ebc049ff1ff9435ed0aebe338fbfcc7729198</guid>
+            <pubDate>Sun, 29 Nov 2026 04:39:02 GMT</pubDate>
+            <description><![CDATA[الجيش الإيراني: إصابة شخصين وفقدان ثالث في هجوم بمسيرة أمريكية على قارب صيد قبالة سيريك جنوبي البلاد فجر اليوم]]></description>
+            <content:encoded><![CDATA[الجيش الإيراني: إصابة شخصين وفقدان ثالث في هجوم بمسيرة أمريكية على قارب صيد قبالة سيريك جنوبي البلاد فجر اليوم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مسؤول حكومي أفغاني للجزيرة: ارتفاع عدد ضحايا تفجير المدرسة بولاية كونر إلى 22…]]></title>
             <link>https://t.me/aljazeeraBrk/246880</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 27 Nov 2026 12:26:02 GMT</pubDate>
             <description><![CDATA[الأمين العام لمجلس التعاون: اعتداء مليشيا الحوثي الإرهابية على مصفاة جازان تصعيد خطير على المجتمع الدولي وقفه]]></description>
             <content:encoded><![CDATA[الأمين العام لمجلس التعاون: اعتداء مليشيا الحوثي الإرهابية على مصفاة جازان تصعيد خطير على المجتمع الدولي وقفه]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حماس: ندعو المجتمع الدولي للتحرك الفوري لحماية مستشفيات غزة وضمان إمدادها…]]></title>
-            <link>https://t.me/aljazeeraBrk/246634</link>
-            <guid isPermaLink="false">ecb2d66c725c9bff0569d735cc1cd039c40834a4db2ddbbfdbb6f665db9adb2a</guid>
-            <pubDate>Fri, 27 Nov 2026 12:00:03 GMT</pubDate>
-            <description><![CDATA[حماس: ندعو المجتمع الدولي للتحرك الفوري لحماية مستشفيات غزة وضمان إمدادها بالاحتياجات الطبية]]></description>
-            <content:encoded><![CDATA[حماس: ندعو المجتمع الدولي للتحرك الفوري لحماية مستشفيات غزة وضمان إمدادها بالاحتياجات الطبية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
