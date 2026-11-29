@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 29 Nov 2026 02:59:21 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 03:12:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[فوكس نيوز: سيناتور جمهوري دعا لجلسات استماع في الكونغرس بشأن توغل طائرات مسيرة…]]></title>
+            <link>https://t.me/aljazeeraBrk/246878</link>
+            <guid isPermaLink="false">74dd0bbbea08e14b9d3760de1b208eeefce55c9cdd7717d4265943b6b212324d</guid>
+            <pubDate>Sun, 29 Nov 2026 03:00:02 GMT</pubDate>
+            <description><![CDATA[فوكس نيوز: سيناتور جمهوري دعا لجلسات استماع في الكونغرس بشأن توغل طائرات مسيرة فوق قواعد تضم قوات أمريكية]]></description>
+            <content:encoded><![CDATA[فوكس نيوز: سيناتور جمهوري دعا لجلسات استماع في الكونغرس بشأن توغل طائرات مسيرة فوق قواعد تضم قوات أمريكية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[فوكس نيوز عن القوات الجوية الأمريكية: نعمل بشكل وثيق للغاية مع بريطانيا لضمان…]]></title>
             <link>https://t.me/aljazeeraBrk/246877</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 27 Nov 2026 11:59:02 GMT</pubDate>
             <description><![CDATA[حماس: لا قيمة لأي اتفاق ما دامت آلة القتل والحصار الإسرائيلية تواصل عملها دون رادع]]></description>
             <content:encoded><![CDATA[حماس: لا قيمة لأي اتفاق ما دامت آلة القتل والحصار الإسرائيلية تواصل عملها دون رادع]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حماس: استمرار القتل والحصار والتجويع واستهداف المؤسسات المدنية يؤكد إصرار…]]></title>
-            <link>https://t.me/aljazeeraBrk/246631</link>
-            <guid isPermaLink="false">a118617454ad3d769a161b66a016cba8c2dfecaf98a5232fa6c6953b9128ec80</guid>
-            <pubDate>Fri, 27 Nov 2026 11:58:03 GMT</pubDate>
-            <description><![CDATA[حماس: استمرار القتل والحصار والتجويع واستهداف المؤسسات المدنية يؤكد إصرار الاحتلال على مواصلة عدوانه]]></description>
-            <content:encoded><![CDATA[حماس: استمرار القتل والحصار والتجويع واستهداف المؤسسات المدنية يؤكد إصرار الاحتلال على مواصلة عدوانه]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
