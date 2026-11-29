@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "3adc7f1c84fc9d1e18efd1c8f755524030e0dce4d2c65298580303bce7a7579d",
+            "content_html": "وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارات جوية على مديرية بني الحارث في صنعاء",
+            "url": "https://t.me/aljazeeraBrk/246874",
+            "title": "وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارات جوية على مديرية بني الحارث…",
+            "summary": "وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارات جوية على مديرية بني الحارث في صنعاء",
+            "date_modified": "2026-11-29T01:30:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "48bc62fbabbfd4c81a1ce38c86eb52641df1acbf8edbd9be52f57877ba82fe53",
             "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QRkRuZERsUVBLQVZrWV85SnJrVGZteWV5b0g5RTFGUnJCbFdmWUdObXdzN3R4WGFnUjdNVHZzWHVDaUV4d1hYakxkNXdsUWcwREcwemZ3NA?oc=5\" target=\"_blank\">اليرموك بعد الحرب.. هل تعود الحياة إلى مخيم الذاكرة؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">المركز الفلسطيني للإعلام</font>",
             "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QRkRuZERsUVBLQVZrWV85SnJrVGZteWV5b0g5RTFGUnJCbFdmWUdObXdzN3R4WGFnUjdNVHZzWHVDaUV4d1hYakxkNXdsUWcwREcwemZ3NA?oc=5",
@@ -1622,17 +1633,6 @@
             "date_modified": "2026-11-28T08:27:34.000Z",
             "author": {
                 "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "8a5ad847ca704bf6da101dadb011cb4f8c30ecac52da12baae6a446912c9ebf2",
-            "content_html": "الدفاع المدني السعودي: زوال الخطر من منطقة جازان",
-            "url": "https://t.me/aljazeeraBrk/246755",
-            "title": "الدفاع المدني السعودي: زوال الخطر من منطقة جازان",
-            "summary": "الدفاع المدني السعودي: زوال الخطر من منطقة جازان",
-            "date_modified": "2026-11-28T08:22:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
             }
         }
     ]
