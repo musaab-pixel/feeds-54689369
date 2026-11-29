@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "48bc62fbabbfd4c81a1ce38c86eb52641df1acbf8edbd9be52f57877ba82fe53",
+            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QRkRuZERsUVBLQVZrWV85SnJrVGZteWV5b0g5RTFGUnJCbFdmWUdObXdzN3R4WGFnUjdNVHZzWHVDaUV4d1hYakxkNXdsUWcwREcwemZ3NA?oc=5\" target=\"_blank\">اليرموك بعد الحرب.. هل تعود الحياة إلى مخيم الذاكرة؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">المركز الفلسطيني للإعلام</font>",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QRkRuZERsUVBLQVZrWV85SnJrVGZteWV5b0g5RTFGUnJCbFdmWUdObXdzN3R4WGFnUjdNVHZzWHVDaUV4d1hYakxkNXdsUWcwREcwemZ3NA?oc=5",
+            "title": "اليرموك بعد الحرب.. هل تعود الحياة إلى مخيم الذاكرة؟ - المركز الفلسطيني للإعلام",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QRkRuZERsUVBLQVZrWV85SnJrVGZteWV5b0g5RTFGUnJCbFdmWUdObXdzN3R4WGFnUjdNVHZzWHVDaUV4d1hYakxkNXdsUWcwREcwemZ3NA?oc=5\" target=\"_blank\">اليرموك بعد الحرب.. هل تعود الحياة إلى مخيم الذاكرة؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">المركز الفلسطيني للإعلام</font>",
+            "date_modified": "2026-11-29T01:16:00.000Z",
+            "author": {
+                "name": "المركز الفلسطيني للإعلام"
+            }
+        },
+        {
             "id": "4da7138224392179e15cc0a63aa6fb032ab989d15b866bdc1f794de4e5c89cd7",
             "content_html": "المتحدث باسم التحالف: اعتراض وتدمير صاروخ باليستي أطلقته المليشيا الحوثية الإرهابية باتجاه الرياض",
             "url": "https://t.me/aljazeeraBrk/246873",
@@ -1620,17 +1631,6 @@
             "title": "الدفاع المدني السعودي: زوال الخطر من منطقة جازان",
             "summary": "الدفاع المدني السعودي: زوال الخطر من منطقة جازان",
             "date_modified": "2026-11-28T08:22:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "05f6667bb7c1b1adf9612af49b07e166106f08c39f263e38f79c0c94469fb9bd",
-            "content_html": "الدفاع المدني السعودي: إطلاق إنذار مبكر في منطقة جازان للتحذير من خطر محتمل",
-            "url": "https://t.me/aljazeeraBrk/246754",
-            "title": "الدفاع المدني السعودي: إطلاق إنذار مبكر في منطقة جازان للتحذير من خطر محتمل",
-            "summary": "الدفاع المدني السعودي: إطلاق إنذار مبكر في منطقة جازان للتحذير من خطر محتمل",
-            "date_modified": "2026-11-28T08:18:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
             }

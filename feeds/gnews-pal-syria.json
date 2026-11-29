@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"أخبار جوجل — اللاجئون الفلسطينيون في سوريا (Google News)\" (type: googlenews)",
     "items": [
         {
+            "id": "48bc62fbabbfd4c81a1ce38c86eb52641df1acbf8edbd9be52f57877ba82fe53",
+            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QRkRuZERsUVBLQVZrWV85SnJrVGZteWV5b0g5RTFGUnJCbFdmWUdObXdzN3R4WGFnUjdNVHZzWHVDaUV4d1hYakxkNXdsUWcwREcwemZ3NA?oc=5\" target=\"_blank\">اليرموك بعد الحرب.. هل تعود الحياة إلى مخيم الذاكرة؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">المركز الفلسطيني للإعلام</font>",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QRkRuZERsUVBLQVZrWV85SnJrVGZteWV5b0g5RTFGUnJCbFdmWUdObXdzN3R4WGFnUjdNVHZzWHVDaUV4d1hYakxkNXdsUWcwREcwemZ3NA?oc=5",
+            "title": "اليرموك بعد الحرب.. هل تعود الحياة إلى مخيم الذاكرة؟ - المركز الفلسطيني للإعلام",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QRkRuZERsUVBLQVZrWV85SnJrVGZteWV5b0g5RTFGUnJCbFdmWUdObXdzN3R4WGFnUjdNVHZzWHVDaUV4d1hYakxkNXdsUWcwREcwemZ3NA?oc=5\" target=\"_blank\">اليرموك بعد الحرب.. هل تعود الحياة إلى مخيم الذاكرة؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">المركز الفلسطيني للإعلام</font>",
+            "date_modified": "2026-11-29T01:16:00.000Z",
+            "author": {
+                "name": "المركز الفلسطيني للإعلام"
+            }
+        },
+        {
             "id": "27ca98fe8ed2f61018b022af09b4e39b8faa472ab57827a784ab24fbc706a400",
             "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE4ySFlSVFhEWWwwVzRwWlhUekxzVHVRWGRndzd2VFhscXU0MzRDUmt1SV8xRFNlMHIwZkxLVTByeXQtbENyZ2RBbC1CNGZkRDV1Y2w4?oc=5\" target=\"_blank\">الاتحاد من أجل المتوسط يؤكد دعمه إعادة إعمار سوريا وتهيئة عودة اللاجئين</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">شبكة تواصل الإخبارية</font>",
             "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4ySFlSVFhEWWwwVzRwWlhUekxzVHVRWGRndzd2VFhscXU0MzRDUmt1SV8xRFNlMHIwZkxLVTByeXQtbENyZ2RBbC1CNGZkRDV1Y2w4?oc=5",
@@ -2191,17 +2202,6 @@
             "date_modified": "2026-07-28T07:00:00.000Z",
             "author": {
                 "name": "تطبيق نبض"
-            }
-        },
-        {
-            "id": "20fb207c431ad75afaf0a2447111c4fa1892527d4bc2209083ebfcb80c5d53be",
-            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMisgRBVV95cUxQVVFLeWZJcGVWYzIwMFJvQVBpSHlhMHIxd0QwWmdwdXhDSjBhSDNpcko0c1VMTGhWdjRraEN1Y0J6S0RIRUdDejhkSFhwY2FfaVRGRFl2OTA4bXMzdlNGMWhTYU5zakEyZmNydzJjSmxPaERKM0I5NkNuQjJxLU1yOGNwSGc5UFFUTy1PS1BEM1JkMkZvcGJMM1dpVmlJRVRTTzR0cWhrYzIxLTJrZEw1TVl2b1NUNVVsSWxtZGp6ejlFV1l4S0RiZEtYMWVyZHREMEowT005TEdRekU5X3Y4dFF5aEpvaVlhQW83NW5PUWdfMGZXbzRqc3plMWhGbmkwRkQzT1ZPZjJ6Njg3RTYySTB6OFVqV0pUX3RvbExfUVZlMUVYdkN5VklVNU5ib3VBM1VqN0QxMUt4ZVdRNWJsVzNXd1pLU3JPSEZtZnhoalF1TmN5aFdBcDA0TE9JS0pZOERtOGZpYWJMSVZyMkhERVdyNHFMenoyTHR2ZHZxSGhSeDBLdzYxLUVZa0FIb0FpV29seG9vTGZGME9JbTNWYlROUGwwMU95QTN1YVJkRkRvM0R1bUNBbU9lOGNxMlA3bWhQM3plZVpBUTIzUDJjNWJKdEg4ckJWZVVTQ3Mzc21SdlVsUEhURmlRMXJSaHdTQlZub19QZW53STRnM2tYQlNkdkFGcFBwcVl4S3ppb2NrcERLQ29fdkpPVGdnMDlubVNoQ1ZiRjdBUXhJbzlvMUtB?oc=5\" target=\"_blank\">مدير شؤون \"أونروا\" الجديد في سوريا يزور منشآت الوكالة في مخيم السيدة زينب</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
-            "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxQVVFLeWZJcGVWYzIwMFJvQVBpSHlhMHIxd0QwWmdwdXhDSjBhSDNpcko0c1VMTGhWdjRraEN1Y0J6S0RIRUdDejhkSFhwY2FfaVRGRFl2OTA4bXMzdlNGMWhTYU5zakEyZmNydzJjSmxPaERKM0I5NkNuQjJxLU1yOGNwSGc5UFFUTy1PS1BEM1JkMkZvcGJMM1dpVmlJRVRTTzR0cWhrYzIxLTJrZEw1TVl2b1NUNVVsSWxtZGp6ejlFV1l4S0RiZEtYMWVyZHREMEowT005TEdRekU5X3Y4dFF5aEpvaVlhQW83NW5PUWdfMGZXbzRqc3plMWhGbmkwRkQzT1ZPZjJ6Njg3RTYySTB6OFVqV0pUX3RvbExfUVZlMUVYdkN5VklVNU5ib3VBM1VqN0QxMUt4ZVdRNWJsVzNXd1pLU3JPSEZtZnhoalF1TmN5aFdBcDA0TE9JS0pZOERtOGZpYWJMSVZyMkhERVdyNHFMenoyTHR2ZHZxSGhSeDBLdzYxLUVZa0FIb0FpV29seG9vTGZGME9JbTNWYlROUGwwMU95QTN1YVJkRkRvM0R1bUNBbU9lOGNxMlA3bWhQM3plZVpBUTIzUDJjNWJKdEg4ckJWZVVTQ3Mzc21SdlVsUEhURmlRMXJSaHdTQlZub19QZW53STRnM2tYQlNkdkFGcFBwcVl4S3ppb2NrcERLQ29fdkpPVGdnMDlubVNoQ1ZiRjdBUXhJbzlvMUtB?oc=5",
-            "title": "مدير شؤون \"أونروا\" الجديد في سوريا يزور منشآت الوكالة في مخيم السيدة زينب - بوابة اللاجئين الفلسطينيين",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgRBVV95cUxQVVFLeWZJcGVWYzIwMFJvQVBpSHlhMHIxd0QwWmdwdXhDSjBhSDNpcko0c1VMTGhWdjRraEN1Y0J6S0RIRUdDejhkSFhwY2FfaVRGRFl2OTA4bXMzdlNGMWhTYU5zakEyZmNydzJjSmxPaERKM0I5NkNuQjJxLU1yOGNwSGc5UFFUTy1PS1BEM1JkMkZvcGJMM1dpVmlJRVRTTzR0cWhrYzIxLTJrZEw1TVl2b1NUNVVsSWxtZGp6ejlFV1l4S0RiZEtYMWVyZHREMEowT005TEdRekU5X3Y4dFF5aEpvaVlhQW83NW5PUWdfMGZXbzRqc3plMWhGbmkwRkQzT1ZPZjJ6Njg3RTYySTB6OFVqV0pUX3RvbExfUVZlMUVYdkN5VklVNU5ib3VBM1VqN0QxMUt4ZVdRNWJsVzNXd1pLU3JPSEZtZnhoalF1TmN5aFdBcDA0TE9JS0pZOERtOGZpYWJMSVZyMkhERVdyNHFMenoyTHR2ZHZxSGhSeDBLdzYxLUVZa0FIb0FpV29seG9vTGZGME9JbTNWYlROUGwwMU95QTN1YVJkRkRvM0R1bUNBbU9lOGNxMlA3bWhQM3plZVpBUTIzUDJjNWJKdEg4ckJWZVVTQ3Mzc21SdlVsUEhURmlRMXJSaHdTQlZub19QZW53STRnM2tYQlNkdkFGcFBwcVl4S3ppb2NrcERLQ29fdkpPVGdnMDlubVNoQ1ZiRjdBUXhJbzlvMUtB?oc=5\" target=\"_blank\">مدير شؤون \"أونروا\" الجديد في سوريا يزور منشآت الوكالة في مخيم السيدة زينب</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
-            "date_modified": "2026-07-27T15:09:00.000Z",
-            "author": {
-                "name": "بوابة اللاجئين الفلسطينيين"
             }
         }
     ]
