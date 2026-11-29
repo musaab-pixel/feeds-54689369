@@ -5,6 +5,40 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "c674bf7a1470485a4cf81fd260a6d0c6e58a4ababfab9f81cc7a4db2660c2504",
+            "content_html": "الهلال الأحمر الفلسطيني: مصابان إثر اعتداء مستوطنين عليهما في عرب الرشايدة قرب بيت لحم جنوبي الضفة",
+            "url": "https://t.me/aljazeeraBrk/246911",
+            "title": "الهلال الأحمر الفلسطيني: مصابان إثر اعتداء مستوطنين عليهما في عرب الرشايدة قرب…",
+            "summary": "الهلال الأحمر الفلسطيني: مصابان إثر اعتداء مستوطنين عليهما في عرب الرشايدة قرب بيت لحم جنوبي الضفة",
+            "date_modified": "2026-11-29T10:24:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
+            "id": "4a6005d240a9fac52175d6d7b23b9e90013a45946f4b5ad5b9ad77acad2b450c",
+            "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">وزارة المالية تنفي صحة معلومات متداولة بشأن الرواتب وموازنة 2026 والقروض السعودية<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
+            "url": "https://t.me/HalabTodayTV/143371",
+            "title": "وزارة المالية تنفي صحة معلومات متداولة بشأن الرواتب وموازنة 2026 والقروض…",
+            "summary": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">وزارة المالية تنفي صحة معلومات متداولة بشأن الرواتب وموازنة 2026 والقروض السعودية<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
+            "image": "https://cdn4.telesco.pe/file/YrtER0ExiLggWHwBuriKSgkkMu0wIl1aRCQWV3zm9OnPJIpPIDttNZNZkiZcYPgaK16eJq8bFmlYYlmK9t0iYI3UF0SDQVCDtTfPG8XxwdsOB1M1Y2NGeym_Ez_jVChLib8Zzine_lc8ewoIquVaPqB6RDN76MqVohYqPfNEM1RlaAxIlrgCiFq-M6CKHWbS-piPUbbS_Ms_gYUrUeC35CEUS6hx2ITmK-5R3wFf1oOENdA8hyL_J5kPgjw8VDbvFnX9P9hCRCpPRnqZu9pe5Bpq38SPc_3K1TgNJij_-B_RYSvcezIwNZ-OBbp0nfAibFtKBXIIe669Pe9MzyI7Mg.jpg",
+            "date_modified": "2026-11-29T10:23:45.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
+            "id": "bbbb416f22e31a49d5c3c0f868046632977ae93039134b982ed7c8504b13c288",
+            "content_html": "مصدر في الإسعاف والطوارئ: مصابون في غارة من مسيرة إسرائيلية استهدفت شمال غربي مدينة غزة",
+            "url": "https://t.me/aljazeeraBrk/246910",
+            "title": "مصدر في الإسعاف والطوارئ: مصابون في غارة من مسيرة إسرائيلية استهدفت شمال غربي…",
+            "summary": "مصدر في الإسعاف والطوارئ: مصابون في غارة من مسيرة إسرائيلية استهدفت شمال غربي مدينة غزة",
+            "date_modified": "2026-11-29T10:22:03.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "8513746bdb15e7b4687f2aa8b0d87d9f3f985ebb1ea32793c589bc91e5e7f32a",
             "content_html": "بحرية الحرس الثوري: نحذر مالكي السفن وشركات النقل بأن وعود الجيش الأمريكي لا تشكل ضمانا لعبور آمن بمضيق هرمز",
             "url": "https://t.me/aljazeeraBrk/246909",
@@ -1593,39 +1627,6 @@
             "date_modified": "2026-11-28T13:53:15.000Z",
             "author": {
                 "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "e29c3d9efa059a5ed5ad21a51530f7677522352bea1d41a6f9f37ab4c8fe7ee6",
-            "content_html": "مراسلة الجزيرة: إصابة فلسطيني برصاص مستوطنين في قرية دير جرير شرق رام الله",
-            "url": "https://t.me/aljazeeraBrk/246797",
-            "title": "مراسلة الجزيرة: إصابة فلسطيني برصاص مستوطنين في قرية دير جرير شرق رام الله",
-            "summary": "مراسلة الجزيرة: إصابة فلسطيني برصاص مستوطنين في قرية دير جرير شرق رام الله",
-            "date_modified": "2026-11-28T13:51:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "07e0c17280b885b9cd03afd5fb96ab4497e464a28fd78f75e863fe5a6ea7013f",
-            "content_html": "مراسل الجزيرة : إصابة فلسطيني برصاص مستوطنين في قرية التوانة بمسافر يطا جنوب الخليل",
-            "url": "https://t.me/aljazeeraBrk/246796",
-            "title": "مراسل الجزيرة : إصابة فلسطيني برصاص مستوطنين في قرية التوانة بمسافر يطا جنوب…",
-            "summary": "مراسل الجزيرة : إصابة فلسطيني برصاص مستوطنين في قرية التوانة بمسافر يطا جنوب الخليل",
-            "date_modified": "2026-11-28T13:42:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "d952b34036e59c5fa47013b35813c8d385c7c337290c3f8d5ba50a3660cdc9a8",
-            "content_html": "مراسلة الجزيرة: مستوطنون يطلقون الرصاص الحي خلال هجومهم على أطراف قرية دير جرير شرق رام الله بالضفة",
-            "url": "https://t.me/aljazeeraBrk/246795",
-            "title": "مراسلة الجزيرة: مستوطنون يطلقون الرصاص الحي خلال هجومهم على أطراف قرية دير جرير…",
-            "summary": "مراسلة الجزيرة: مستوطنون يطلقون الرصاص الحي خلال هجومهم على أطراف قرية دير جرير شرق رام الله بالضفة",
-            "date_modified": "2026-11-28T13:39:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
             }
         }
     ]
