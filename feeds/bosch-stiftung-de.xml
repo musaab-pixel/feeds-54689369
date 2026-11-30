@@ -4,7 +4,7 @@
         <title>bosch-stiftung.de</title>
         <link>https://www.bosch-stiftung.de/rss.xml</link>
         <description>RSS Factory feed "bosch-stiftung.de" (type: native)</description>
-        <lastBuildDate>Fri, 27 Nov 2026 14:31:17 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 08:42:20 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -58,6 +58,23 @@
 </span>
 ]]></content:encoded>
             <author>Claudia Hagen</author>
+        </item>
+        <item>
+            <title><![CDATA[Gesundheitsdaten: MEDI:CUS sorgt für eine gemeinsame digitale Infrastruktur]]></title>
+            <link>https://bosch-stiftung.de/story/gesundheitsdaten-medicus-sorgt-fuer-eine-gemeinsame-digitale-infrastruktur</link>
+            <guid isPermaLink="false">94e39257e88c3ab4eb086f8f6c09edd084935f2324f7497b2a18bc88c4fba4ee</guid>
+            <pubDate>Fri, 13 Nov 2026 09:00:35 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Gesundheitsdaten: MEDI:CUS sorgt für eine gemeinsame digitale Infrastruktur </span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>palasthotel</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-11-13T10:00:35+01:00" title="Freitag, 13 November 2026 - 10:00" class="datetime">Fr. 13 Nov 2026 - 10:00</time>
+</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Gesundheitsdaten: MEDI:CUS sorgt für eine gemeinsame digitale Infrastruktur </span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>palasthotel</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-11-13T10:00:35+01:00" title="Freitag, 13 November 2026 - 10:00" class="datetime">Fr. 13 Nov 2026 - 10:00</time>
+</span>
+]]></content:encoded>
+            <author>palasthotel</author>
         </item>
         <item>
             <title><![CDATA[Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Zukunftsperspektiven und Netzwerke]]></title>
