@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 30 Nov 2026 13:33:51 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 13:57:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مجمع ناصر الطبي: 9 مصابين بينهم طفلان بنيران قوات الاحتلال خارج مناطق سيطرتها…]]></title>
+            <link>https://t.me/aljazeeraBrk/247070</link>
+            <guid isPermaLink="false">203e3575043107bf7e01580c965f11a0593b7cfa6a046b534a2c4eea27ee665e</guid>
+            <pubDate>Mon, 30 Nov 2026 13:46:02 GMT</pubDate>
+            <description><![CDATA[مجمع ناصر الطبي: 9 مصابين بينهم طفلان بنيران قوات الاحتلال خارج مناطق سيطرتها وسط مدينة خان يونس]]></description>
+            <content:encoded><![CDATA[مجمع ناصر الطبي: 9 مصابين بينهم طفلان بنيران قوات الاحتلال خارج مناطق سيطرتها وسط مدينة خان يونس]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[برنامج الأغذية العالمي: نقص التمويل أجبرنا مؤخرا على قطع المساعدات عن حوالي 900…]]></title>
             <link>https://t.me/aljazeeraBrk/247069</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 28 Nov 2026 23:46:02 GMT</pubDate>
             <description><![CDATA[التحالف: دمرنا منصة إطلاق صواريخ باليستية في صعدة استخدمتها المليشيا الحوثية الإرهابية في الاعتداء على جازان]]></description>
             <content:encoded><![CDATA[التحالف: دمرنا منصة إطلاق صواريخ باليستية في صعدة استخدمتها المليشيا الحوثية الإرهابية في الاعتداء على جازان]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المتحدث باسم التحالف: اعتراض صاروخين باليستيين أطلقتهما المليشيا الحوثية…]]></title>
-            <link>https://t.me/aljazeeraBrk/246870</link>
-            <guid isPermaLink="false">1f121108867642006bc48e97576d0d30a688e99d2334048de9fa3a004dca990d</guid>
-            <pubDate>Sat, 28 Nov 2026 23:32:02 GMT</pubDate>
-            <description><![CDATA[المتحدث باسم التحالف: اعتراض صاروخين باليستيين أطلقتهما المليشيا الحوثية الإرهابية باتجاه المنطقة الشرقية]]></description>
-            <content:encoded><![CDATA[المتحدث باسم التحالف: اعتراض صاروخين باليستيين أطلقتهما المليشيا الحوثية الإرهابية باتجاه المنطقة الشرقية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
