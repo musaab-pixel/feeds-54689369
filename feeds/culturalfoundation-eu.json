@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"culturalfoundation.eu\" (type: native)",
     "items": [
         {
+            "id": "7b47b8d3ca734b82976418ddecd4cb6232280860f2195cb5d85889f077936378",
+            "content_html": "<p>The post <a href=\"https://culturalfoundation.eu/stories/future-nostalgia-europes-unfinished-song-in-the-netherlands/\">Future Nostalgia: Europe’s Unfinished Song in the Netherlands</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
+            "url": "https://culturalfoundation.eu/stories/future-nostalgia-europes-unfinished-song-in-the-netherlands/",
+            "title": "Future Nostalgia: Europe’s Unfinished Song in the Netherlands",
+            "summary": "<p>The post <a href=\"https://culturalfoundation.eu/stories/future-nostalgia-europes-unfinished-song-in-the-netherlands/\">Future Nostalgia: Europe’s Unfinished Song in the Netherlands</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
+            "date_modified": "2026-11-30T11:06:32.000Z",
+            "author": {
+                "name": "friso"
+            }
+        },
+        {
             "id": "57c10bc83b45ca3d8b2dfddcd2e7bfa6ccc35a21252334b075d0c8ece622bacb",
             "content_html": "<p>The post <a href=\"https://culturalfoundation.eu/stories/deedsnotwords_cdeustatement/\">&#8216;Deeds, not words!&#8217;, a joint statement by the Cultural Deal for Europe partners</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
             "url": "https://culturalfoundation.eu/stories/deedsnotwords_cdeustatement/",
