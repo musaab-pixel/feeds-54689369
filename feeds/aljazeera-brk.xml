@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 30 Nov 2026 16:37:15 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 16:49:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[المتحدث باسم الخارجية الإيرانية: قبل الخوض في الملف النووي يجب التوصل إلى اتفاق…]]></title>
+            <link>https://t.me/aljazeeraBrk/247100</link>
+            <guid isPermaLink="false">d1ff179f3ace9697e973701a3391a6df36af3c8f282394e2ae9dd3309206a080</guid>
+            <pubDate>Mon, 30 Nov 2026 16:44:02 GMT</pubDate>
+            <description><![CDATA[المتحدث باسم الخارجية الإيرانية: قبل الخوض في الملف النووي يجب التوصل إلى اتفاق بشأن وقف الحرب ورفع الحصار]]></description>
+            <content:encoded><![CDATA[المتحدث باسم الخارجية الإيرانية: قبل الخوض في الملف النووي يجب التوصل إلى اتفاق بشأن وقف الحرب ورفع الحصار]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[المتحدث باسم الخارجية الأوكرانية للجزيرة: نرفض التلميحات الإيرانية بشأن تورط…]]></title>
             <link>https://t.me/aljazeeraBrk/247099</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 29 Nov 2026 09:21:02 GMT</pubDate>
             <description><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارات على ميناء رأس عيسى في محافظة الحديدة]]></description>
             <content:encoded><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارات على ميناء رأس عيسى في محافظة الحديدة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مكتب إعلام الأسرى: 9400 أسير وأسيرة في سجون الاحتلال يتعرضون للتعذيب والتجويع…]]></title>
-            <link>https://t.me/aljazeeraBrk/246899</link>
-            <guid isPermaLink="false">d5711cfc3b078432f6d36c3350b41ef44030c764b1cf6fdba615fa2cc337fab2</guid>
-            <pubDate>Sun, 29 Nov 2026 09:13:02 GMT</pubDate>
-            <description><![CDATA[مكتب إعلام الأسرى: 9400 أسير وأسيرة في سجون الاحتلال يتعرضون للتعذيب والتجويع والإهمال الطبي وسط صمت دولي]]></description>
-            <content:encoded><![CDATA[مكتب إعلام الأسرى: 9400 أسير وأسيرة في سجون الاحتلال يتعرضون للتعذيب والتجويع والإهمال الطبي وسط صمت دولي]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
