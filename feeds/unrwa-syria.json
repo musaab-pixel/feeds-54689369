@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"الأونروا في سوريا (Google News)\" (type: googlenews)",
     "items": [
         {
+            "id": "464c081f93cf6a38b14b03c02511874b1c6d5e89514bb02cb3774e4f5876d9bd",
+            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMi7wNBVV95cUxOSWlaQnE5Z0ZCdFZjR0RzUkJ4VkQ4VjVZYXl0TzJLcVl4LUMtWUJsRmh4Z1d6WHVvZUpCZ2hhdk1RS3JOaU9Rc0tMQ2tpSGpBM3ZPVHF1SVQ4SGt6QU5nNS1Id2RtOVdQYWFLNmxvUm5yM2d6ZTJkdk9QQjMxZE8tUlFTV0U3c2V4X20wT2V1ZzkzZ2NhcWFZajFjWGZJUExCOGZ6VWhkTW9yaFl5b3FuMlJRSGI0SjhBdDh4Um5ieFMwNmREZ2hDb1VCREt2bTI5bE1DUnlRUUNlc0ROb0I3LWFPS2tTZTBGOGxNUk9fcExobElhclBxS2M2SmhrcEl1bVByeTRoTkN3NnZCZWdybTB2UUtWVWZ1MlFXNGJ3Y05HSktyM0RfUzhzWFYtb255Tl9iRXZfYW5ReHIteE5vejF0OHEyc0J6M1FLTlkxY2JyRFh0WjQxajVITVRxOUtyQlE5MDZveHctNGVWSlRabmRkM0xfMFZlQjBTa0piOTc5NlpjSW13YnQ5VnJLWGlrX25YWFdncW40bHBqcEpvUF9TRWRodjN2MjB2VEZTeUd6Q1J4Q0t6bFlfdkhvUy1vQ1lkSlMzN2JWR2NVS2FUcXp0WWx4QkgtNENEZjZPLTVDbmJKYjRrOVNzdDBDcTQ?oc=5\" target=\"_blank\">وقفتان في دمشق ومخيم خان الشيح دفاعاً عن ولاية \"أونروا\" وخدماتها</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
+            "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOSWlaQnE5Z0ZCdFZjR0RzUkJ4VkQ4VjVZYXl0TzJLcVl4LUMtWUJsRmh4Z1d6WHVvZUpCZ2hhdk1RS3JOaU9Rc0tMQ2tpSGpBM3ZPVHF1SVQ4SGt6QU5nNS1Id2RtOVdQYWFLNmxvUm5yM2d6ZTJkdk9QQjMxZE8tUlFTV0U3c2V4X20wT2V1ZzkzZ2NhcWFZajFjWGZJUExCOGZ6VWhkTW9yaFl5b3FuMlJRSGI0SjhBdDh4Um5ieFMwNmREZ2hDb1VCREt2bTI5bE1DUnlRUUNlc0ROb0I3LWFPS2tTZTBGOGxNUk9fcExobElhclBxS2M2SmhrcEl1bVByeTRoTkN3NnZCZWdybTB2UUtWVWZ1MlFXNGJ3Y05HSktyM0RfUzhzWFYtb255Tl9iRXZfYW5ReHIteE5vejF0OHEyc0J6M1FLTlkxY2JyRFh0WjQxajVITVRxOUtyQlE5MDZveHctNGVWSlRabmRkM0xfMFZlQjBTa0piOTc5NlpjSW13YnQ5VnJLWGlrX25YWFdncW40bHBqcEpvUF9TRWRodjN2MjB2VEZTeUd6Q1J4Q0t6bFlfdkhvUy1vQ1lkSlMzN2JWR2NVS2FUcXp0WWx4QkgtNENEZjZPLTVDbmJKYjRrOVNzdDBDcTQ?oc=5",
+            "title": "وقفتان في دمشق ومخيم خان الشيح دفاعاً عن ولاية \"أونروا\" وخدماتها - بوابة اللاجئين الفلسطينيين",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wNBVV95cUxOSWlaQnE5Z0ZCdFZjR0RzUkJ4VkQ4VjVZYXl0TzJLcVl4LUMtWUJsRmh4Z1d6WHVvZUpCZ2hhdk1RS3JOaU9Rc0tMQ2tpSGpBM3ZPVHF1SVQ4SGt6QU5nNS1Id2RtOVdQYWFLNmxvUm5yM2d6ZTJkdk9QQjMxZE8tUlFTV0U3c2V4X20wT2V1ZzkzZ2NhcWFZajFjWGZJUExCOGZ6VWhkTW9yaFl5b3FuMlJRSGI0SjhBdDh4Um5ieFMwNmREZ2hDb1VCREt2bTI5bE1DUnlRUUNlc0ROb0I3LWFPS2tTZTBGOGxNUk9fcExobElhclBxS2M2SmhrcEl1bVByeTRoTkN3NnZCZWdybTB2UUtWVWZ1MlFXNGJ3Y05HSktyM0RfUzhzWFYtb255Tl9iRXZfYW5ReHIteE5vejF0OHEyc0J6M1FLTlkxY2JyRFh0WjQxajVITVRxOUtyQlE5MDZveHctNGVWSlRabmRkM0xfMFZlQjBTa0piOTc5NlpjSW13YnQ5VnJLWGlrX25YWFdncW40bHBqcEpvUF9TRWRodjN2MjB2VEZTeUd6Q1J4Q0t6bFlfdkhvUy1vQ1lkSlMzN2JWR2NVS2FUcXp0WWx4QkgtNENEZjZPLTVDbmJKYjRrOVNzdDBDcTQ?oc=5\" target=\"_blank\">وقفتان في دمشق ومخيم خان الشيح دفاعاً عن ولاية \"أونروا\" وخدماتها</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
+            "date_modified": "2026-11-30T09:13:00.000Z",
+            "author": {
+                "name": "بوابة اللاجئين الفلسطينيين"
+            }
+        },
+        {
             "id": "7601965acb8a3ec0a02d8376726ccd55528342ac2207c80e583069bb077b3872",
             "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxPXzQtWjlJSEIwUlBhamxwbE9BMVN1WnM3WHJoamtodDFpMU5vaXlJZmtQQkpJY3J4OHM0cmo2VDlaZEQ5d0FMa0lHLXVldWdGQ0hwSkl5ZVg5ZllKZTlOR1FueWFnR1NWUE1rdmRjb3otUDkyUEJmdVR1NlBxbGc4RU55X3VDUHNhZ2kwN2RSSk5WU3AybzdiTUlxR2Z6N3cwNGtOTDhWSWZuSnE0Y2tKVHFacHdkTm1VcGs2VERZMDIyQTVid2c4Sm9LVXBRZ2FDS2x1dTgxMlBkdkNzdGJyX05vVUZzalYyNUk3Z3NPOVJ0dUhBeUZpNzNoaDVzcXVPYmVFcFVJTG0yc19GQm04QjZMYTg2cDVSZHdJU2drYXFjOVRyRW5DM2sxWU9MV055Q2RKUXpnRU1rQQ?oc=5\" target=\"_blank\">\"أونروا\" تعلن صرف مساعدات نقدية جديدة لفلسطينيي سوريا في لبنان</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">وكالة سوا الإخبارية</font>",
             "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPXzQtWjlJSEIwUlBhamxwbE9BMVN1WnM3WHJoamtodDFpMU5vaXlJZmtQQkpJY3J4OHM0cmo2VDlaZEQ5d0FMa0lHLXVldWdGQ0hwSkl5ZVg5ZllKZTlOR1FueWFnR1NWUE1rdmRjb3otUDkyUEJmdVR1NlBxbGc4RU55X3VDUHNhZ2kwN2RSSk5WU3AybzdiTUlxR2Z6N3cwNGtOTDhWSWZuSnE0Y2tKVHFacHdkTm1VcGs2VERZMDIyQTVid2c4Sm9LVXBRZ2FDS2x1dTgxMlBkdkNzdGJyX05vVUZzalYyNUk3Z3NPOVJ0dUhBeUZpNzNoaDVzcXVPYmVFcFVJTG0yc19GQm04QjZMYTg2cDVSZHdJU2drYXFjOVRyRW5DM2sxWU9MV055Q2RKUXpnRU1rQQ?oc=5",
@@ -2191,17 +2202,6 @@
             "date_modified": "2026-04-14T07:00:00.000Z",
             "author": {
                 "name": "بوابة اللاجئين الفلسطينيين"
-            }
-        },
-        {
-            "id": "ce436889d8da402580fb4d9a4914c83636ba739929a1535d5c22c2385d8c72b7",
-            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE85eG84OFk5Z2dEMEVZOTBvVlJ6bHFMc2xvd3pfTjV2dTNfU19SWmFQYllRX0EyNmZBSUpTRFNSa2NiLWNZQzcwcmdhb0VrQVE1dEwySDFVRnNNSFN6c09zeUtKSEM?oc=5\" target=\"_blank\">الاستجابة لحالات الطوارئ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNRWA</font>",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85eG84OFk5Z2dEMEVZOTBvVlJ6bHFMc2xvd3pfTjV2dTNfU19SWmFQYllRX0EyNmZBSUpTRFNSa2NiLWNZQzcwcmdhb0VrQVE1dEwySDFVRnNNSFN6c09zeUtKSEM?oc=5",
-            "title": "الاستجابة لحالات الطوارئ - UNRWA",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE85eG84OFk5Z2dEMEVZOTBvVlJ6bHFMc2xvd3pfTjV2dTNfU19SWmFQYllRX0EyNmZBSUpTRFNSa2NiLWNZQzcwcmdhb0VrQVE1dEwySDFVRnNNSFN6c09zeUtKSEM?oc=5\" target=\"_blank\">الاستجابة لحالات الطوارئ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNRWA</font>",
-            "date_modified": "2026-04-14T07:00:00.000Z",
-            "author": {
-                "name": "UNRWA"
             }
         }
     ]
