@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "485a86e0df68907d601de301da79abe073e2889f127c3da2125d8e460cf0184e",
+            "content_html": "المتحدث العسكري باسم أنصار الله الحوثيين: استهدفنا محطة للغاز في مدينة خميس مشيط جنوبي السعودية",
+            "url": "https://t.me/aljazeeraBrk/247115",
+            "title": "المتحدث العسكري باسم أنصار الله الحوثيين: استهدفنا محطة للغاز في مدينة خميس…",
+            "summary": "المتحدث العسكري باسم أنصار الله الحوثيين: استهدفنا محطة للغاز في مدينة خميس مشيط جنوبي السعودية",
+            "date_modified": "2026-11-30T20:16:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "c74f85cc0808f4b5863627db63e775b6a83783a336983949a5e9acdfc1cd2b78",
             "content_html": "التحالف: تعرض محطة الغاز الأهلية بخميس مشيط لمحاولة استهداف بمسيرة أطلقتها الميليشيا الحوثية الإرهابية",
             "url": "https://t.me/aljazeeraBrk/247114",
@@ -1614,17 +1625,6 @@
             "date_modified": "2026-11-30T05:56:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "c8bd9c1d6181b117ca1aff57bc3d024e40e10148ee1b680a24ce70d4bbfc5fd1",
-            "content_html": "كلية الطب البشري بجامعة حلب تحصل على شهادة الاعتماد وضمان الجودة وفق معايير الاتحاد العالمي للتعليم الطبي (WFME)<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/143389",
-            "title": "كلية الطب البشري بجامعة حلب تحصل على شهادة الاعتماد وضمان الجودة وفق معايير…",
-            "summary": "كلية الطب البشري بجامعة حلب تحصل على شهادة الاعتماد وضمان الجودة وفق معايير الاتحاد العالمي للتعليم الطبي (WFME)<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "date_modified": "2026-11-30T05:48:19.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
             }
         }
     ]
