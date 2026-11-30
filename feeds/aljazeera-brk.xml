@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 30 Nov 2026 12:11:33 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 12:46:52 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مجمع ناصر الطبي: إصابة فلسطيني بنيران قوات الاحتلال وسط مدينة خان يونس]]></title>
+            <link>https://t.me/aljazeeraBrk/247065</link>
+            <guid isPermaLink="false">c11d7ecb905a3dc151874153b0c0d8667e06535f2f6e987039c029cc0ae4a392</guid>
+            <pubDate>Mon, 30 Nov 2026 12:42:02 GMT</pubDate>
+            <description><![CDATA[مجمع ناصر الطبي: إصابة فلسطيني بنيران قوات الاحتلال وسط مدينة خان يونس]]></description>
+            <content:encoded><![CDATA[مجمع ناصر الطبي: إصابة فلسطيني بنيران قوات الاحتلال وسط مدينة خان يونس]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[ديوان نتنياهو: التقارير بشأن مضمون المحادثة التي جرت بين نتنياهو وآيزنكوت حول…]]></title>
             <link>https://t.me/aljazeeraBrk/247064</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 28 Nov 2026 22:24:01 GMT</pubDate>
             <description><![CDATA[الدفاع المدني السعودي: زوال الخطر عن محافظتي بقيق والإحساء]]></description>
             <content:encoded><![CDATA[الدفاع المدني السعودي: زوال الخطر عن محافظتي بقيق والإحساء]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الدفاع المدني السعودي: إطلاق إنذار مبكر للتحذير من خطر في محافظة بقيق ومحافظة…]]></title>
-            <link>https://t.me/aljazeeraBrk/246865</link>
-            <guid isPermaLink="false">b46c0f20e21ec8efa04cc17b24bcbdcf40bcde4c8d295181f31970496d1cdcf9</guid>
-            <pubDate>Sat, 28 Nov 2026 22:17:03 GMT</pubDate>
-            <description><![CDATA[الدفاع المدني السعودي: إطلاق إنذار مبكر للتحذير من خطر في محافظة بقيق ومحافظة الإحساء]]></description>
-            <content:encoded><![CDATA[الدفاع المدني السعودي: إطلاق إنذار مبكر للتحذير من خطر في محافظة بقيق ومحافظة الإحساء]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
