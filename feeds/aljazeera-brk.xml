@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 30 Nov 2026 10:23:27 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 10:36:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وكالة الأنباء العراقية: اللجنة الحكومية توصي بتحقيق بشأن تدقيق مسارات خطوط…]]></title>
+            <link>https://t.me/aljazeeraBrk/247046</link>
+            <guid isPermaLink="false">499eba00104af0a81b05a8065c99142bacecebec9a26974f272325792f2fd5f7</guid>
+            <pubDate>Mon, 30 Nov 2026 10:25:02 GMT</pubDate>
+            <description><![CDATA[وكالة الأنباء العراقية: اللجنة الحكومية توصي بتحقيق بشأن تدقيق مسارات خطوط الأنابيب من الحقول الشمالية]]></description>
+            <content:encoded><![CDATA[وكالة الأنباء العراقية: اللجنة الحكومية توصي بتحقيق بشأن تدقيق مسارات خطوط الأنابيب من الحقول الشمالية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزارة الصحة بغزة: نطالب منظمة الصحة والمؤسسات الدولية بالتحرك لضمان استمرار…]]></title>
             <link>https://t.me/aljazeeraBrk/247045</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 28 Nov 2026 18:22:03 GMT</pubDate>
             <description><![CDATA[زيلنسكي للجزيرة: وقف القتال عند خطوط التماس الحالية تنازل كبير من جانبنا]]></description>
             <content:encoded><![CDATA[زيلنسكي للجزيرة: وقف القتال عند خطوط التماس الحالية تنازل كبير من جانبنا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[زيلنسكي للجزيرة: إنهاء الحرب بانسحاب أوكرانيا من أراضيها سيكون خطأ كبيرا بما في…]]></title>
-            <link>https://t.me/aljazeeraBrk/246846</link>
-            <guid isPermaLink="false">b133109848251e7560d5ba649ab6dbe5a3230c638b47d5d7c6a4077f10551850</guid>
-            <pubDate>Sat, 28 Nov 2026 18:21:03 GMT</pubDate>
-            <description><![CDATA[زيلنسكي للجزيرة: إنهاء الحرب بانسحاب أوكرانيا من أراضيها سيكون خطأ كبيرا بما في ذلك للولايات المتحدة]]></description>
-            <content:encoded><![CDATA[زيلنسكي للجزيرة: إنهاء الحرب بانسحاب أوكرانيا من أراضيها سيكون خطأ كبيرا بما في ذلك للولايات المتحدة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
