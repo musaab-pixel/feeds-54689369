@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"الأونروا في سوريا (Google News)\" (type: googlenews)",
     "items": [
         {
+            "id": "3cb35525d3b51f564514b52013d04b3c8ce08ec0621633f16d5b30c9e1522639",
+            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0dmgycDJkXzNqS2M3bjFENFl1SjVQWTMzSEhvUXZ0dm5tcVE0ZnF1ZUxMcjd6Z2NMR1RxZHlLNC01OW5hSjNGY3g4U1N1TW8wZjBKX003MA?oc=5\" target=\"_blank\">وقفتان بدمشق وخان الشيح دفاعًا عن الأونروا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">المركز الفلسطيني للإعلام</font>",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0dmgycDJkXzNqS2M3bjFENFl1SjVQWTMzSEhvUXZ0dm5tcVE0ZnF1ZUxMcjd6Z2NMR1RxZHlLNC01OW5hSjNGY3g4U1N1TW8wZjBKX003MA?oc=5",
+            "title": "وقفتان بدمشق وخان الشيح دفاعًا عن الأونروا - المركز الفلسطيني للإعلام",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0dmgycDJkXzNqS2M3bjFENFl1SjVQWTMzSEhvUXZ0dm5tcVE0ZnF1ZUxMcjd6Z2NMR1RxZHlLNC01OW5hSjNGY3g4U1N1TW8wZjBKX003MA?oc=5\" target=\"_blank\">وقفتان بدمشق وخان الشيح دفاعًا عن الأونروا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">المركز الفلسطيني للإعلام</font>",
+            "date_modified": "2026-11-30T10:13:15.000Z",
+            "author": {
+                "name": "المركز الفلسطيني للإعلام"
+            }
+        },
+        {
             "id": "464c081f93cf6a38b14b03c02511874b1c6d5e89514bb02cb3774e4f5876d9bd",
             "content_html": "<a href=\"https://news.google.com/rss/articles/CBMi7wNBVV95cUxOSWlaQnE5Z0ZCdFZjR0RzUkJ4VkQ4VjVZYXl0TzJLcVl4LUMtWUJsRmh4Z1d6WHVvZUpCZ2hhdk1RS3JOaU9Rc0tMQ2tpSGpBM3ZPVHF1SVQ4SGt6QU5nNS1Id2RtOVdQYWFLNmxvUm5yM2d6ZTJkdk9QQjMxZE8tUlFTV0U3c2V4X20wT2V1ZzkzZ2NhcWFZajFjWGZJUExCOGZ6VWhkTW9yaFl5b3FuMlJRSGI0SjhBdDh4Um5ieFMwNmREZ2hDb1VCREt2bTI5bE1DUnlRUUNlc0ROb0I3LWFPS2tTZTBGOGxNUk9fcExobElhclBxS2M2SmhrcEl1bVByeTRoTkN3NnZCZWdybTB2UUtWVWZ1MlFXNGJ3Y05HSktyM0RfUzhzWFYtb255Tl9iRXZfYW5ReHIteE5vejF0OHEyc0J6M1FLTlkxY2JyRFh0WjQxajVITVRxOUtyQlE5MDZveHctNGVWSlRabmRkM0xfMFZlQjBTa0piOTc5NlpjSW13YnQ5VnJLWGlrX25YWFdncW40bHBqcEpvUF9TRWRodjN2MjB2VEZTeUd6Q1J4Q0t6bFlfdkhvUy1vQ1lkSlMzN2JWR2NVS2FUcXp0WWx4QkgtNENEZjZPLTVDbmJKYjRrOVNzdDBDcTQ?oc=5\" target=\"_blank\">وقفتان في دمشق ومخيم خان الشيح دفاعاً عن ولاية \"أونروا\" وخدماتها</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
             "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOSWlaQnE5Z0ZCdFZjR0RzUkJ4VkQ4VjVZYXl0TzJLcVl4LUMtWUJsRmh4Z1d6WHVvZUpCZ2hhdk1RS3JOaU9Rc0tMQ2tpSGpBM3ZPVHF1SVQ4SGt6QU5nNS1Id2RtOVdQYWFLNmxvUm5yM2d6ZTJkdk9QQjMxZE8tUlFTV0U3c2V4X20wT2V1ZzkzZ2NhcWFZajFjWGZJUExCOGZ6VWhkTW9yaFl5b3FuMlJRSGI0SjhBdDh4Um5ieFMwNmREZ2hDb1VCREt2bTI5bE1DUnlRUUNlc0ROb0I3LWFPS2tTZTBGOGxNUk9fcExobElhclBxS2M2SmhrcEl1bVByeTRoTkN3NnZCZWdybTB2UUtWVWZ1MlFXNGJ3Y05HSktyM0RfUzhzWFYtb255Tl9iRXZfYW5ReHIteE5vejF0OHEyc0J6M1FLTlkxY2JyRFh0WjQxajVITVRxOUtyQlE5MDZveHctNGVWSlRabmRkM0xfMFZlQjBTa0piOTc5NlpjSW13YnQ5VnJLWGlrX25YWFdncW40bHBqcEpvUF9TRWRodjN2MjB2VEZTeUd6Q1J4Q0t6bFlfdkhvUy1vQ1lkSlMzN2JWR2NVS2FUcXp0WWx4QkgtNENEZjZPLTVDbmJKYjRrOVNzdDBDcTQ?oc=5",
@@ -2191,17 +2202,6 @@
             "date_modified": "2026-04-14T07:00:00.000Z",
             "author": {
                 "name": "UNRWA"
-            }
-        },
-        {
-            "id": "e10baa5e765f441af93ded51b62b2828cc5ab13dbd3a9451a4137d6407cbaf0c",
-            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMi9gNBVV95cUxNWXUtb2VsWi0tZGE4STRVbkJBNlpSczJDX0l0a0g4RTN2UFdxdG5CaWNweTlUMXVab0FYUGtFaFpLX2d6VFdiR1RuYWhJeGx2ZjNKZVp0VFlpQ1A4b1BhY2ZFbTNNS2kxTlVWOGZqdi1LbXlYUWl5bno1NDdWcXpYcWh0TFd1Z25nS2tud3c3TkJab1lFa2NNZnFrV2p2WnZqdTdyU3c3Umxob1QzSUc1NTlGSDMwdGxPcG9pSklSd3hjX0x2YlI3R1hhYjNQbGo3MWZoQmx3SzZKTWQ1WlRTc3JjakxhdjZoRThsRG5kUGNjeU1IVVA0WFcyNVZ4akZvZ0RwcGVpcVBDS1pPczFDdnhySWlJUG11VnNQVTVGb3Y1VzdvNS1aOTRzREhhXzJKVzBWZG96VEFCeE9jZWdlUjkwQTE3REFpSDZ1OTRXZ3M5NmxEa1JuU1o3QjVja3FSamFRcHBEZXV6bXlBS0pMRkpwcVhXbEswVFp6YmxEMlFNS19oUGFONGd5MS1NQ3JuMEJfOTdIX1N0NjdRYndZRFQyXzdWdGxMX0Fic24xTC1SUm8yQjZtOTNUamlGV3R2cXIzTTg2ZzZUUDQybVZVWjVxckNLVndxbEgwZEU3NDhWcEo2RXdFdHFjUUpqZUFvd3hOQVZB?oc=5\" target=\"_blank\">استعدادات لجولة جديدة من الاحتجاجات ضد سياسات \"أونروا\" في سوريا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
-            "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNWXUtb2VsWi0tZGE4STRVbkJBNlpSczJDX0l0a0g4RTN2UFdxdG5CaWNweTlUMXVab0FYUGtFaFpLX2d6VFdiR1RuYWhJeGx2ZjNKZVp0VFlpQ1A4b1BhY2ZFbTNNS2kxTlVWOGZqdi1LbXlYUWl5bno1NDdWcXpYcWh0TFd1Z25nS2tud3c3TkJab1lFa2NNZnFrV2p2WnZqdTdyU3c3Umxob1QzSUc1NTlGSDMwdGxPcG9pSklSd3hjX0x2YlI3R1hhYjNQbGo3MWZoQmx3SzZKTWQ1WlRTc3JjakxhdjZoRThsRG5kUGNjeU1IVVA0WFcyNVZ4akZvZ0RwcGVpcVBDS1pPczFDdnhySWlJUG11VnNQVTVGb3Y1VzdvNS1aOTRzREhhXzJKVzBWZG96VEFCeE9jZWdlUjkwQTE3REFpSDZ1OTRXZ3M5NmxEa1JuU1o3QjVja3FSamFRcHBEZXV6bXlBS0pMRkpwcVhXbEswVFp6YmxEMlFNS19oUGFONGd5MS1NQ3JuMEJfOTdIX1N0NjdRYndZRFQyXzdWdGxMX0Fic24xTC1SUm8yQjZtOTNUamlGV3R2cXIzTTg2ZzZUUDQybVZVWjVxckNLVndxbEgwZEU3NDhWcEo2RXdFdHFjUUpqZUFvd3hOQVZB?oc=5",
-            "title": "استعدادات لجولة جديدة من الاحتجاجات ضد سياسات \"أونروا\" في سوريا - بوابة اللاجئين الفلسطينيين",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gNBVV95cUxNWXUtb2VsWi0tZGE4STRVbkJBNlpSczJDX0l0a0g4RTN2UFdxdG5CaWNweTlUMXVab0FYUGtFaFpLX2d6VFdiR1RuYWhJeGx2ZjNKZVp0VFlpQ1A4b1BhY2ZFbTNNS2kxTlVWOGZqdi1LbXlYUWl5bno1NDdWcXpYcWh0TFd1Z25nS2tud3c3TkJab1lFa2NNZnFrV2p2WnZqdTdyU3c3Umxob1QzSUc1NTlGSDMwdGxPcG9pSklSd3hjX0x2YlI3R1hhYjNQbGo3MWZoQmx3SzZKTWQ1WlRTc3JjakxhdjZoRThsRG5kUGNjeU1IVVA0WFcyNVZ4akZvZ0RwcGVpcVBDS1pPczFDdnhySWlJUG11VnNQVTVGb3Y1VzdvNS1aOTRzREhhXzJKVzBWZG96VEFCeE9jZWdlUjkwQTE3REFpSDZ1OTRXZ3M5NmxEa1JuU1o3QjVja3FSamFRcHBEZXV6bXlBS0pMRkpwcVhXbEswVFp6YmxEMlFNS19oUGFONGd5MS1NQ3JuMEJfOTdIX1N0NjdRYndZRFQyXzdWdGxMX0Fic24xTC1SUm8yQjZtOTNUamlGV3R2cXIzTTg2ZzZUUDQybVZVWjVxckNLVndxbEgwZEU3NDhWcEo2RXdFdHFjUUpqZUFvd3hOQVZB?oc=5\" target=\"_blank\">استعدادات لجولة جديدة من الاحتجاجات ضد سياسات \"أونروا\" في سوريا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
-            "date_modified": "2026-04-14T07:00:00.000Z",
-            "author": {
-                "name": "بوابة اللاجئين الفلسطينيين"
             }
         }
     ]
