@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 01 Dec 2026 20:10:19 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 20:22:52 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الحوار الوطني العراقي: اتفاق على تسوية 3 قضايا من 4 قضايا خلافية بين الحكومة…]]></title>
+            <link>https://t.me/aljazeeraBrk/247308</link>
+            <guid isPermaLink="false">593ae2459941262ba3a750b662d173475250832f5af2b29024327530cc86dfda</guid>
+            <pubDate>Tue, 01 Dec 2026 20:10:02 GMT</pubDate>
+            <description><![CDATA[الحوار الوطني العراقي: اتفاق على تسوية 3 قضايا من 4 قضايا خلافية بين الحكومة الاتحادية وحكومة إقليم كردستان]]></description>
+            <content:encoded><![CDATA[الحوار الوطني العراقي: اتفاق على تسوية 3 قضايا من 4 قضايا خلافية بين الحكومة الاتحادية وحكومة إقليم كردستان]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الخارجية القطرية: رئيس الوزراء وزير الخارجية أكد لنواف سلام موقف قطر الداعم…]]></title>
             <link>https://t.me/aljazeeraBrk/247306</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 30 Nov 2026 10:09:02 GMT</pubDate>
             <description><![CDATA[الهلال الأحمر الفلسطيني: إصابة 3 فلسطينيين في مواجهات مع الاحتلال في بلدة سيلة الظهر قضاء جنين شمالي الضفة]]></description>
             <content:encoded><![CDATA[الهلال الأحمر الفلسطيني: إصابة 3 فلسطينيين في مواجهات مع الاحتلال في بلدة سيلة الظهر قضاء جنين شمالي الضفة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارات جوية على مديرية الصفراء…]]></title>
-            <link>https://t.me/aljazeeraBrk/247041</link>
-            <guid isPermaLink="false">2c5b3465d93bde43fdaaffc23e7c8eafdec4d151736a2a2db5140f2656079c74</guid>
-            <pubDate>Mon, 30 Nov 2026 10:08:02 GMT</pubDate>
-            <description><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارات جوية على مديرية الصفراء بمحافظة صعدة شمالي اليمن]]></description>
-            <content:encoded><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارات جوية على مديرية الصفراء بمحافظة صعدة شمالي اليمن]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
