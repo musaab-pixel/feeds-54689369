@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 01 Dec 2026 14:40:04 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 14:52:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وكالة الأنباء العراقية: رئيس مجلس الوزراء علي الزيدي يتلقى اتصالا من الرئيس…]]></title>
+            <link>https://t.me/aljazeeraBrk/247234</link>
+            <guid isPermaLink="false">dc722f6ef74a216d0e7eb4ce2e82c6fcf6095a07c9cd9c199f050260d50bc281</guid>
+            <pubDate>Tue, 01 Dec 2026 14:51:02 GMT</pubDate>
+            <description><![CDATA[وكالة الأنباء العراقية: رئيس مجلس الوزراء علي الزيدي يتلقى اتصالا من الرئيس الأمريكي بحثا فيه تطورات المنطقة]]></description>
+            <content:encoded><![CDATA[وكالة الأنباء العراقية: رئيس مجلس الوزراء علي الزيدي يتلقى اتصالا من الرئيس الأمريكي بحثا فيه تطورات المنطقة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[أسعار النفط ترتفع بأكثر من 4 % وسط مخاوف من نقص الإمدادات]]></title>
             <link>https://t.me/aljazeeraBrk/247233</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 29 Nov 2026 17:14:02 GMT</pubDate>
             <description><![CDATA[رئيس مجلس القيادة الرئاسي اليمني: نؤكد حق أهل المحافظات الجنوبية في حل منصف لقضيتهم وفق ما يقررونه]]></description>
             <content:encoded><![CDATA[رئيس مجلس القيادة الرئاسي اليمني: نؤكد حق أهل المحافظات الجنوبية في حل منصف لقضيتهم وفق ما يقررونه]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس مجلس القيادة الرئاسي في اليمن: قواتنا بدعم من تحالف دعم الشرعية قادرة على…]]></title>
-            <link>https://t.me/aljazeeraBrk/246967</link>
-            <guid isPermaLink="false">9b027e80d3e6641f34bbfcc54792faaec41437313a00c4acda325e086f5eada4</guid>
-            <pubDate>Sun, 29 Nov 2026 17:12:02 GMT</pubDate>
-            <description><![CDATA[رئيس مجلس القيادة الرئاسي في اليمن: قواتنا بدعم من تحالف دعم الشرعية قادرة على استعادة المبادرة]]></description>
-            <content:encoded><![CDATA[رئيس مجلس القيادة الرئاسي في اليمن: قواتنا بدعم من تحالف دعم الشرعية قادرة على استعادة المبادرة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

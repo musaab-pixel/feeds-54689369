@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Tue, 01 Dec 2026 14:40:05 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 14:52:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وكالة الأنباء العراقية: رئيس مجلس الوزراء علي الزيدي يتلقى اتصالا من الرئيس…]]></title>
+            <link>https://t.me/aljazeeraBrk/247234</link>
+            <guid isPermaLink="false">dc722f6ef74a216d0e7eb4ce2e82c6fcf6095a07c9cd9c199f050260d50bc281</guid>
+            <pubDate>Tue, 01 Dec 2026 14:51:02 GMT</pubDate>
+            <description><![CDATA[وكالة الأنباء العراقية: رئيس مجلس الوزراء علي الزيدي يتلقى اتصالا من الرئيس الأمريكي بحثا فيه تطورات المنطقة]]></description>
+            <content:encoded><![CDATA[وكالة الأنباء العراقية: رئيس مجلس الوزراء علي الزيدي يتلقى اتصالا من الرئيس الأمريكي بحثا فيه تطورات المنطقة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[سورية.. الكلاب الشاردة خطر يطارد سكان المخيمات]]></title>
             <link>https://actionpal.org.uk/post/137336</link>
@@ -2018,15 +2027,6 @@
             <pubDate>Mon, 30 Nov 2026 14:12:02 GMT</pubDate>
             <description><![CDATA[مجمع ناصر الطبي: شهيدتان إحداهما طفلة و17 مصابا بنيران قوات الاحتلال خارج مناطق سيطرتها وسط خان يونس]]></description>
             <content:encoded><![CDATA[مجمع ناصر الطبي: شهيدتان إحداهما طفلة و17 مصابا بنيران قوات الاحتلال خارج مناطق سيطرتها وسط خان يونس]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر أمني لبناني للجزيرة: الأجهزة الأمنية أوقفت اللواء السوري السابق بسام الحسن…]]></title>
-            <link>https://t.me/aljazeeraBrk/247074</link>
-            <guid isPermaLink="false">1bd7269b675bcf10d11aef4202a1be6ff7de72b497f0205269551893b1bd8f0d</guid>
-            <pubDate>Mon, 30 Nov 2026 14:09:02 GMT</pubDate>
-            <description><![CDATA[مصدر أمني لبناني للجزيرة: الأجهزة الأمنية أوقفت اللواء السوري السابق بسام الحسن بناء على طلب قضائي فرنسي]]></description>
-            <content:encoded><![CDATA[مصدر أمني لبناني للجزيرة: الأجهزة الأمنية أوقفت اللواء السوري السابق بسام الحسن بناء على طلب قضائي فرنسي]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
