@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 01 Dec 2026 19:20:13 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 19:45:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش الإسرائيلي: قضينا على نائب رئيس المنظومة الجوية لحماس وقائد المنظومة…]]></title>
+            <link>https://t.me/aljazeeraBrk/247304</link>
+            <guid isPermaLink="false">812286e6b8c6e1f7bf061279444debf27a4d5dfc51dc6b87c8b993d6b9f4917c</guid>
+            <pubDate>Tue, 01 Dec 2026 19:36:02 GMT</pubDate>
+            <description><![CDATA[الجيش الإسرائيلي: قضينا على نائب رئيس المنظومة الجوية لحماس وقائد المنظومة الجوية للواء غزة بغارة على خان يونس]]></description>
+            <content:encoded><![CDATA[الجيش الإسرائيلي: قضينا على نائب رئيس المنظومة الجوية لحماس وقائد المنظومة الجوية للواء غزة بغارة على خان يونس]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجيش اللبناني: استشهاد أحد العسكريين بعد تعرضه لعملية دهس على طريق المطار…]]></title>
             <link>https://t.me/aljazeeraBrk/247302</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 30 Nov 2026 09:04:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تتوغل في أراض زراعية قرب قرية صيدا الجولان بريف القنيطرة الجنوبي]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تتوغل في أراض زراعية قرب قرية صيدا الجولان بريف القنيطرة الجنوبي]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[نائب وزير الخارجية الروسي: موسكو ستأخذ أعمال إستونيا العدائية بعين الاعتبار في…]]></title>
-            <link>https://t.me/aljazeeraBrk/247037</link>
-            <guid isPermaLink="false">17c0d2211e7063a7a2ae143e8c7df4aed1d1892789bebfad169fda3138a8ee9c</guid>
-            <pubDate>Mon, 30 Nov 2026 08:52:01 GMT</pubDate>
-            <description><![CDATA[نائب وزير الخارجية الروسي: موسكو ستأخذ أعمال إستونيا العدائية بعين الاعتبار في تخطيطها العسكري]]></description>
-            <content:encoded><![CDATA[نائب وزير الخارجية الروسي: موسكو ستأخذ أعمال إستونيا العدائية بعين الاعتبار في تخطيطها العسكري]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
