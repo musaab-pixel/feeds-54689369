@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 01 Dec 2026 18:17:59 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 18:30:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مؤيدو حزب_الله أغلقوا عددا من الطرق في الضاحية الجنوبية بالسواتر…]]></title>
+            <link>https://t.me/aljazeeraBrk/247288</link>
+            <guid isPermaLink="false">60f8ec1ef8e8841f1924921be43afe9a2d891324c574f536d39f430f80c7fbe3</guid>
+            <pubDate>Tue, 01 Dec 2026 18:19:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مؤيدو حزب_الله أغلقوا عددا من الطرق في الضاحية الجنوبية بالسواتر الترابية]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مؤيدو حزب_الله أغلقوا عددا من الطرق في الضاحية الجنوبية بالسواتر الترابية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: فرق الإطفاء والدفاع المدني تعمل على إخماد الحرائق التي أشعلها…]]></title>
             <link>https://t.me/aljazeeraBrk/247287</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 30 Nov 2026 06:53:02 GMT</pubDate>
             <description><![CDATA[الهيئة العامة للشؤون المدنية الفلسطينية: 22 اعتداء على فلسطينيين وممتلكاتهم نفذها مستوطنون خلال 24 ساعة]]></description>
             <content:encoded><![CDATA[الهيئة العامة للشؤون المدنية الفلسطينية: 22 اعتداء على فلسطينيين وممتلكاتهم نفذها مستوطنون خلال 24 ساعة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الهلال الأحمر الفلسطيني: إصابة فلسطيني في اعتداء مستوطنين عليه بالضرب بقرية…]]></title>
-            <link>https://t.me/aljazeeraBrk/247021</link>
-            <guid isPermaLink="false">f4f2a4313363009f28e9b7029a2d4007e5f4f153c71101f9cf75d8843594275d</guid>
-            <pubDate>Mon, 30 Nov 2026 06:40:02 GMT</pubDate>
-            <description><![CDATA[الهلال الأحمر الفلسطيني: إصابة فلسطيني في اعتداء مستوطنين عليه بالضرب بقرية عانين في محافظة جنين شمالي الضفة]]></description>
-            <content:encoded><![CDATA[الهلال الأحمر الفلسطيني: إصابة فلسطيني في اعتداء مستوطنين عليه بالضرب بقرية عانين في محافظة جنين شمالي الضفة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
