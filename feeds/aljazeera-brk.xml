@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 01 Dec 2026 03:43:51 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 04:54:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسلة الجزيرة: مستوطنون يحرقون كنيسة في الطيبة ومركبة راعي كنيسة أخرى في عابود…]]></title>
+            <link>https://t.me/aljazeeraBrk/247147</link>
+            <guid isPermaLink="false">bd0abfc7b7bec4215761e7f8da5278c6764739076bf5a63702c7c8b77c423db2</guid>
+            <pubDate>Tue, 01 Dec 2026 04:48:02 GMT</pubDate>
+            <description><![CDATA[مراسلة الجزيرة: مستوطنون يحرقون كنيسة في الطيبة ومركبة راعي كنيسة أخرى في عابود شرق رام الله بالضفة الغربية]]></description>
+            <content:encoded><![CDATA[مراسلة الجزيرة: مستوطنون يحرقون كنيسة في الطيبة ومركبة راعي كنيسة أخرى في عابود شرق رام الله بالضفة الغربية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الخام الأمريكي يرتفع بنسبة 1% إلى 83.4 دولار للبرميل في تعاملات ما قبل الافتتاح]]></title>
             <link>https://t.me/aljazeeraBrk/247146</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 29 Nov 2026 14:10:02 GMT</pubDate>
             <description><![CDATA[مركز المعلومات البحرية المشترك: مزاعم إيران إصابة ناقلات بألغام لم تؤكدها أي سلطات رسمية أو وطنية]]></description>
             <content:encoded><![CDATA[مركز المعلومات البحرية المشترك: مزاعم إيران إصابة ناقلات بألغام لم تؤكدها أي سلطات رسمية أو وطنية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مركز المعلومات البحرية المشترك: التهديد في هرمز لا يزال شديدا وهجمات إضافية على…]]></title>
-            <link>https://t.me/aljazeeraBrk/246946</link>
-            <guid isPermaLink="false">f11ebfc7bd0de879a7a3f9276cfaa6fb9182597795a2aa3a4f8ad22f46c5a162</guid>
-            <pubDate>Sun, 29 Nov 2026 14:08:03 GMT</pubDate>
-            <description><![CDATA[مركز المعلومات البحرية المشترك: التهديد في هرمز لا يزال شديدا وهجمات إضافية على الناقلات مرجحة بمساري العبور]]></description>
-            <content:encoded><![CDATA[مركز المعلومات البحرية المشترك: التهديد في هرمز لا يزال شديدا وهجمات إضافية على الناقلات مرجحة بمساري العبور]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
