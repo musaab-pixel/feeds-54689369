@@ -4,10 +4,27 @@
         <title>bosch-stiftung.de</title>
         <link>https://www.bosch-stiftung.de/rss.xml</link>
         <description>RSS Factory feed "bosch-stiftung.de" (type: native)</description>
-        <lastBuildDate>Mon, 30 Nov 2026 08:42:20 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 11:59:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Vom Faxgerät ins KI-Zeitalter]]></title>
+            <link>https://bosch-stiftung.de/story/vom-faxgeraet-ins-ki-zeitalter</link>
+            <guid isPermaLink="false">6d47830203a55e0b0fa2dd89939dd9bff047d73f3ecf51927710114b086f9b32</guid>
+            <pubDate>Wed, 02 Dec 2026 11:44:18 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Vom Faxgerät ins KI-Zeitalter</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>ebolta</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-02T12:44:18+01:00" title="Mittwoch, 2 Dezember 2026 - 12:44" class="datetime">Mi. 2 Dez 2026 - 12:44</time>
+</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Vom Faxgerät ins KI-Zeitalter</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>ebolta</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-02T12:44:18+01:00" title="Mittwoch, 2 Dezember 2026 - 12:44" class="datetime">Mi. 2 Dez 2026 - 12:44</time>
+</span>
+]]></content:encoded>
+            <author>ebolta</author>
+        </item>
         <item>
             <title><![CDATA[Wie Bewegung Kindern beim Lernen hilft]]></title>
             <link>https://bosch-stiftung.de/story/wie-bewegung-kindern-beim-lernen-hilft</link>
