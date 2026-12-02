@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 02 Dec 2026 10:02:47 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 10:30:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مستوطنون يهاجمون منازل فلسطينيين على أطراف قرية جالود في نابلس…]]></title>
+            <link>https://t.me/aljazeeraBrk/247372</link>
+            <guid isPermaLink="false">f68a70ea99dbc3c8e9bb33436eefa30d5c054504c9202b66b2c3cbbc981a4069</guid>
+            <pubDate>Wed, 02 Dec 2026 10:18:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مستوطنون يهاجمون منازل فلسطينيين على أطراف قرية جالود في نابلس شمالي الضفة الغربية]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مستوطنون يهاجمون منازل فلسطينيين على أطراف قرية جالود في نابلس شمالي الضفة الغربية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[صحة غزة: اتخذنا إجراءات لتقنين استهلاك الكهرباء في المستشفيات بسبب توقف إمدادات…]]></title>
             <link>https://t.me/aljazeeraBrk/247371</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 30 Nov 2026 17:53:02 GMT</pubDate>
             <description><![CDATA[وزارة الدفاع الروسية: دمرنا 41 طائرة مسيرة أوكرانية في مناطق عدة بينها القرم]]></description>
             <content:encoded><![CDATA[وزارة الدفاع الروسية: دمرنا 41 طائرة مسيرة أوكرانية في مناطق عدة بينها القرم]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حكومة إقليم كردستان العراق: خط أنابيب نفط الإقليم استخدم 12 سنة بما في ذلك…]]></title>
-            <link>https://t.me/aljazeeraBrk/247104</link>
-            <guid isPermaLink="false">77e194040b06fcc7b1a429d70d034a396bf9aa3c202d537b8fd6d0ca97b94f6d</guid>
-            <pubDate>Mon, 30 Nov 2026 17:51:02 GMT</pubDate>
-            <description><![CDATA[حكومة إقليم كردستان العراق: خط أنابيب نفط الإقليم استخدم 12 سنة بما في ذلك لصادرات الحكومة الاتحادية]]></description>
-            <content:encoded><![CDATA[حكومة إقليم كردستان العراق: خط أنابيب نفط الإقليم استخدم 12 سنة بما في ذلك لصادرات الحكومة الاتحادية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
