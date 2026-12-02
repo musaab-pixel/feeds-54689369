@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 02 Dec 2026 20:38:56 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 20:50:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[رئاسة الوزراء العراقية: الزيدي بحث في اتصال من بزشكيان تطورات المنطقة وتلقى…]]></title>
+            <link>https://t.me/aljazeeraBrk/247467</link>
+            <guid isPermaLink="false">7250d0064202b2e300edcb81409504755cca50c2c769f7cb6294dbd491b27060</guid>
+            <pubDate>Wed, 02 Dec 2026 20:41:02 GMT</pubDate>
+            <description><![CDATA[رئاسة الوزراء العراقية: الزيدي بحث في اتصال من بزشكيان تطورات المنطقة وتلقى دعوة للمشاركة في قمة إيكو بطهران]]></description>
+            <content:encoded><![CDATA[رئاسة الوزراء العراقية: الزيدي بحث في اتصال من بزشكيان تطورات المنطقة وتلقى دعوة للمشاركة في قمة إيكو بطهران]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[توم براك: أي مساعدات عسكرية أمريكية لسوريا ستخضع حتى بعد استكمال المفاوضات…]]></title>
             <link>https://t.me/aljazeeraBrk/247465</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 01 Dec 2026 17:39:02 GMT</pubDate>
             <description><![CDATA[وزير الإعلام اللبناني: سلام دعا لإحالة القضية إلى المجلس العدلي بعد ادعاء مفوض الحكومة لدى المحكمة العسكرية]]></description>
             <content:encoded><![CDATA[وزير الإعلام اللبناني: سلام دعا لإحالة القضية إلى المجلس العدلي بعد ادعاء مفوض الحكومة لدى المحكمة العسكرية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وزير الإعلام اللبناني: سلام أكد أن إحالة القضية إلى المجلس العدلي لا يعني صدور…]]></title>
-            <link>https://t.me/aljazeeraBrk/247266</link>
-            <guid isPermaLink="false">b83433be1fc4022b70d12371dc88ceca49ae595bc501490af13ccf93d612dde5</guid>
-            <pubDate>Tue, 01 Dec 2026 17:39:02 GMT</pubDate>
-            <description><![CDATA[وزير الإعلام اللبناني: سلام أكد أن إحالة القضية إلى المجلس العدلي لا يعني صدور حكم بل أن المجلس سينظر فيها]]></description>
-            <content:encoded><![CDATA[وزير الإعلام اللبناني: سلام أكد أن إحالة القضية إلى المجلس العدلي لا يعني صدور حكم بل أن المجلس سينظر فيها]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
