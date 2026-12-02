@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Wed, 02 Dec 2026 17:59:18 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 18:10:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مسيرات بالدراجات لمؤيدي حزب الله في بيروت والضاحية احتجاجا على…]]></title>
+            <link>https://t.me/aljazeeraBrk/247446</link>
+            <guid isPermaLink="false">2f47eb00d55345b3a4e27f590218562a242b896d149eac75d398e1508c8ab91a</guid>
+            <pubDate>Wed, 02 Dec 2026 18:00:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مسيرات بالدراجات لمؤيدي حزب الله في بيروت والضاحية احتجاجا على قرار الحكومة بقضية ضهر البيدر]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مسيرات بالدراجات لمؤيدي حزب الله في بيروت والضاحية احتجاجا على قرار الحكومة بقضية ضهر البيدر]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: الجيش اللبناني يشدد إجراءاته في بيروت والضاحية تزامنا مع…]]></title>
             <link>https://t.me/aljazeeraBrk/247445</link>
@@ -1910,15 +1919,6 @@
 <p data-path-to-node="9" dir="rtl" style="text-align: justify;">كما اقتحمت قوات الاحتلال، بعدد من الدوريات العسكرية، بلدة طمون جنوب محافظة طوباس، وانتشرت في أحيائها وداهمت عدة منازل دون تسجيل حالات اعتقال.</p>
 <p data-path-to-node="10" dir="rtl" style="text-align: justify;">وعقّب مكتب إعلام الأسرى على حملة الاعتقالات، مؤكداً أنها تأتي في سياق سياسة الاقتحامات والمداهمات المتواصلة التي تستهدف الفلسطينيين في مختلف مناطق الضفة الغربية المحتلة، ولا تستثني النساء والأسرى المحررين والكوادر المهنية.</p>]]></content:encoded>
             <enclosure url="https://refugeesps.net/thumb/265x160/uploads/images/2026/12/7SiGJ.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[المتحدث باسم الدفاع المدني في غزة للجزيرة: لا إمكانية في القطاع لإيواء العائلات…]]></title>
-            <link>https://t.me/aljazeeraBrk/247345</link>
-            <guid isPermaLink="false">b13edc3a50c93098e4a7cadae48e94bc714b81908b31bdc7bc089ea253b7717a</guid>
-            <pubDate>Wed, 02 Dec 2026 06:29:02 GMT</pubDate>
-            <description><![CDATA[المتحدث باسم الدفاع المدني في غزة للجزيرة: لا إمكانية في القطاع لإيواء العائلات التي غرقت خيامها]]></description>
-            <content:encoded><![CDATA[المتحدث باسم الدفاع المدني في غزة للجزيرة: لا إمكانية في القطاع لإيواء العائلات التي غرقت خيامها]]></content:encoded>
-            <author>الجزيرة عاجل</author>
         </item>
     </channel>
 </rss>

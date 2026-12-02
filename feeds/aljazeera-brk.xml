@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 02 Dec 2026 17:59:18 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 18:10:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مسيرات بالدراجات لمؤيدي حزب الله في بيروت والضاحية احتجاجا على…]]></title>
+            <link>https://t.me/aljazeeraBrk/247446</link>
+            <guid isPermaLink="false">2f47eb00d55345b3a4e27f590218562a242b896d149eac75d398e1508c8ab91a</guid>
+            <pubDate>Wed, 02 Dec 2026 18:00:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مسيرات بالدراجات لمؤيدي حزب الله في بيروت والضاحية احتجاجا على قرار الحكومة بقضية ضهر البيدر]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مسيرات بالدراجات لمؤيدي حزب الله في بيروت والضاحية احتجاجا على قرار الحكومة بقضية ضهر البيدر]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: الجيش اللبناني يشدد إجراءاته في بيروت والضاحية تزامنا مع…]]></title>
             <link>https://t.me/aljazeeraBrk/247445</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 01 Dec 2026 15:36:02 GMT</pubDate>
             <description><![CDATA[أكسيوس عن مصدر إسرائيلي: آيزنكوت أكد لترمب دعمه لجميع الاتفاقات التي وقعها نتنياهو أو توصل إليها مع واشنطن]]></description>
             <content:encoded><![CDATA[أكسيوس عن مصدر إسرائيلي: آيزنكوت أكد لترمب دعمه لجميع الاتفاقات التي وقعها نتنياهو أو توصل إليها مع واشنطن]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[أكسيوس عن مصدر إسرائيلي: آيزنكوت أكد لترمب التزامه بالشراكة مع الولايات المتحدة…]]></title>
-            <link>https://t.me/aljazeeraBrk/247244</link>
-            <guid isPermaLink="false">979dcc4f8fa840cf8fe376d6effc55bec018dba35f5ea914f6b1dcbd9f50af83</guid>
-            <pubDate>Tue, 01 Dec 2026 15:35:02 GMT</pubDate>
-            <description><![CDATA[أكسيوس عن مصدر إسرائيلي: آيزنكوت أكد لترمب التزامه بالشراكة مع الولايات المتحدة في الحرب مع إيران]]></description>
-            <content:encoded><![CDATA[أكسيوس عن مصدر إسرائيلي: آيزنكوت أكد لترمب التزامه بالشراكة مع الولايات المتحدة في الحرب مع إيران]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
