@@ -5,6 +5,40 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "d72fde2c81d2ab1d7a486dab3b39f711d0048b762af466baec6847bd500435b3",
+            "content_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8CA6.png')\"><b>🌦</b></i>حالة الطقس في سوريا 02-12-2026<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "url": "https://t.me/HalabTodayTV/143456",
+            "title": "🌦حالة الطقس في سوريا 02-12-2026 لمتابعة أحدث الأخبار والتطورات في سوريا انضموا…",
+            "summary": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8CA6.png')\"><b>🌦</b></i>حالة الطقس في سوريا 02-12-2026<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "image": "https://cdn4.telesco.pe/file/NXwXwXM_C4JPdGPTECZ5BwxgQVXOwgENg_B6gOHCuFRvITNRhzcy2cWqG8hwKehntOD_GT6rW2U8oKhI7zzNO4D2Xe5LRzeGrT9bmKEU0BJAPTTSYrVIgVkW2Z8cAui7iMHeVGM0XPD-1yqtpfpi0AdhtAMNEOSqYyCsoAIC4XKWx0w4gX2UwS66JmWSZwwR9AVh-Rzc8UvOT0jiUvq2dCytu9tzO1k4shUGZsq_XKYEd3ys65QKEhFExm3SzIC4ewFYUD9mETP1CEB5iT8OVo6L4UilbVfp0avzBlfQF2Tpd0Q27KU0JbSpCpWy-Q_kHVi0tiKzB2lyxp12-T4tyg.jpg",
+            "date_modified": "2026-12-02T05:21:47.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
+            "id": "ed3d1b2ec39aa17236f458e953ca1cb8855fb2a5741bf677b0e1fae12f8f94d2",
+            "content_html": "القوات الحكومية اليمنية: الطيران الحربي يدمر مخازن ومقار تابعة لجماعة الحوثي في معسكر ماس شمالي مأرب",
+            "url": "https://t.me/aljazeeraBrk/247329",
+            "title": "القوات الحكومية اليمنية: الطيران الحربي يدمر مخازن ومقار تابعة لجماعة الحوثي في…",
+            "summary": "القوات الحكومية اليمنية: الطيران الحربي يدمر مخازن ومقار تابعة لجماعة الحوثي في معسكر ماس شمالي مأرب",
+            "date_modified": "2026-12-02T05:21:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
+            "id": "2515e751c21eb4e7f8eff62c6815735a5011499dee4462f8a3877ef5c3abedfc",
+            "content_html": "القوات الحكومية اليمنية: الطيران الحربي يستهدف بـ٤ غارات تحركات وإمدادات لجماعة الحوثي جنوب غربي مأرب",
+            "url": "https://t.me/aljazeeraBrk/247330",
+            "title": "القوات الحكومية اليمنية: الطيران الحربي يستهدف بـ٤ غارات تحركات وإمدادات لجماعة…",
+            "summary": "القوات الحكومية اليمنية: الطيران الحربي يستهدف بـ٤ غارات تحركات وإمدادات لجماعة الحوثي جنوب غربي مأرب",
+            "date_modified": "2026-12-02T05:21:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "3dab48beaf69e420bf5c27e6c47faf6290c9639130d8a77c2baa89b238513c90",
             "content_html": "الجيش الإسرائيلي: العملية تشمل إجراءات إنفاذ القانون ومصادرة معدات واعتقالات وإجراءات ميدانية أخرى",
             "url": "https://t.me/aljazeeraBrk/247327",
@@ -1584,41 +1618,6 @@
             "date_modified": "2026-12-01T12:43:29.000Z",
             "author": {
                 "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "841038af4ae867eb2e8aa16ffeb28676a61bf3e1c0c294fef39c69cecd2f1fcf",
-            "content_html": "الرئيس أحمد الشرع يصدر مرسومًا يقضي ‏بتعديل المادة رقم (6) من المرسوم رقم (113) لعام 2025 لتصبح: يتألف مجلس إدارة الصندوق السيادي من عدد من الأعضاء لا يقل عن ‏خمسة ولا يزيد عن تسعة بمن فيهم الرئيس<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/143442",
-            "title": "الرئيس أحمد الشرع يصدر مرسومًا يقضي ‏بتعديل المادة رقم (6) من المرسوم رقم (113)…",
-            "summary": "الرئيس أحمد الشرع يصدر مرسومًا يقضي ‏بتعديل المادة رقم (6) من المرسوم رقم (113) لعام 2025 لتصبح: يتألف مجلس إدارة الصندوق السيادي من عدد من الأعضاء لا يقل عن ‏خمسة ولا يزيد عن تسعة بمن فيهم الرئيس<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "image": "https://cdn4.telesco.pe/file/aqtYywSKE_oKsgBiOoNprOA_KDWsmmdGO_9gCnyNFv5kBGSe0CUHMKj3tCEDjdDWQDjpV_XsjzjAQOBBg2dWp7t1LXl01_7nsPUU5NgkRUMwfxxciGbjuT3R6QmS2nMyumsMIuP5H1_-EP2gdDs2uVKNdooFj8nCPH9bwOTLtTB6X2x2Xo_SsZyOz90mXH_bQ4L8lSglkflMRe7OU9oMgk5qMn9MIsqwDalB2HSZyRuB1sBTi7J7FajYU7nxN2u4SvqBd72BTtrreC76fBp7PpVEujqkP4dqwpnvvhaFW__jjQmwCg-CdYQJcL-GCCMbW6ds4ViFEl5DH-5DOfzoWA.jpg",
-            "date_modified": "2026-12-01T12:40:45.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "d3c9a8b51b01bdafc1d667f6e07a56cda3617b01c841f59f416202be64ca99aa",
-            "content_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9B91.png')\"><b>🛑</b></i> <a href=\"https://t.me/?q=%23%D8%B9%D8%A7%D8%AC%D9%84\">#عاجل</a> | إدارة مكافحة المخدرات:<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>إحباط محاولة تهريب شحنتين من المواد المخدرة عبر بالونات هوائية في ريف السويداء كانت تستهدف إحدى دول الجوار<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>ضبط 231 ألف حبة كبتاغون إلى جانب المعدات المستخدمة في عملية التهريب<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/143441",
-            "title": "🛑 #عاجل | إدارة مكافحة المخدرات: 📌إحباط محاولة تهريب شحنتين من المواد المخدرة…",
-            "summary": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9B91.png')\"><b>🛑</b></i> <a href=\"https://t.me/?q=%23%D8%B9%D8%A7%D8%AC%D9%84\">#عاجل</a> | إدارة مكافحة المخدرات:<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>إحباط محاولة تهريب شحنتين من المواد المخدرة عبر بالونات هوائية في ريف السويداء كانت تستهدف إحدى دول الجوار<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>ضبط 231 ألف حبة كبتاغون إلى جانب المعدات المستخدمة في عملية التهريب<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "image": "https://cdn4.telesco.pe/file/SfuJPADtiaX6SSZs58xPbtuGcR6xG_H6t2p9F2eYpjByWCCdyupUiMZur3w6Dw-DRLvZnc7bL8PuBzGGZlm6pcK-xhc2BczkKuiPI9teLFDxW9aRj5gjHCljv5JMueZmzlirttu-B56VZGrB9eYwMyJhMk-Ip0_bA1w4vAicK1D6eBlJPteXkSEJDKJzvEfJeHjHIlJmwnt62dZ-Cb014xB-1Y2dvrXGCNn2X1F3OoIe2h7t1L8RndlxRt56K0KOmcuA-9bRQZgxLnxb1gi0cFp0VsajSJCDU5nrma40mnnxl0k0CBsCnG2xCdBOrtXFzeMpDsmUZKSAObygbvQnAA.jpg",
-            "date_modified": "2026-12-01T12:29:03.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "dec2c3cd050d4f9dc9ecafa7ede8c7c8d05e860c51de27a780aff61a64dca53a",
-            "content_html": "حزب يشار: آيزنكوت يتوصل إلى اتفاق مع شريكيه الرئيسيين بينت ولابيد لتشكيل حكومة ائتلافية إسرائيلية جديدة",
-            "url": "https://t.me/aljazeeraBrk/247216",
-            "title": "حزب يشار: آيزنكوت يتوصل إلى اتفاق مع شريكيه الرئيسيين بينت ولابيد لتشكيل حكومة…",
-            "summary": "حزب يشار: آيزنكوت يتوصل إلى اتفاق مع شريكيه الرئيسيين بينت ولابيد لتشكيل حكومة ائتلافية إسرائيلية جديدة",
-            "date_modified": "2026-12-01T12:22:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
             }
         }
     ]
