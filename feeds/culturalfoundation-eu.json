@@ -5,11 +5,22 @@
     "description": "RSS Factory feed \"culturalfoundation.eu\" (type: native)",
     "items": [
         {
+            "id": "b261efc1bcc1a1fd9021ebb6081f2c1b125e370eec7b94bd0f9ee493b721300c",
+            "content_html": "<p>The post <a href=\"https://culturalfoundation.eu/stories/building-european-belonging-our-archives-published-online/\">&#8216;Building European Belonging&#8217; &#8211; Our Archives Published Online</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
+            "url": "https://culturalfoundation.eu/stories/building-european-belonging-our-archives-published-online/",
+            "title": "‘Building European Belonging’ – Our Archives Published Online",
+            "summary": "<p>The post <a href=\"https://culturalfoundation.eu/stories/building-european-belonging-our-archives-published-online/\">&#8216;Building European Belonging&#8217; &#8211; Our Archives Published Online</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
+            "date_modified": "2026-12-02T14:43:30.000Z",
+            "author": {
+                "name": "friso"
+            }
+        },
+        {
             "id": "b59660b7895644c0662c3555ddb00c603ccec6723260022e1a5e5243da4fa85f",
-            "content_html": "<p>The post <a href=\"https://culturalfoundation.eu/stories/cosround12_theatre-is-a-forum/\">Theatre is a Forum. Pick Your Art! An interview with Örkény István Theatre</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
+            "content_html": "<p>The post <a href=\"https://culturalfoundation.eu/stories/cosround12_theatre-is-a-forum/\">&#8216;Theatre is a Forum. Pick Your Art!&#8217; An interview with Örkény István Theatre</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
             "url": "https://culturalfoundation.eu/stories/cosround12_theatre-is-a-forum/",
-            "title": "Theatre is a Forum. Pick Your Art! An interview with Örkény István Theatre",
-            "summary": "<p>The post <a href=\"https://culturalfoundation.eu/stories/cosround12_theatre-is-a-forum/\">Theatre is a Forum. Pick Your Art! An interview with Örkény István Theatre</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
+            "title": "‘Theatre is a Forum. Pick Your Art!’ An interview with Örkény István Theatre",
+            "summary": "<p>The post <a href=\"https://culturalfoundation.eu/stories/cosround12_theatre-is-a-forum/\">&#8216;Theatre is a Forum. Pick Your Art!&#8217; An interview with Örkény István Theatre</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
             "date_modified": "2026-11-30T14:32:22.000Z",
             "author": {
                 "name": "friso"
