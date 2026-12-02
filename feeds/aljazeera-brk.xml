@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 02 Dec 2026 14:58:39 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 15:10:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: أعمال إطفاء الحريق الذي سببه القصف الروسي بمحيط السفارة…]]></title>
+            <link>https://t.me/aljazeeraBrk/247411</link>
+            <guid isPermaLink="false">e89de4ff989a1d3f0dc5f47a99dfa9a1f410e86d70f59280fe64bcc44d33b8a3</guid>
+            <pubDate>Wed, 02 Dec 2026 15:05:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: أعمال إطفاء الحريق الذي سببه القصف الروسي بمحيط السفارة الألمانية في كييف تتوقف بسبب تجدد القصف]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: أعمال إطفاء الحريق الذي سببه القصف الروسي بمحيط السفارة الألمانية في كييف تتوقف بسبب تجدد القصف]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزير الخزانة الأمريكي: لن نتراجع حتى تدرك إيران أنها لن تمنح أبدا فرصة امتلاك…]]></title>
             <link>https://t.me/aljazeeraBrk/247410</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 01 Dec 2026 03:37:02 GMT</pubDate>
             <description><![CDATA[وزيرة الخارجية الكندية: رصدنا الأسبوع الماضي اختراقا إلكترونيا طال النظام الجديد لمراقبة الصادرات]]></description>
             <content:encoded><![CDATA[وزيرة الخارجية الكندية: رصدنا الأسبوع الماضي اختراقا إلكترونيا طال النظام الجديد لمراقبة الصادرات]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[خام برنت يرتفع بنسبة 1% إلى 91.44 دولار للبرميل في تعاملات ما قبل الافتتاح]]></title>
-            <link>https://t.me/aljazeeraBrk/247143</link>
-            <guid isPermaLink="false">3a8cce0c10224b5892dc932bb4ab36e2330d66bf085d234c03a7db4ea2a80f88</guid>
-            <pubDate>Tue, 01 Dec 2026 03:28:02 GMT</pubDate>
-            <description><![CDATA[خام برنت يرتفع بنسبة 1% إلى 91.44 دولار للبرميل في تعاملات ما قبل الافتتاح]]></description>
-            <content:encoded><![CDATA[خام برنت يرتفع بنسبة 1% إلى 91.44 دولار للبرميل في تعاملات ما قبل الافتتاح]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
