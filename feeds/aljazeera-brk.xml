@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 03 Dec 2026 05:58:55 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 06:22:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[حرس الحدود الإيراني: مقتل فرد من قواتنا باشتباكات مع مجموعة من حزب الحياة الحرة…]]></title>
+            <link>https://t.me/aljazeeraBrk/247509</link>
+            <guid isPermaLink="false">fd8b91b1394341710e09356704beb74434a6f19ad33dc5dd3866b8405315e776</guid>
+            <pubDate>Thu, 03 Dec 2026 06:21:02 GMT</pubDate>
+            <description><![CDATA[حرس الحدود الإيراني: مقتل فرد من قواتنا باشتباكات مع مجموعة من حزب الحياة الحرة الكردستاني بمدينة مريوان]]></description>
+            <content:encoded><![CDATA[حرس الحدود الإيراني: مقتل فرد من قواتنا باشتباكات مع مجموعة من حزب الحياة الحرة الكردستاني بمدينة مريوان]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الحكومة الدنماركية: رئيسة الوزراء تلتقي بالرئيس الفرنسي لتوقيع إعلان نوايا بشأن…]]></title>
             <link>https://t.me/aljazeeraBrk/247508</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 01 Dec 2026 18:58:02 GMT</pubDate>
             <description><![CDATA[رئيس الوزراء اللبناني: حق التعبير عن الرأي والاحتجاج السلمي حق أساسي لكنّه لا يبرر الشغب والعنف]]></description>
             <content:encoded><![CDATA[رئيس الوزراء اللبناني: حق التعبير عن الرأي والاحتجاج السلمي حق أساسي لكنّه لا يبرر الشغب والعنف]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس الوزراء اللبناني: أدين استشهاد جندي للجيش أثناء قيامه بحماية المواطنين…]]></title>
-            <link>https://t.me/aljazeeraBrk/247301</link>
-            <guid isPermaLink="false">1da88aac5e774fffd3eca2297ee616033f3f1f9e165a5c8df5ff56d57e242a8f</guid>
-            <pubDate>Tue, 01 Dec 2026 18:58:02 GMT</pubDate>
-            <description><![CDATA[رئيس الوزراء اللبناني: أدين استشهاد جندي للجيش أثناء قيامه بحماية المواطنين وأتعهد أن الفاعل سينال العقاب]]></description>
-            <content:encoded><![CDATA[رئيس الوزراء اللبناني: أدين استشهاد جندي للجيش أثناء قيامه بحماية المواطنين وأتعهد أن الفاعل سينال العقاب]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
