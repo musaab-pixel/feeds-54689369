@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"bosch-stiftung.de\" (type: native)",
     "items": [
         {
+            "id": "76e9e59206346defc80a7c720c8cf326e34e28221e88d0cde70ad8bdd9950883",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Senior Projektmanager (m/w/div.) im Team Zukunftsfähiges Bildungssystem, Schwerpunkt Neuausrichtung schulaufsichtlichen Handelns</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>palasthotel</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-03T18:30:02+01:00\" title=\"Donnerstag, 3 Dezember 2026 - 18:30\" class=\"datetime\">Do. 3 Dez 2026 - 18:30</time>\n</span>\n",
+            "url": "https://bosch-stiftung.de/karriere/senior-projektmanager-mwdiv-im-team-zukunftsfaehiges-bildungssystem-schwerpunkt-0",
+            "title": "Senior Projektmanager (m/w/div.) im Team Zukunftsfähiges Bildungssystem, Schwerpunkt Neuausrichtung schulaufsichtlichen Handelns",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Senior Projektmanager (m/w/div.) im Team Zukunftsfähiges Bildungssystem, Schwerpunkt Neuausrichtung schulaufsichtlichen Handelns</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>palasthotel</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-03T18:30:02+01:00\" title=\"Donnerstag, 3 Dezember 2026 - 18:30\" class=\"datetime\">Do. 3 Dez 2026 - 18:30</time>\n</span>\n",
+            "date_modified": "2026-12-03T17:30:02.000Z",
+            "author": {
+                "name": "palasthotel"
+            }
+        },
+        {
             "id": "6d47830203a55e0b0fa2dd89939dd9bff047d73f3ecf51927710114b086f9b32",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Vom Faxgerät ins KI-Zeitalter</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>ebolta</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-02T12:44:18+01:00\" title=\"Mittwoch, 2 Dezember 2026 - 12:44\" class=\"datetime\">Mi. 2 Dez 2026 - 12:44</time>\n</span>\n",
             "url": "https://bosch-stiftung.de/story/vom-faxgeraet-ins-ki-zeitalter",

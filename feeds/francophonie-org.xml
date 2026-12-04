@@ -4,10 +4,40 @@
         <title>francophonie.org</title>
         <link>https://www.francophonie.org/rss.xml</link>
         <description>RSS Factory feed "francophonie.org" (type: native)</description>
-        <lastBuildDate>Wed, 02 Dec 2026 14:47:25 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 06:44:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Tunisie : Hackathon « IA Ethique 360° »]]></title>
+            <link>https://www.francophonie.org/tunisie-hackathon-ia-ethique-8810</link>
+            <guid isPermaLink="false">769fe954b8d236ebec34ba2af86e281b586b93b0dd2bc80ffb459fc2a9af8903</guid>
+            <pubDate>Thu, 03 Dec 2026 16:33:59 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Tunisie : Hackathon « IA Ethique 360° » </span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">jeu 03/12/2026 - 16:33</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Tunisie : Hackathon « IA Ethique 360° » </span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">jeu 03/12/2026 - 16:33</span>
+]]></content:encoded>
+            <author>skanderh</author>
+        </item>
+        <item>
+            <title><![CDATA[Le Tunisien Youssef Ben Othman, lauréat du Prix Ibn Khaldoun-Senghor de la traduction 2026]]></title>
+            <link>https://www.francophonie.org/laureat-prix-ibn-khaldoun-senghor-2026</link>
+            <guid isPermaLink="false">b9ffd113d27863e0ce31eae2fb67848eb17c6ccbf63a8ed3bf8c485643eec478</guid>
+            <pubDate>Thu, 03 Dec 2026 09:00:19 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Le Tunisien Youssef Ben Othman, lauréat du Prix Ibn Khaldoun-Senghor de la traduction 2026</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">jeu 03/12/2026 - 09:00</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Le Tunisien Youssef Ben Othman, lauréat du Prix Ibn Khaldoun-Senghor de la traduction 2026</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">jeu 03/12/2026 - 09:00</span>
+]]></content:encoded>
+            <author>skanderh</author>
+        </item>
         <item>
             <title><![CDATA[Éclats de résilience : Safaa Ait Idmou,]]></title>
             <link>https://www.francophonie.org/node/8807</link>
@@ -83,6 +113,237 @@
             <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Moldavie : le projet #BizElle accompagne l’essor de l’entrepreneuriat des femmes</span>
 <span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
 <span class="field field--name-created field--type-created field--label-hidden">mer 02/12/2026 - 11:47</span>
+]]></content:encoded>
+            <author>skanderh</author>
+        </item>
+        <item>
+            <title><![CDATA[Forum francophone sur l'intégrité de l'information]]></title>
+            <link>https://www.francophonie.org/forum-francophone-integrite-information-2026</link>
+            <guid isPermaLink="false">cc0e5d3ff3d14d6f1f693aa286764f6f9fcc9e4e1da06c90b44067ae73f84a6e</guid>
+            <pubDate>Tue, 01 Dec 2026 14:04:14 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Forum francophone sur l'intégrité de l'information</span>
+
+  <div class="field field--name-field-date-de-l-evenement-debut field--type-datetime field--label-above">
+    <div class="field__label">Date de l'événement (Début)</div>
+              <div class="field__item"><time datetime="2026-12-07T00:00:00Z" class="datetime">lun 07/12/2026 - 01:00</time></div>
+          </div>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">mar 01/12/2026 - 14:04</span>
+
+  <div class="field field--name-field-date-de-l-evenement-fin field--type-datetime field--label-above">
+    <div class="field__label">Date de l'événement (Fin)</div>
+              <div class="field__item"><time datetime="2026-12-11T23:59:59Z" class="datetime">sam 12/12/2026 - 00:59</time></div>
+          </div>
+
+  <div class="field field--name-field-ville-evenement field--type-string field--label-above">
+    <div class="field__label">Ville</div>
+              <div class="field__item">Nicosie</div>
+          </div>
+
+  <div class="field field--name-field-pays-evenement field--type-string field--label-above">
+    <div class="field__label">Pays</div>
+              <div class="field__item">Chypre</div>
+          </div>
+    <div class="paragraph paragraph--type--zone-video paragraph--view-mode--default">
+          
+  <div class="field field--name-field-illustration-zone-video field--type-image field--label-above">
+    <div class="field__label">Illustration zone vidéo</div>
+              <div class="field__item">  <img loading="lazy" src="https://www.francophonie.org/sites/default/files/2026-12/10.jpg" width="2579" height="921" alt="c" /></div>
+          </div>
+
+      </div>
+
+
+  <div class="field field--name-field-mettre-en-avant-dans-l-age field--type-boolean field--label-above">
+    <div class="field__label">Mettre en avant dans l’agenda</div>
+              <div class="field__item">Désactivé</div>
+          </div>
+  <div class="item">
+  <div class="detailblock rounded bg-white p-4">
+    <h6 class="Libre-bold">Programme</h6>
+    <p class="py-4">Retrouvez le programme et les intervenants.</p>
+    <a href="https://www.francophonie.org/sites/default/files/2026-12/Programme_forum_integrite_information_chypre_2026.pdf" class="btn btn-outline-orange rounded-50">Consulter<i class="fa fa-long-arrow-right pl-2"></i></a>
+  </div>
+</div>
+
+  <div class="item">
+  <div class="detailblock rounded bg-white p-4">
+    <h6 class="Libre-bold">Suivre le Forum sur ODIL</h6>
+    <p class="py-4">La plateforme francophone des initiatives de lutte contre la désinformation.</p>
+    <a href="https://odil.org/premier-forum-francophone-sur-lintegrite-de-linformation-rendez-vous-a-chypre/" class="btn btn-outline-orange rounded-50">Découvrir<i class="fa fa-long-arrow-right pl-2"></i></a>
+  </div>
+</div>
+
+    <div class="paragraph paragraph--type--zone-reseaux-sociaux paragraph--view-mode--default">
+          
+  <div class="field field--name-field-hashtag-de-l-evenement field--type-string field--label-visually_hidden">
+    <div class="field__label visually-hidden">Hashtag de l’événement</div>
+              <div class="field__item">#FFII2026</div>
+          </div>
+
+      </div>
+
+  
+
+<div class="col-12 col-sm-6 col-lg-4 mb-4">
+  <div class="media docblock">
+    <div class="docimage mr-3">
+      <a href=""><img src="" alt="" class="img-fluid" /></a>
+    </div>
+    <div class="media-body doccontent">
+      <a href="">
+        <h6 class="Libre-bold"></h6>
+      </a>
+      <p class="year mb-0">     <br />            
+                -
+                  0 Ko
+        </p>
+    </div>
+  </div>
+</div>
+
+      <div class="row">
+    <div class="col-12 col-lg-12">
+      <div id="partner" class="owllist owl-carousel owl-theme">
+                  <div class="item">
+            <div class="partner-logo text-center">
+              <a href=""><img src="" alt="" class="img-fluid" /></a>
+            </div>
+          </div>
+              </div>
+    </div>
+  </div>
+
+
+
+  <div class="field field--name-field-public field--type-boolean field--label-above">
+    <div class="field__label">Aparait sur la page Actualités et médias</div>
+              <div class="field__item">Activé</div>
+          </div>
+
+  <div class="clearfix text-formatted field field--name-field-zone-texte-principal field--type-text-long field--label-above">
+    <div class="field__label">Zone Texte Principal</div>
+              <div class="field__item"><h3 class="h3content"><span><span><span>La lutte contre les désordres de l’information est devenue un enjeu stratégique mondial. Organisé par le gouvernement chypriote et l'OIF, le Forum francophone sur l'intégrité de l'information a pour objectif de renforcer la coopération francophone en la matière et de valoriser les expériences et expertises à l’international.</span></span></span></h3>
+
+<p>Le programme s’articule autour de trois journées thématiques, complétées par une journée de programme social et culturel.</p>
+
+<ul><li><strong>Informer : garantir l’accès à une information fiable.</strong> Les échanges porteront sur l’IA et la vérification des faits, la viabilité des médias indépendants et la communication des institutions. Au programme notamment : « Informer en 2026 : mission impossible ? » et un panel sur l’information en temps de crise et de conflit.</li>
+	<li><strong>Protéger : l’action publique en faveur d’un espace numérique intègre et de confiance.</strong> Comment lutter contre les manipulations tout en préservant les libertés publiques ? Les panels aborderont la régulation des plateformes numériques et de l’IA, ainsi que la protection contre les ingérences numériques étrangères.</li>
+	<li><strong>Éduquer : renforcer la résilience des citoyens.</strong> Place aux jeunes, avec un panel inaugural consacré à « l’info version Gen Z ». Suivront des échanges sur la pérennisation des politiques d’éducation aux médias et à l’information (EMI) et sur la manière de transformer les usages numériques en compétences.</li>
+</ul></div>
+          </div>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Forum francophone sur l'intégrité de l'information</span>
+
+  <div class="field field--name-field-date-de-l-evenement-debut field--type-datetime field--label-above">
+    <div class="field__label">Date de l'événement (Début)</div>
+              <div class="field__item"><time datetime="2026-12-07T00:00:00Z" class="datetime">lun 07/12/2026 - 01:00</time></div>
+          </div>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">mar 01/12/2026 - 14:04</span>
+
+  <div class="field field--name-field-date-de-l-evenement-fin field--type-datetime field--label-above">
+    <div class="field__label">Date de l'événement (Fin)</div>
+              <div class="field__item"><time datetime="2026-12-11T23:59:59Z" class="datetime">sam 12/12/2026 - 00:59</time></div>
+          </div>
+
+  <div class="field field--name-field-ville-evenement field--type-string field--label-above">
+    <div class="field__label">Ville</div>
+              <div class="field__item">Nicosie</div>
+          </div>
+
+  <div class="field field--name-field-pays-evenement field--type-string field--label-above">
+    <div class="field__label">Pays</div>
+              <div class="field__item">Chypre</div>
+          </div>
+    <div class="paragraph paragraph--type--zone-video paragraph--view-mode--default">
+          
+  <div class="field field--name-field-illustration-zone-video field--type-image field--label-above">
+    <div class="field__label">Illustration zone vidéo</div>
+              <div class="field__item">  <img loading="lazy" src="https://www.francophonie.org/sites/default/files/2026-12/10.jpg" width="2579" height="921" alt="c" /></div>
+          </div>
+
+      </div>
+
+
+  <div class="field field--name-field-mettre-en-avant-dans-l-age field--type-boolean field--label-above">
+    <div class="field__label">Mettre en avant dans l’agenda</div>
+              <div class="field__item">Désactivé</div>
+          </div>
+  <div class="item">
+  <div class="detailblock rounded bg-white p-4">
+    <h6 class="Libre-bold">Programme</h6>
+    <p class="py-4">Retrouvez le programme et les intervenants.</p>
+    <a href="https://www.francophonie.org/sites/default/files/2026-12/Programme_forum_integrite_information_chypre_2026.pdf" class="btn btn-outline-orange rounded-50">Consulter<i class="fa fa-long-arrow-right pl-2"></i></a>
+  </div>
+</div>
+
+  <div class="item">
+  <div class="detailblock rounded bg-white p-4">
+    <h6 class="Libre-bold">Suivre le Forum sur ODIL</h6>
+    <p class="py-4">La plateforme francophone des initiatives de lutte contre la désinformation.</p>
+    <a href="https://odil.org/premier-forum-francophone-sur-lintegrite-de-linformation-rendez-vous-a-chypre/" class="btn btn-outline-orange rounded-50">Découvrir<i class="fa fa-long-arrow-right pl-2"></i></a>
+  </div>
+</div>
+
+    <div class="paragraph paragraph--type--zone-reseaux-sociaux paragraph--view-mode--default">
+          
+  <div class="field field--name-field-hashtag-de-l-evenement field--type-string field--label-visually_hidden">
+    <div class="field__label visually-hidden">Hashtag de l’événement</div>
+              <div class="field__item">#FFII2026</div>
+          </div>
+
+      </div>
+
+  
+
+<div class="col-12 col-sm-6 col-lg-4 mb-4">
+  <div class="media docblock">
+    <div class="docimage mr-3">
+      <a href=""><img src="" alt="" class="img-fluid" /></a>
+    </div>
+    <div class="media-body doccontent">
+      <a href="">
+        <h6 class="Libre-bold"></h6>
+      </a>
+      <p class="year mb-0">     <br />            
+                -
+                  0 Ko
+        </p>
+    </div>
+  </div>
+</div>
+
+      <div class="row">
+    <div class="col-12 col-lg-12">
+      <div id="partner" class="owllist owl-carousel owl-theme">
+                  <div class="item">
+            <div class="partner-logo text-center">
+              <a href=""><img src="" alt="" class="img-fluid" /></a>
+            </div>
+          </div>
+              </div>
+    </div>
+  </div>
+
+
+
+  <div class="field field--name-field-public field--type-boolean field--label-above">
+    <div class="field__label">Aparait sur la page Actualités et médias</div>
+              <div class="field__item">Activé</div>
+          </div>
+
+  <div class="clearfix text-formatted field field--name-field-zone-texte-principal field--type-text-long field--label-above">
+    <div class="field__label">Zone Texte Principal</div>
+              <div class="field__item"><h3 class="h3content"><span><span><span>La lutte contre les désordres de l’information est devenue un enjeu stratégique mondial. Organisé par le gouvernement chypriote et l'OIF, le Forum francophone sur l'intégrité de l'information a pour objectif de renforcer la coopération francophone en la matière et de valoriser les expériences et expertises à l’international.</span></span></span></h3>
+
+<p>Le programme s’articule autour de trois journées thématiques, complétées par une journée de programme social et culturel.</p>
+
+<ul><li><strong>Informer : garantir l’accès à une information fiable.</strong> Les échanges porteront sur l’IA et la vérification des faits, la viabilité des médias indépendants et la communication des institutions. Au programme notamment : « Informer en 2026 : mission impossible ? » et un panel sur l’information en temps de crise et de conflit.</li>
+	<li><strong>Protéger : l’action publique en faveur d’un espace numérique intègre et de confiance.</strong> Comment lutter contre les manipulations tout en préservant les libertés publiques ? Les panels aborderont la régulation des plateformes numériques et de l’IA, ainsi que la protection contre les ingérences numériques étrangères.</li>
+	<li><strong>Éduquer : renforcer la résilience des citoyens.</strong> Place aux jeunes, avec un panel inaugural consacré à « l’info version Gen Z ». Suivront des échanges sur la pérennisation des politiques d’éducation aux médias et à l’information (EMI) et sur la manière de transformer les usages numériques en compétences.</li>
+</ul></div>
+          </div>
 ]]></content:encoded>
             <author>skanderh</author>
         </item>
@@ -5850,36 +6111,6 @@
             <content:encoded><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">D'un continent à l'autre, la longue vie d'un roman primé</span>
 <span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
 <span property="schema:dateCreated" content="2026-07-06T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">lun 06/07/2026 - 15:43</span>
-]]></content:encoded>
-            <author>skanderh</author>
-        </item>
-        <item>
-            <title><![CDATA[Des jeunes engagés pour l’autonomisation des femmes]]></title>
-            <link>https://www.francophonie.org/des-jeunes-engages-pour-lautonomisation-des-femmes-8589</link>
-            <guid isPermaLink="false">68c12365830d414583922e6f23a074781688708010913622d057da2a43ad6c79</guid>
-            <pubDate>Mon, 06 Jul 2026 15:43:13 GMT</pubDate>
-            <description><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Des jeunes engagés pour l’autonomisation des femmes</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
-<span property="schema:dateCreated" content="2026-07-06T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">lun 06/07/2026 - 15:43</span>
-]]></description>
-            <content:encoded><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Des jeunes engagés pour l’autonomisation des femmes</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
-<span property="schema:dateCreated" content="2026-07-06T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">lun 06/07/2026 - 15:43</span>
-]]></content:encoded>
-            <author>skanderh</author>
-        </item>
-        <item>
-            <title><![CDATA[Cameroun : « Savoirs et Saveurs », une ferme pédagogique au service de l’agriculture durable et de la sécurité alimentaire]]></title>
-            <link>https://www.francophonie.org/cameroun-une-ferme-pedagogique-au-service-de-lagriculture-durable-8309</link>
-            <guid isPermaLink="false">05a9c7283d5bc802cc65642056f8f9bc742baa344698e859d3920637dc0b9e46</guid>
-            <pubDate>Wed, 17 Dec 2025 15:43:13 GMT</pubDate>
-            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Cameroun : « Savoirs et Saveurs », une ferme pédagogique au service de l’agriculture durable et de la sécurité alimentaire</span>
-<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
-<span class="field field--name-created field--type-created field--label-hidden">mer 17/12/2025 - 15:43</span>
-]]></description>
-            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Cameroun : « Savoirs et Saveurs », une ferme pédagogique au service de l’agriculture durable et de la sécurité alimentaire</span>
-<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
-<span class="field field--name-created field--type-created field--label-hidden">mer 17/12/2025 - 15:43</span>
 ]]></content:encoded>
             <author>skanderh</author>
         </item>
