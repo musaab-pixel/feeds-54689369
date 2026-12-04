@@ -5,6 +5,24 @@
     "description": "RSS Factory feed \"UN News — Middle East\" (type: native)",
     "items": [
         {
+            "id": "d5b46fb6c7b531a73f83c284ee7226ae264760a34c723aa58723f95a53035064",
+            "content_html": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+            "title": "Gaza: Suspected meningitis cases quadruple",
+            "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+            "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/13-08-2026-UNICEF-Gaza-04.jpg/image560x340cropped.jpg",
+            "date_modified": "2026-12-04T12:00:00.000Z"
+        },
+        {
+            "id": "ca515f39fa0205db9b2a68b49a20065ac2889f60d5df2b41423ae5ec5632e8c4",
+            "content_html": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+            "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+            "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+            "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg",
+            "date_modified": "2026-12-04T12:00:00.000Z"
+        },
+        {
             "id": "da009c8d7696511a423652ea632fc0df3bceef644b1da878897c557f9b3eb2f4",
             "content_html": "A five-year-old boy reportedly drowned in floodwater&nbsp;in Gaza&nbsp;as&nbsp;winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.&nbsp;",
             "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",

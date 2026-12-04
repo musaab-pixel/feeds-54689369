@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"francophonie.org\" (type: native)",
     "items": [
         {
+            "id": "047340f932cb3d39e4929d09da907f093faea123521f4450737c6fcf98bb6fda",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Soutien à la distribution et la découvrabilité : appel à projets 2027</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 04/12/2026 - 15:16</span>\n",
+            "url": "https://www.francophonie.org/soutien-distribution-et-decouvrabilite-appel-a-projets-2027",
+            "title": "Soutien à la distribution et la découvrabilité : appel à projets 2027",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Soutien à la distribution et la découvrabilité : appel à projets 2027</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 04/12/2026 - 15:16</span>\n",
+            "date_modified": "2026-12-04T15:16:44.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
             "id": "ac91062b1be6365cc94cd0f83aabeb4d89dff4422416e9b1bc34d1faf23f41d9",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Maroc : « Micro-projets : Villes apprenantes »</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 04/12/2026 - 11:38</span>\n",
             "url": "https://www.francophonie.org/maroc-micro-projets-villes-apprenantes-8811",
@@ -2189,17 +2200,6 @@
             "title": "Guinée équatoriale : l’agriculture durable ouvre de nouveaux horizons à la jeunesse",
             "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Guinée équatoriale : l’agriculture durable ouvre de nouveaux horizons à la jeunesse</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-07T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">mar 07/07/2026 - 15:43</span>\n",
             "date_modified": "2026-07-07T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "9604007226c639fb352b180531d1e9d534dfde7bbf6b59d731230ba41513bd26",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Pourquoi les financements climat et biodiversité ne parviennent-ils pas toujours sur le terrain ?</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-06T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">lun 06/07/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/pourquoi-les-financements-climat-ne-parviennent-pas-toujours-sur-le-terrain-8592",
-            "title": "Pourquoi les financements climat et biodiversité ne parviennent-ils pas toujours sur le terrain ?",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Pourquoi les financements climat et biodiversité ne parviennent-ils pas toujours sur le terrain ?</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-06T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">lun 06/07/2026 - 15:43</span>\n",
-            "date_modified": "2026-07-06T15:43:13.000Z",
             "author": {
                 "name": "skanderh"
             }
