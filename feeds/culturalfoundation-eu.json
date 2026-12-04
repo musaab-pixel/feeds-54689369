@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"culturalfoundation.eu\" (type: native)",
     "items": [
         {
+            "id": "f5454a249f6b092ccc44e7417cc557ddf94d332e0278d2cf01a8122a9c56595c",
+            "content_html": "<p>The post <a href=\"https://culturalfoundation.eu/stories/ali-haydar-yesilyurt-photography/\">Ali Haydar Yeşilyurt on &#8216;The Face of Europe and The Other&#8217;</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
+            "url": "https://culturalfoundation.eu/stories/ali-haydar-yesilyurt-photography/",
+            "title": "Ali Haydar Yeşilyurt on ‘The Face of Europe and The Other’",
+            "summary": "<p>The post <a href=\"https://culturalfoundation.eu/stories/ali-haydar-yesilyurt-photography/\">Ali Haydar Yeşilyurt on &#8216;The Face of Europe and The Other&#8217;</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
+            "date_modified": "2026-12-04T08:25:02.000Z",
+            "author": {
+                "name": "friso"
+            }
+        },
+        {
             "id": "45feca4d58d92f5e3f6a6b13324b8dd638f4b63cee77c2fcadef077aa93c97f4",
             "content_html": "<p>The post <a href=\"https://culturalfoundation.eu/stories/ecf-haeu-fellowships-2026/\">Three Fellows Selected to Research Our Historical Collections</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
             "url": "https://culturalfoundation.eu/stories/ecf-haeu-fellowships-2026/",
@@ -50,10 +61,10 @@
         },
         {
             "id": "8316d3abb9a5bb2d5f4b1bb6adb732a085de7c380136b2d7db0e8c12156cf875",
-            "content_html": "<p>The post <a href=\"https://culturalfoundation.eu/stories/make-noise-by-antiwarcoalition/\">&#8216;Make Noise&#8217;, a Participatory Sound Art Project by Antiwarcoalition</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
+            "content_html": "<p>The post <a href=\"https://culturalfoundation.eu/stories/make-noise-by-antiwarcoalition/\">‘A Percussion Piece’, a Participatory Art Performance by antiwarcoalition</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
             "url": "https://culturalfoundation.eu/stories/make-noise-by-antiwarcoalition/",
-            "title": "‘Make Noise’, a Participatory Sound Art Project by Antiwarcoalition",
-            "summary": "<p>The post <a href=\"https://culturalfoundation.eu/stories/make-noise-by-antiwarcoalition/\">&#8216;Make Noise&#8217;, a Participatory Sound Art Project by Antiwarcoalition</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
+            "title": "‘A Percussion Piece’, a Participatory Art Performance by antiwarcoalition",
+            "summary": "<p>The post <a href=\"https://culturalfoundation.eu/stories/make-noise-by-antiwarcoalition/\">‘A Percussion Piece’, a Participatory Art Performance by antiwarcoalition</a> appeared first on <a href=\"https://culturalfoundation.eu\">European Cultural Foundation</a>.</p>\n",
             "date_modified": "2026-11-21T14:54:40.000Z",
             "author": {
                 "name": "friso"
