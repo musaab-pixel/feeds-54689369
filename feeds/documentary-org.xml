@@ -4,10 +4,31 @@
         <title>documentary.org</title>
         <link>https://www.documentary.org/rss.xml</link>
         <description>RSS Factory feed "documentary.org" (type: native)</description>
-        <lastBuildDate>Sat, 21 Nov 2026 06:34:28 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 16:54:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Winners Announced for the 42nd Annual IDA Documentary Awards]]></title>
+            <link>https://www.documentary.org/news-blog/winners-announced-42nd-annual-ida-documentary-awards</link>
+            <guid isPermaLink="false">0eb1ff674cea4cdf842d85832d0e69b89c5fe1901a52a3520ed188d8fb4e4eaa</guid>
+            <pubDate>Fri, 04 Dec 2026 21:01:34 GMT</pubDate>
+            <description><![CDATA[    Winners Announced for the 42nd Annual IDA Documentary Awards
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><a title="View user profile." href="https://www.documentary.org/users/admin" class="username">ida-admin</a></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-04T13:01:34-08:00" title="Friday, December 4, 2026 - 13:01" class="datetime">Fri, 12/04/2026 - 13:01</time>
+</span>
+
+
+]]></description>
+            <content:encoded><![CDATA[    Winners Announced for the 42nd Annual IDA Documentary Awards
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><a title="View user profile." href="https://www.documentary.org/users/admin" class="username">ida-admin</a></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-04T13:01:34-08:00" title="Friday, December 4, 2026 - 13:01" class="datetime">Fri, 12/04/2026 - 13:01</time>
+</span>
+
+
+]]></content:encoded>
+            <author>ida-admin</author>
+        </item>
         <item>
             <title><![CDATA[IDA Member Spotlight: Galassia Grassetto]]></title>
             <link>https://www.documentary.org/blog/ida-member-spotlight-galassia-grassetto</link>

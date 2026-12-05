@@ -4,10 +4,31 @@
         <title>Miftah Funding Bundle 6</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "Miftah Funding Bundle 6" (type: bundle)</description>
-        <lastBuildDate>Wed, 02 Dec 2026 14:36:18 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 16:54:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Winners Announced for the 42nd Annual IDA Documentary Awards]]></title>
+            <link>https://www.documentary.org/news-blog/winners-announced-42nd-annual-ida-documentary-awards</link>
+            <guid isPermaLink="false">0eb1ff674cea4cdf842d85832d0e69b89c5fe1901a52a3520ed188d8fb4e4eaa</guid>
+            <pubDate>Fri, 04 Dec 2026 21:01:34 GMT</pubDate>
+            <description><![CDATA[    Winners Announced for the 42nd Annual IDA Documentary Awards
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><a title="View user profile." href="https://www.documentary.org/users/admin" class="username">ida-admin</a></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-04T13:01:34-08:00" title="Friday, December 4, 2026 - 13:01" class="datetime">Fri, 12/04/2026 - 13:01</time>
+</span>
+
+
+]]></description>
+            <content:encoded><![CDATA[    Winners Announced for the 42nd Annual IDA Documentary Awards
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><a title="View user profile." href="https://www.documentary.org/users/admin" class="username">ida-admin</a></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-04T13:01:34-08:00" title="Friday, December 4, 2026 - 13:01" class="datetime">Fri, 12/04/2026 - 13:01</time>
+</span>
+
+
+]]></content:encoded>
+            <author>ida-admin</author>
+        </item>
         <item>
             <title><![CDATA[Meer lezen]]></title>
             <link>https://journalismfund.eu/shortage-of-justice</link>
@@ -24029,27 +24050,6 @@ window.location.href = "https://arij.net/reports/urgent-climate-warning-official
 
 ]]></content:encoded>
             <author>idastaff</author>
-        </item>
-        <item>
-            <title><![CDATA[End the Campaign of Threats Against NAZA Directors Yuval Abraham and Rachel Szor]]></title>
-            <link>https://www.documentary.org/advocacy-blog/end-campaign-threats-against-naza-directors-yuval-abraham-and-rachel-szor</link>
-            <guid isPermaLink="false">003b8fd0f161dbbecd5750ba2a54644d55eb6205697d1fcbb2443ef51b74de7a</guid>
-            <pubDate>Thu, 24 Sep 2026 14:44:35 GMT</pubDate>
-            <description><![CDATA[    End the Campaign of Threats Against NAZA Directors Yuval Abraham and Rachel Szor
-<span class="field field--name-uid field--type-entity-reference field--label-hidden"><a title="View user profile." href="https://www.documentary.org/dominic-asmall-willsdon" class="username">dominicwillsdon</a></span>
-<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-09-24T07:44:35-07:00" title="Thursday, September 24, 2026 - 07:44" class="datetime">Thu, 09/24/2026 - 07:44</time>
-</span>
-
-
-]]></description>
-            <content:encoded><![CDATA[    End the Campaign of Threats Against NAZA Directors Yuval Abraham and Rachel Szor
-<span class="field field--name-uid field--type-entity-reference field--label-hidden"><a title="View user profile." href="https://www.documentary.org/dominic-asmall-willsdon" class="username">dominicwillsdon</a></span>
-<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-09-24T07:44:35-07:00" title="Thursday, September 24, 2026 - 07:44" class="datetime">Thu, 09/24/2026 - 07:44</time>
-</span>
-
-
-]]></content:encoded>
-            <author>dominicwillsdon</author>
         </item>
     </channel>
 </rss>
