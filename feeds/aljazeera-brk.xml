@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 05 Dec 2026 15:25:44 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 15:38:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: الجيش اللبناني ينفذ تدابير أمنية مشددة في طريق سليم سلام ببيروت…]]></title>
+            <link>https://t.me/aljazeeraBrk/247888</link>
+            <guid isPermaLink="false">d441279bf523367d623bcc6d03bfd49efca1a7c2ce404847a1c9f5a33211bedf</guid>
+            <pubDate>Sat, 05 Dec 2026 15:35:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: الجيش اللبناني ينفذ تدابير أمنية مشددة في طريق سليم سلام ببيروت بعد قطعه من مناصري حزب_الله]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: الجيش اللبناني ينفذ تدابير أمنية مشددة في طريق سليم سلام ببيروت بعد قطعه من مناصري حزب_الله]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: غارات جوية تستهدف محطة الصباحة التابعة…]]></title>
             <link>https://t.me/aljazeeraBrk/247887</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 03 Dec 2026 06:32:02 GMT</pubDate>
             <description><![CDATA[لجنة طوارئ الشتاء في غزة: تضرر 67 موقعا ومخيما للنازحين جراء تجمعات المياه والسيول ما أثر على نحو 5 آلاف أسرة]]></description>
             <content:encoded><![CDATA[لجنة طوارئ الشتاء في غزة: تضرر 67 موقعا ومخيما للنازحين جراء تجمعات المياه والسيول ما أثر على نحو 5 آلاف أسرة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حرس الحدود الإيراني: أحبطنا محاولة عدد من عناصر حزب الحياة الحرة الكردستاني…]]></title>
-            <link>https://t.me/aljazeeraBrk/247511</link>
-            <guid isPermaLink="false">5a9441ec4891038e3403399da7e1dc0b5671a092c3aa717dcc0c62e5a8b98686</guid>
-            <pubDate>Thu, 03 Dec 2026 06:25:02 GMT</pubDate>
-            <description><![CDATA[حرس الحدود الإيراني: أحبطنا محاولة عدد من عناصر حزب الحياة الحرة الكردستاني التسلل إلى الأراضي الإيرانية]]></description>
-            <content:encoded><![CDATA[حرس الحدود الإيراني: أحبطنا محاولة عدد من عناصر حزب الحياة الحرة الكردستاني التسلل إلى الأراضي الإيرانية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
