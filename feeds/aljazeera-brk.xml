@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 05 Dec 2026 15:38:10 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 15:50:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طريق بشارة الخوري في العاصمة اللبنانية…]]></title>
+            <link>https://t.me/aljazeeraBrk/247889</link>
+            <guid isPermaLink="false">773d3460196c537ac493a3f509e31abba91a22ec4afdfdbaaea5f1f89ee2f353</guid>
+            <pubDate>Sat, 05 Dec 2026 15:39:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طريق بشارة الخوري في العاصمة اللبنانية بيروت]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طريق بشارة الخوري في العاصمة اللبنانية بيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: الجيش اللبناني ينفذ تدابير أمنية مشددة في طريق سليم سلام ببيروت…]]></title>
             <link>https://t.me/aljazeeraBrk/247888</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 03 Dec 2026 06:47:02 GMT</pubDate>
             <description><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بإصابته في قصف إسرائيلي على منزل بمدينة خان يونس قبل أيام]]></description>
             <content:encoded><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بإصابته في قصف إسرائيلي على منزل بمدينة خان يونس قبل أيام]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[لجنة طوارئ الشتاء في غزة: تضرر 67 موقعا ومخيما للنازحين جراء تجمعات المياه…]]></title>
-            <link>https://t.me/aljazeeraBrk/247512</link>
-            <guid isPermaLink="false">c8bdf4ee6eb8196fa03bc08817acd38dd2d5d9d6503ab1a7b016f3e39378ee8c</guid>
-            <pubDate>Thu, 03 Dec 2026 06:32:02 GMT</pubDate>
-            <description><![CDATA[لجنة طوارئ الشتاء في غزة: تضرر 67 موقعا ومخيما للنازحين جراء تجمعات المياه والسيول ما أثر على نحو 5 آلاف أسرة]]></description>
-            <content:encoded><![CDATA[لجنة طوارئ الشتاء في غزة: تضرر 67 موقعا ومخيما للنازحين جراء تجمعات المياه والسيول ما أثر على نحو 5 آلاف أسرة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
