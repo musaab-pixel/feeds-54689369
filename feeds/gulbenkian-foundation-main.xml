@@ -4,7 +4,7 @@
         <title>gulbenkian.pt</title>
         <link>https://gulbenkian.pt/en/</link>
         <description>RSS Factory feed "gulbenkian.pt" (type: website)</description>
-        <lastBuildDate>Fri, 04 Dec 2026 06:45:03 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 09:43:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -209,6 +209,103 @@ Online – 2 days before (Cartão Gulbenkian Mais) and 1 day before (Cartão Gul
 <h3 class="fcg-card__title">
 				Camila Mandillo			</h3>]]></content:encoded>
             <enclosure url="https://gulbenkian.pt/wp-content/uploads/sites/3/2026/05/53_Amelio_Trio_8_Ir_ne_Zandel-filtro_4x3-1-576x432.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Camila Mandillo 14 Mar 2027 / 19:00]]></title>
+            <link>https://gulbenkian.pt/en/agenda/camila-mandillo/</link>
+            <guid isPermaLink="false">cda17fc1fcd0d754f8f35c33e18c062bdb6183d9fd939f1f442ba803941fb310</guid>
+            <pubDate>Sun, 14 Mar 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[<h2 class="assist">Event Slider</h2>
+<h4 class="assist">Date</h4>
+<ul class="fcg-event-schedule">
+					<li class="fcg-event-schedule__item">
+						<span x-cloak="" x-show="isCancelled() || isSoldOut()">
+							<span x-bind="sessionStartTime">
+								19:00							</span>
+							/
+							<span class="tw-text-red-500" x-cloak="" x-show="isCancelled()">
+								Cancelled							</span>
+							<span class="tw-text-red-500" x-cloak="" x-show="!isCancelled()">
+								Sold out							</span>
+						</span>
+						<span x-show="!(isCancelled() || isSoldOut())">
+															<span x-bind="sessionDuration">
+									Sunday, 19:00								</span>
+													</span>
+					</li>
+				</ul>
+<h4 class="assist">Location</h4>
+<h4 class="assist">Pricing</h4>
+<p class="tw-mb-3">Ticket collection, subject to room capacity
+(max. 2 per person):</p>
+<p>In-person – 2 hours before<br>
+Online – 2 days before (Cartão Gulbenkian Mais) and 1 day before (Cartão Gulbenkian), from 10:00.</p>
+<ul class="fcg-list-unstyled">
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Filipe Gaio Pereira									</span>
+											<span class="tw-ml-xs tw-text-sm">Piano</span>
+							</li>
+			</ul>
+<h4 class="fcg-programme__title">Olivier Messiaen</h4>
+<h4 class="fcg-programme__title">Richard Strauss</h4>
+<h4 class="fcg-programme__title">Ruth Schönthal</h4>
+<h4 class="fcg-programme__title">Olivier Messiaen</h4>
+<h4 class="fcg-programme__title">Bushra El-Turk</h4>
+<h4 class="fcg-programme__title">György Ligeti</h4>
+<p class="small">* Co-commissioned by Fundação Calouste Gulbenkian, Bozar Brussels and Casa da Música, with the support of ECHO</p>
+<p class="small">Camila Mandillo is nominated by Fundação Calouste Gulbenkian, Bozar Brussels and Casa da Música</p>
+<p>As a member of the <a href="https://www.concerthallorganisation.eu/organisation" target="_blank" rel="noopener">ECHO – European Concert Hall Organisation</a> network, comprising a group of prestigious concert halls across Europe, the Calouste Gulbenkian Foundation is once again opening its doors to receive the <a href="https://www.concerthallorganisation.eu/risingStars" target="_blank" rel="noopener">Rising Stars cycle</a>.</p>
+<p>Throughout a musically intense day, the focus will be on the rising stars of contemporary interpretation and music creation, and the public will be able to see live the exceptionality of some of the youngsters selected to be part of the Rising Stars. Once again, the programme privileges the diversity of proposals, with performances by musicians of exceptional talent. In the context of Open Doors, a varied programme and a festive musical atmosphere is provided in an informal setting.</p>
+<h3 class="fcg-sponsors__title">Sponsor Gulbenkian Music</h3>
+<p class="tw-text-xs tw-mb-0">
+		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>]]></description>
+            <content:encoded><![CDATA[<h2 class="assist">Event Slider</h2>
+<h4 class="assist">Date</h4>
+<ul class="fcg-event-schedule">
+					<li class="fcg-event-schedule__item">
+						<span x-cloak="" x-show="isCancelled() || isSoldOut()">
+							<span x-bind="sessionStartTime">
+								19:00							</span>
+							/
+							<span class="tw-text-red-500" x-cloak="" x-show="isCancelled()">
+								Cancelled							</span>
+							<span class="tw-text-red-500" x-cloak="" x-show="!isCancelled()">
+								Sold out							</span>
+						</span>
+						<span x-show="!(isCancelled() || isSoldOut())">
+															<span x-bind="sessionDuration">
+									Sunday, 19:00								</span>
+													</span>
+					</li>
+				</ul>
+<h4 class="assist">Location</h4>
+<h4 class="assist">Pricing</h4>
+<p class="tw-mb-3">Ticket collection, subject to room capacity
+(max. 2 per person):</p>
+<p>In-person – 2 hours before<br>
+Online – 2 days before (Cartão Gulbenkian Mais) and 1 day before (Cartão Gulbenkian), from 10:00.</p>
+<ul class="fcg-list-unstyled">
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Filipe Gaio Pereira									</span>
+											<span class="tw-ml-xs tw-text-sm">Piano</span>
+							</li>
+			</ul>
+<h4 class="fcg-programme__title">Olivier Messiaen</h4>
+<h4 class="fcg-programme__title">Richard Strauss</h4>
+<h4 class="fcg-programme__title">Ruth Schönthal</h4>
+<h4 class="fcg-programme__title">Olivier Messiaen</h4>
+<h4 class="fcg-programme__title">Bushra El-Turk</h4>
+<h4 class="fcg-programme__title">György Ligeti</h4>
+<p class="small">* Co-commissioned by Fundação Calouste Gulbenkian, Bozar Brussels and Casa da Música, with the support of ECHO</p>
+<p class="small">Camila Mandillo is nominated by Fundação Calouste Gulbenkian, Bozar Brussels and Casa da Música</p>
+<p>As a member of the <a href="https://www.concerthallorganisation.eu/organisation" target="_blank" rel="noopener">ECHO – European Concert Hall Organisation</a> network, comprising a group of prestigious concert halls across Europe, the Calouste Gulbenkian Foundation is once again opening its doors to receive the <a href="https://www.concerthallorganisation.eu/risingStars" target="_blank" rel="noopener">Rising Stars cycle</a>.</p>
+<p>Throughout a musically intense day, the focus will be on the rising stars of contemporary interpretation and music creation, and the public will be able to see live the exceptionality of some of the youngsters selected to be part of the Rising Stars. Once again, the programme privileges the diversity of proposals, with performances by musicians of exceptional talent. In the context of Open Doors, a varied programme and a festive musical atmosphere is provided in an informal setting.</p>
+<h3 class="fcg-sponsors__title">Sponsor Gulbenkian Music</h3>
+<p class="tw-text-xs tw-mb-0">
+		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>]]></content:encoded>
+            <enclosure url="https://gulbenkian.pt/wp-content/uploads/sites/3/2026/05/54_Camila-Mandillo_Filtro_4x3-1-576x432.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Petar Pejčić 13 Mar 2027 / 15:00]]></title>
