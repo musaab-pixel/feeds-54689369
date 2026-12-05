@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 05 Dec 2026 17:17:38 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 17:30:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وزير الداخلية اللبناني: إصابة عدد من عناصر قوى الأمن الداخلي في اعتداء عليهم…]]></title>
+            <link>https://t.me/aljazeeraBrk/247907</link>
+            <guid isPermaLink="false">5e9459c22e20abaad22b38530b1af97a0afe0be6d4d84d96b980f5c025c8cb65</guid>
+            <pubDate>Sat, 05 Dec 2026 17:28:02 GMT</pubDate>
+            <description><![CDATA[وزير الداخلية اللبناني: إصابة عدد من عناصر قوى الأمن الداخلي في اعتداء عليهم بمنطقة بشارة الخوري في بيروت]]></description>
+            <content:encoded><![CDATA[وزير الداخلية اللبناني: إصابة عدد من عناصر قوى الأمن الداخلي في اعتداء عليهم بمنطقة بشارة الخوري في بيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[رئيس البرلمان اللبناني: العلاقة بين حركة أمل وحزب الله استراتيجية وأي تباين في…]]></title>
             <link>https://t.me/aljazeeraBrk/247906</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 03 Dec 2026 10:53:02 GMT</pubDate>
             <description><![CDATA[وزارة الدفاع السورية: استشهاد ضباط بسبب خطأ بمشروع عسكري خلال متابعة تدريبات بمعسكر للبحرية في السعودية]]></description>
             <content:encoded><![CDATA[وزارة الدفاع السورية: استشهاد ضباط بسبب خطأ بمشروع عسكري خلال متابعة تدريبات بمعسكر للبحرية في السعودية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[قائد قوة الاستقرار الدولية في غزة: لن نقوم بأي شيء يعوق قدرات الجيش الإسرائيلي…]]></title>
-            <link>https://t.me/aljazeeraBrk/247530</link>
-            <guid isPermaLink="false">c0a7a7d56f65329a8cc194a522c33e87ac9734a46d760be54c98aa2de8bc5a02</guid>
-            <pubDate>Thu, 03 Dec 2026 10:33:01 GMT</pubDate>
-            <description><![CDATA[قائد قوة الاستقرار الدولية في غزة: لن نقوم بأي شيء يعوق قدرات الجيش الإسرائيلي على التعامل مع التهديدات]]></description>
-            <content:encoded><![CDATA[قائد قوة الاستقرار الدولية في غزة: لن نقوم بأي شيء يعوق قدرات الجيش الإسرائيلي على التعامل مع التهديدات]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
