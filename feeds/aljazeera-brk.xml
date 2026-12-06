@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 06 Dec 2026 07:32:25 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 07:44:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مجمع ناصر الطبي: إصابة فلسطينية بجراح خطيرة برصاص قوات الاحتلال خارج مناطق…]]></title>
+            <link>https://t.me/aljazeeraBrk/247983</link>
+            <guid isPermaLink="false">423d1713a571a1baa418394777b59b48f99031480d21cfaf5caf41ef1a5c4e63</guid>
+            <pubDate>Sun, 06 Dec 2026 07:34:02 GMT</pubDate>
+            <description><![CDATA[مجمع ناصر الطبي: إصابة فلسطينية بجراح خطيرة برصاص قوات الاحتلال خارج مناطق سيطرتها في مواصي خان يونس]]></description>
+            <content:encoded><![CDATA[مجمع ناصر الطبي: إصابة فلسطينية بجراح خطيرة برصاص قوات الاحتلال خارج مناطق سيطرتها في مواصي خان يونس]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الرئيس اللبناني: أدعو المعنيين إلى وقف أي ممارسات من شأنها تصعيد التوتر وتعريض…]]></title>
             <link>https://t.me/aljazeeraBrk/247982</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 04 Dec 2026 10:38:02 GMT</pubDate>
             <description><![CDATA[حماس: الأزمات الإنسانية والفيضانات في غزة نتاج سياسات الاحتلال وتدميره البنية التحتية والخدمات الأساسية]]></description>
             <content:encoded><![CDATA[حماس: الأزمات الإنسانية والفيضانات في غزة نتاج سياسات الاحتلال وتدميره البنية التحتية والخدمات الأساسية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الجيش اللبناني: إصابة 3 عسكريين إثر إلقاء قنبلة يدوية وإطلاق نار أثناء…]]></title>
-            <link>https://t.me/aljazeeraBrk/247612</link>
-            <guid isPermaLink="false">028c4e70cdd45ceb2fc521828faeddcf03e1e631d294c90ce7bbb182300154c4</guid>
-            <pubDate>Fri, 04 Dec 2026 07:14:02 GMT</pubDate>
-            <description><![CDATA[الجيش اللبناني: إصابة 3 عسكريين إثر إلقاء قنبلة يدوية وإطلاق نار أثناء الاحتجاجات على طريق المطار]]></description>
-            <content:encoded><![CDATA[الجيش اللبناني: إصابة 3 عسكريين إثر إلقاء قنبلة يدوية وإطلاق نار أثناء الاحتجاجات على طريق المطار]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
