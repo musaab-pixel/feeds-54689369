@@ -5,6 +5,61 @@
     "description": "RSS Factory feed \"francophonie.org\" (type: native)",
     "items": [
         {
+            "id": "500155717f44b89d8187b24ceada5f5c38419fa7bf185efd212e7818c25a768b",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Faire vivre les musiques francophones : des scènes aux plateformes numériques</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 14:29</span>\n",
+            "url": "https://www.francophonie.org/faire-vivre-les-musiques-francophones-des-scenes-aux-plateformes-numeriques-8827",
+            "title": "Faire vivre les musiques francophones : des scènes aux plateformes numériques",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Faire vivre les musiques francophones : des scènes aux plateformes numériques</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 14:29</span>\n",
+            "date_modified": "2026-12-07T14:29:04.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
+            "id": "68309650a8eab1909d841e0324546e0e05ac9278ada9e3876cfb78f1bf07f1b6",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Publication : Guide et glossaire du Conseil des droits de l’Homme</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 13:51</span>\n",
+            "url": "https://www.francophonie.org/publication-guide-et-glossaire-du-conseil-des-droits-de-l-homme-8826",
+            "title": "Publication : Guide et glossaire du Conseil des droits de l’Homme",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Publication : Guide et glossaire du Conseil des droits de l’Homme</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 13:51</span>\n",
+            "date_modified": "2026-12-07T13:51:14.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
+            "id": "483bfd16021b286cccd97af1464da187ac5ee6f6492b5d2c344653667b320510",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Guide et Glossaire du Conseil des droits de l’Homme - Tome 1 - Mécanismes et procédures</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 13:49</span>\n\n  <div class=\"field field--name-field-document-ressource field--type-file field--label-above\">\n    <div class=\"field__label\">Document</div>\n              <div class=\"field__item\">\n<span class=\"file file--mime-application-pdf file--application-pdf\"> <a href=\"https://www.francophonie.org/sites/default/files/2026-12/Guide_CDH_2026_Tome_1_mecanismes_procedures.pdf\" type=\"application/pdf\">Guide_CDH_2026_Tome_1_mecanismes_procedures.pdf</a></span>\n</div>\n          </div>\n\n  <div class=\"field field--name-field-public field--type-boolean field--label-above\">\n    <div class=\"field__label\">Aparait sur la page ressources</div>\n              <div class=\"field__item\">Publié</div>\n          </div>\n\n  <div class=\"field field--name-field-field-type-de-ressource field--type-entity-reference field--label-above\">\n    <div class=\"field__label\">Type de ressource</div>\n          <div class=\"field__items\">\n              <div class=\"field__item\"><a href=\"https://www.francophonie.org/taxonomy/term/409\" hreflang=\"fr\">Affaires politiques et gouvernance démocratique</a></div>\n              </div>\n      </div>\n",
+            "url": "https://www.francophonie.org/node/8825",
+            "title": "Guide et Glossaire du Conseil des droits de l’Homme - Tome 1 - Mécanismes et procédures",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Guide et Glossaire du Conseil des droits de l’Homme - Tome 1 - Mécanismes et procédures</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 13:49</span>\n\n  <div class=\"field field--name-field-document-ressource field--type-file field--label-above\">\n    <div class=\"field__label\">Document</div>\n              <div class=\"field__item\">\n<span class=\"file file--mime-application-pdf file--application-pdf\"> <a href=\"https://www.francophonie.org/sites/default/files/2026-12/Guide_CDH_2026_Tome_1_mecanismes_procedures.pdf\" type=\"application/pdf\">Guide_CDH_2026_Tome_1_mecanismes_procedures.pdf</a></span>\n</div>\n          </div>\n\n  <div class=\"field field--name-field-public field--type-boolean field--label-above\">\n    <div class=\"field__label\">Aparait sur la page ressources</div>\n              <div class=\"field__item\">Publié</div>\n          </div>\n\n  <div class=\"field field--name-field-field-type-de-ressource field--type-entity-reference field--label-above\">\n    <div class=\"field__label\">Type de ressource</div>\n          <div class=\"field__items\">\n              <div class=\"field__item\"><a href=\"https://www.francophonie.org/taxonomy/term/409\" hreflang=\"fr\">Affaires politiques et gouvernance démocratique</a></div>\n              </div>\n      </div>\n",
+            "date_modified": "2026-12-07T13:49:49.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
+            "id": "c9f996e17b776af7d606cd03df3d3dea365991667d062bc63da3c90916d6d5fd",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Guide et Glossaire du Conseil des droits de l’Homme - Tome 2 - Glossaire</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 13:46</span>\n\n  <div class=\"field field--name-field-document-ressource field--type-file field--label-above\">\n    <div class=\"field__label\">Document</div>\n              <div class=\"field__item\">\n<span class=\"file file--mime-application-pdf file--application-pdf\"> <a href=\"https://www.francophonie.org/sites/default/files/2026-12/Guide_CDH_2026_Tome_2_Glossaire_bilingue.pdf\" type=\"application/pdf\">Guide_CDH_2026_Tome_2_Glossaire_bilingue.pdf</a></span>\n</div>\n          </div>\n\n  <div class=\"field field--name-field-public field--type-boolean field--label-above\">\n    <div class=\"field__label\">Aparait sur la page ressources</div>\n              <div class=\"field__item\">Publié</div>\n          </div>\n\n  <div class=\"field field--name-field-field-type-de-ressource field--type-entity-reference field--label-above\">\n    <div class=\"field__label\">Type de ressource</div>\n          <div class=\"field__items\">\n              <div class=\"field__item\"><a href=\"https://www.francophonie.org/taxonomy/term/409\" hreflang=\"fr\">Affaires politiques et gouvernance démocratique</a></div>\n              </div>\n      </div>\n",
+            "url": "https://www.francophonie.org/node/8824",
+            "title": "Guide et Glossaire du Conseil des droits de l’Homme - Tome 2 - Glossaire",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Guide et Glossaire du Conseil des droits de l’Homme - Tome 2 - Glossaire</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 13:46</span>\n\n  <div class=\"field field--name-field-document-ressource field--type-file field--label-above\">\n    <div class=\"field__label\">Document</div>\n              <div class=\"field__item\">\n<span class=\"file file--mime-application-pdf file--application-pdf\"> <a href=\"https://www.francophonie.org/sites/default/files/2026-12/Guide_CDH_2026_Tome_2_Glossaire_bilingue.pdf\" type=\"application/pdf\">Guide_CDH_2026_Tome_2_Glossaire_bilingue.pdf</a></span>\n</div>\n          </div>\n\n  <div class=\"field field--name-field-public field--type-boolean field--label-above\">\n    <div class=\"field__label\">Aparait sur la page ressources</div>\n              <div class=\"field__item\">Publié</div>\n          </div>\n\n  <div class=\"field field--name-field-field-type-de-ressource field--type-entity-reference field--label-above\">\n    <div class=\"field__label\">Type de ressource</div>\n          <div class=\"field__items\">\n              <div class=\"field__item\"><a href=\"https://www.francophonie.org/taxonomy/term/409\" hreflang=\"fr\">Affaires politiques et gouvernance démocratique</a></div>\n              </div>\n      </div>\n",
+            "date_modified": "2026-12-07T13:46:10.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
+            "id": "e6379c7905e6d79d416baf43bfb4f176cb3351610f7ac43e83bb52548a6e3cf4",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Maurice mise sur la Francophonie pour structurer son marché carbone</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 12:59</span>\n",
+            "url": "https://www.francophonie.org/maurice-mise-sur-la-francophonie-pour-structurer-son-marche-carbone-8823",
+            "title": "Maurice mise sur la Francophonie pour structurer son marché carbone",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Maurice mise sur la Francophonie pour structurer son marché carbone</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 12:59</span>\n",
+            "date_modified": "2026-12-07T12:59:31.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
             "id": "f5da84cdf96d5ba444262d952d282d92eea318b2199886641f052c4c55e30ba8",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">L’OIF accompagne l’Autriche dans la préparation de son mandat au Conseil de sécurité des Nations Unies</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 11:19</span>\n",
             "url": "https://www.francophonie.org/accompagnement-autriche-preparation-mandat-conseil-securite-onu-8816",
@@ -2147,61 +2202,6 @@
             "date_modified": "2026-07-24T10:21:55.000Z",
             "author": {
                 "name": "Montresor"
-            }
-        },
-        {
-            "id": "acc7ecf79ff4c100e2e9983f0b266939c485f48d858600b4e1ac273b406d18c0",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Les Xes Jeux de la Francophonie entrent dans leur dernière année de préparation</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/88\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">Montresor</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-23T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">jeu 23/07/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/les-xes-jeux-de-la-francophonie-entrent-dans-leur-derniere-annee-de-preparation-8602",
-            "title": "Les Xes Jeux de la Francophonie entrent dans leur dernière année de préparation",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Les Xes Jeux de la Francophonie entrent dans leur dernière année de préparation</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/88\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">Montresor</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-23T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">jeu 23/07/2026 - 15:43</span>\n",
-            "date_modified": "2026-07-23T15:43:13.000Z",
-            "author": {
-                "name": "Montresor"
-            }
-        },
-        {
-            "id": "4da15d4f0e868707cdffb4af35c209cde8dc3836dd5c890016408a8a2e8be36a",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Clôture des formations technique, linguistique et interculturelle des militaires tchadiens en instance de déploiement en Haïti </span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-20T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">lun 20/07/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/cloture-formations-militaires-tchadiens-en-haiti-8609",
-            "title": "Clôture des formations technique, linguistique et interculturelle des militaires tchadiens en instance de déploiement en Haïti",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Clôture des formations technique, linguistique et interculturelle des militaires tchadiens en instance de déploiement en Haïti </span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-20T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">lun 20/07/2026 - 15:43</span>\n",
-            "date_modified": "2026-07-20T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "c6a637c7c6ce812593baf7eac60d8e4621351dc06488fd56e009505617d0f1bc",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">New York : l'OIF et l'OCDE appellent à lever les obstacles à l'accès aux financements climat et biodiversité</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-15T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">mer 15/07/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/new-york-appel-OIF-OCDE-a-lever-obstacles-acces-financements-climat-8610",
-            "title": "New York : l'OIF et l'OCDE appellent à lever les obstacles à l'accès aux financements climat et biodiversité",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">New York : l'OIF et l'OCDE appellent à lever les obstacles à l'accès aux financements climat et biodiversité</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-15T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">mer 15/07/2026 - 15:43</span>\n",
-            "date_modified": "2026-07-15T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "4019801b59b0a80eb3778f8612cdd7c4f280b4f027676a95d078a75bff953011",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">En Macédoine du Nord, l’OIF accompagne les enseignants de et en français des Balkans</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-13T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">lun 13/07/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/en-macedoine-du-nord-l-oif-accompagne-les-enseignants-de-et-en-francais-des-balkans-8600",
-            "title": "En Macédoine du Nord, l’OIF accompagne les enseignants de et en français des Balkans",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">En Macédoine du Nord, l’OIF accompagne les enseignants de et en français des Balkans</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-13T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">lun 13/07/2026 - 15:43</span>\n",
-            "date_modified": "2026-07-13T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "bb975b859e2dd22a20223b0441c4382ac0951a7fc0f440eefbc1c424f36879a7",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Quelles synergies dans la Francophonie face à la résurgence de la peine de mort ?</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-10T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 10/07/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/quelles-synergies-dans-la-francophonie-face-a-la-resurgence-de-la-peine-de-mort-8598",
-            "title": "Quelles synergies dans la Francophonie face à la résurgence de la peine de mort ?",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Quelles synergies dans la Francophonie face à la résurgence de la peine de mort ?</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-10T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 10/07/2026 - 15:43</span>\n",
-            "date_modified": "2026-07-10T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
             }
         }
     ]
