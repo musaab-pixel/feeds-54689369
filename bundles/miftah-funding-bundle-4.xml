@@ -4,10 +4,107 @@
         <title>Miftah Funding Bundle 4</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "Miftah Funding Bundle 4" (type: bundle)</description>
-        <lastBuildDate>Sun, 06 Dec 2026 07:33:39 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 08:16:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Silent Night 20 Mar 2027 / 17:00]]></title>
+            <link>https://gulbenkian.pt/en/agenda/silent-night/</link>
+            <guid isPermaLink="false">b835b9d0166e6102331aa4484f02e2700f78178ed82c4bf1a189b93c712edc9d</guid>
+            <pubDate>Sat, 20 Mar 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[<ul class="fcg-list-unstyled">
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Metropolitan Opera Orchestra									</span>
+										</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Dalia Stasevska									</span>
+											<span class="tw-ml-xs tw-text-sm">Conductor</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											James Robinson									</span>
+											<span class="tw-ml-xs tw-text-sm">Direction</span>
+							</li>
+			</ul>
+<h4 class="fcg-programme__title">Kevin Puts</h4>
+<p>Following the production of Kevin Puts’s opera The Hours, an adaptation of Michael Cunningham’s novel of the same name, the Metropolitan Opera in New York returns to the American composer, this time with a production of his first opera, Silent Night, awarded the Pulitzer Prize in 2012. The Guardian described Silent Night as ‘an overwhelming emotional experience’, inspired by the true story of the Christmas truce on the battlefield in 1914. Conducted by Dalia Stasevska, the production stars Elza van den Heever, Ben Bliss and Rolando Villazón in the leading roles.</p>
+<h2 class="fcg-section__title" id="credits">
+			<span>Credits</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Close</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p class="tw-text-22 tw-font-sans tw-mb-1">Cast</p>
+<p>Elza van den Heever<br>
+Ben Bliss<br>
+Rolando Villazón<br>
+Ben Reisinger<br>
+Mattia Olivieri<br>
+Justin Austin<br>
+Ryan McKinny<br>
+Kyle Ketelsen</p>
+<h3 class="fcg-sponsors__title">Sponsor Gulbenkian Music</h3>
+<p class="tw-text-xs tw-mb-0">
+		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>]]></description>
+            <content:encoded><![CDATA[<ul class="fcg-list-unstyled">
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Metropolitan Opera Orchestra									</span>
+										</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Dalia Stasevska									</span>
+											<span class="tw-ml-xs tw-text-sm">Conductor</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											James Robinson									</span>
+											<span class="tw-ml-xs tw-text-sm">Direction</span>
+							</li>
+			</ul>
+<h4 class="fcg-programme__title">Kevin Puts</h4>
+<p>Following the production of Kevin Puts’s opera The Hours, an adaptation of Michael Cunningham’s novel of the same name, the Metropolitan Opera in New York returns to the American composer, this time with a production of his first opera, Silent Night, awarded the Pulitzer Prize in 2012. The Guardian described Silent Night as ‘an overwhelming emotional experience’, inspired by the true story of the Christmas truce on the battlefield in 1914. Conducted by Dalia Stasevska, the production stars Elza van den Heever, Ben Bliss and Rolando Villazón in the leading roles.</p>
+<h2 class="fcg-section__title" id="credits">
+			<span>Credits</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Close</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p class="tw-text-22 tw-font-sans tw-mb-1">Cast</p>
+<p>Elza van den Heever<br>
+Ben Bliss<br>
+Rolando Villazón<br>
+Ben Reisinger<br>
+Mattia Olivieri<br>
+Justin Austin<br>
+Ryan McKinny<br>
+Kyle Ketelsen</p>
+<h3 class="fcg-sponsors__title">Sponsor Gulbenkian Music</h3>
+<p class="tw-text-xs tw-mb-0">
+		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>]]></content:encoded>
+            <enclosure url="https://gulbenkian.pt/wp-content/uploads/sites/3/2026/05/57_MET_Silent_1849_4x3-1-576x432.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Grigory Sokolov 15 Mar 2027 / 20:00]]></title>
             <link>https://gulbenkian.pt/en/agenda/grigory-sokolov-11/</link>
@@ -14640,13 +14737,6 @@ Enter your email to get reminders about upcoming deadlines for Scholarship at th
             <guid isPermaLink="false">e70d75327fcc94de35aace6190ad9b3fed27b2d84a96439554a0b80dcd46130a</guid>
             <pubDate>Sun, 08 Nov 2026 15:28:19 GMT</pubDate>
             <enclosure url="https://www.jrct.org.uk/userfiles/s/spacer.gif" length="0" type="image/gif"/>
-        </item>
-        <item>
-            <title><![CDATA[We're recruiting: Communications and engagement officer, reparations]]></title>
-            <link>https://www.jrct.org.uk/communications-engagement-officer-reparations</link>
-            <guid isPermaLink="false">a86f26e9b74381c7bb128ae08e89d6101e886462282165492e2a687f3fa01239</guid>
-            <pubDate>Sun, 08 Nov 2026 14:02:41 GMT</pubDate>
-            <enclosure url="https://www.jrct.org.uk/userfiles/News/Recruitment%20comms%20engagement%20reparations.png" length="0" type="image/png"/>
         </item>
     </channel>
 </rss>
