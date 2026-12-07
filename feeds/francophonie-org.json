@@ -5,6 +5,39 @@
     "description": "RSS Factory feed \"francophonie.org\" (type: native)",
     "items": [
         {
+            "id": "f5da84cdf96d5ba444262d952d282d92eea318b2199886641f052c4c55e30ba8",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">L’OIF accompagne l’Autriche dans la préparation de son mandat au Conseil de sécurité des Nations Unies</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 11:19</span>\n",
+            "url": "https://www.francophonie.org/accompagnement-autriche-preparation-mandat-conseil-securite-onu-8816",
+            "title": "L’OIF accompagne l’Autriche dans la préparation de son mandat au Conseil de sécurité des Nations Unies",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">L’OIF accompagne l’Autriche dans la préparation de son mandat au Conseil de sécurité des Nations Unies</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 11:19</span>\n",
+            "date_modified": "2026-12-07T11:19:23.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
+            "id": "31638a44fd99d1d313cd3a6f4cde437450edfc0f3a80a9a2a20c33d554b67e79",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">L’OIF à la 17e Conférence des ministres de l'Emploi et de la Formation professionnelle de l'UEMOA</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 10:54</span>\n",
+            "url": "https://www.francophonie.org/17e-conference-ministres-emploi-et-formation-professionnelle-uemoa-8815",
+            "title": "L’OIF à la 17e Conférence des ministres de l'Emploi et de la Formation professionnelle de l'UEMOA",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">L’OIF à la 17e Conférence des ministres de l'Emploi et de la Formation professionnelle de l'UEMOA</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 10:54</span>\n",
+            "date_modified": "2026-12-07T10:54:10.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
+            "id": "d94f21d0a55e98aba6199c322538bf6e5b75ef9395692e095fb898f91b957d19",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Togo : l’OIF accompagne l’usage de l'intelligence artificielle dans l'ETFP</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 10:52</span>\n",
+            "url": "https://www.francophonie.org/togo-accompagnement-usage-intelligence-artificielle-etfp-8814",
+            "title": "Togo : l’OIF accompagne l’usage de l'intelligence artificielle dans l'ETFP",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Togo : l’OIF accompagne l’usage de l'intelligence artificielle dans l'ETFP</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">lun 07/12/2026 - 10:52</span>\n",
+            "date_modified": "2026-12-07T10:52:04.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
             "id": "047340f932cb3d39e4929d09da907f093faea123521f4450737c6fcf98bb6fda",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Soutien à la distribution et la découvrabilité : appel à projets 2027</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 04/12/2026 - 15:16</span>\n",
             "url": "https://www.francophonie.org/soutien-distribution-et-decouvrabilite-appel-a-projets-2027",
@@ -2167,39 +2200,6 @@
             "title": "Quelles synergies dans la Francophonie face à la résurgence de la peine de mort ?",
             "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Quelles synergies dans la Francophonie face à la résurgence de la peine de mort ?</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-10T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 10/07/2026 - 15:43</span>\n",
             "date_modified": "2026-07-10T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "00fc8320bda80934b9496c0c65b08b477b01efd5bbae989297b3165c9975fd97",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Forum D-CLIC en Mauritanie</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-10T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 10/07/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/forum-d-clic-en-mauritanie-8597",
-            "title": "Forum D-CLIC en Mauritanie",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Forum D-CLIC en Mauritanie</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-10T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 10/07/2026 - 15:43</span>\n",
-            "date_modified": "2026-07-10T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "1b8aeba9e1737c56a71a03c2cfaaa909efb986023d71f43ac29dc1c2c69b5a33",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">« L’Appel de Kigali : accélérer les droits des femmes au sein de l’espace francophone »</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-10T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 10/07/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/rencontre-geneve-appel-kigali-EFH-8596",
-            "title": "« L’Appel de Kigali : accélérer les droits des femmes au sein de l’espace francophone »",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">« L’Appel de Kigali : accélérer les droits des femmes au sein de l’espace francophone »</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-10T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 10/07/2026 - 15:43</span>\n",
-            "date_modified": "2026-07-10T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "36194c2e0d44cb96394f89baa32b633a4a494bfb10d7a4336d58de498f608f7f",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Guinée équatoriale : l’agriculture durable ouvre de nouveaux horizons à la jeunesse</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-07T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">mar 07/07/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/guinee-equatoriale-agriculture-durable-nouveaux-horizons-jeunesse-8593",
-            "title": "Guinée équatoriale : l’agriculture durable ouvre de nouveaux horizons à la jeunesse",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Guinée équatoriale : l’agriculture durable ouvre de nouveaux horizons à la jeunesse</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-07-07T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">mar 07/07/2026 - 15:43</span>\n",
-            "date_modified": "2026-07-07T15:43:13.000Z",
             "author": {
                 "name": "skanderh"
             }
