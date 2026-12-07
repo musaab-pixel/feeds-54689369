@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 07 Dec 2026 16:28:57 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 16:58:16 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الإسعاف والطوارئ: إصابة 5 أشخاص في انهيار جدار على خيام تؤوي نازحين…]]></title>
+            <link>https://t.me/aljazeeraBrk/248226</link>
+            <guid isPermaLink="false">1963846aa2cc7e4620ac0a373ee56e7ea5304a5327cdbd701651fcbe22aaff28</guid>
+            <pubDate>Mon, 07 Dec 2026 16:44:02 GMT</pubDate>
+            <description><![CDATA[مصدر في الإسعاف والطوارئ: إصابة 5 أشخاص في انهيار جدار على خيام تؤوي نازحين شرقي مدينة غزة]]></description>
+            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ: إصابة 5 أشخاص في انهيار جدار على خيام تؤوي نازحين شرقي مدينة غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طريق ساحة الشهداء في وسط بيروت بالعوائق…]]></title>
             <link>https://t.me/aljazeeraBrk/248225</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 05 Dec 2026 11:36:02 GMT</pubDate>
             <description><![CDATA[الرئيس السوري: سوريا اليوم تبني علاقات ودية مع جيرانها وشركائها]]></description>
             <content:encoded><![CDATA[الرئيس السوري: سوريا اليوم تبني علاقات ودية مع جيرانها وشركائها]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الرئيس السوري: سوريا تحولت من كونها أزمة إلى فرصة للاستثمار والنمو]]></title>
-            <link>https://t.me/aljazeeraBrk/247825</link>
-            <guid isPermaLink="false">a7b99166a3c81b51e26017e277734409868f6041722a16de24607620e3927bf1</guid>
-            <pubDate>Sat, 05 Dec 2026 11:35:02 GMT</pubDate>
-            <description><![CDATA[الرئيس السوري: سوريا تحولت من كونها أزمة إلى فرصة للاستثمار والنمو]]></description>
-            <content:encoded><![CDATA[الرئيس السوري: سوريا تحولت من كونها أزمة إلى فرصة للاستثمار والنمو]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
