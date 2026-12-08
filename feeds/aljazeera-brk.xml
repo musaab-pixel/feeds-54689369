@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 08 Dec 2026 09:49:48 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 10:04:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الرئاسة اللبنانية: الرئيس عون وقع مرسوم إحالة قضية متفجرات منطقة ضهر البيدر إلى…]]></title>
+            <link>https://t.me/aljazeeraBrk/248287</link>
+            <guid isPermaLink="false">fffc068cef9f0b60c28abaf41213afc4e1605801326c5fb0220e1c9346ed0195</guid>
+            <pubDate>Tue, 08 Dec 2026 09:58:02 GMT</pubDate>
+            <description><![CDATA[الرئاسة اللبنانية: الرئيس عون وقع مرسوم إحالة قضية متفجرات منطقة ضهر البيدر إلى المجلس العدلي]]></description>
+            <content:encoded><![CDATA[الرئاسة اللبنانية: الرئيس عون وقع مرسوم إحالة قضية متفجرات منطقة ضهر البيدر إلى المجلس العدلي]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[بحرية الحرس الثوري الإيراني: انفجار وحريق في ناقلة نفط مخالفة شمال ميناء خصب…]]></title>
             <link>https://t.me/aljazeeraBrk/248286</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 05 Dec 2026 13:06:02 GMT</pubDate>
             <description><![CDATA[الأمين العام لحزب الله: السلطة السياسية في لبنان تدفع البلد نحو المجهول والخراب]]></description>
             <content:encoded><![CDATA[الأمين العام لحزب الله: السلطة السياسية في لبنان تدفع البلد نحو المجهول والخراب]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الأمين العام لحزب الله: من في السلطة يعتقدون أنهم قادرون على تحقيق ما عجزت عنه…]]></title>
-            <link>https://t.me/aljazeeraBrk/247849</link>
-            <guid isPermaLink="false">7d3789ea089b20cc0a420b748949c58db757f194efb31341846ec52aa4f20d1b</guid>
-            <pubDate>Sat, 05 Dec 2026 13:05:02 GMT</pubDate>
-            <description><![CDATA[الأمين العام لحزب الله: من في السلطة يعتقدون أنهم قادرون على تحقيق ما عجزت عنه إسرائيل في حربها]]></description>
-            <content:encoded><![CDATA[الأمين العام لحزب الله: من في السلطة يعتقدون أنهم قادرون على تحقيق ما عجزت عنه إسرائيل في حربها]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
