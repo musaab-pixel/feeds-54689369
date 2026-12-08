@@ -5,6 +5,29 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "04552538815af69f44461ba05dafaf5ffbe93a5a0eca82e35b6e0b171e356c47",
+            "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">محافظة طرطوس: استعراض بحري للقوارب المدنية قبالة شواطئ طرطوس احتفالًا بذكرى التحرير<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
+            "url": "https://t.me/HalabTodayTV/143739",
+            "title": "محافظة طرطوس: استعراض بحري للقوارب المدنية قبالة شواطئ طرطوس احتفالًا بذكرى…",
+            "summary": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">محافظة طرطوس: استعراض بحري للقوارب المدنية قبالة شواطئ طرطوس احتفالًا بذكرى التحرير<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
+            "image": "https://cdn4.telesco.pe/file/vKEniPKozYEi9laAYdKp_Ut9zE-Tibw6YllQYfQROLKKKyACXewCrenIRlJmBavWXtOWRfbOLEX5sTr79TbiHmaKW70FKq7zsoronwb7CepVlNz8bHFevl7NVU8LqIWIpzaa7fyZ3NuvmbvTFtX8QM1WHC4ABLexeJt8s3jAdvYLoQsJ51A-vhzY5KbBtPuWhxO9aBjFFdkt77xs-Sn9vgJtrxPsc7tR5fXcngQFdVCz-v5fns5DFBFgRyxcM0tnv9zfxiX9RLu_0knEA2xozcBfJcl35KO3jbggsaYdnhnfGpGZtz8x0FcHB2GCNRfynPorWdrn45ygvOhVDRZxIQ.jpg",
+            "date_modified": "2026-12-08T15:36:56.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
+            "id": "204f3bc7a5af9114a47e43093ed283069ef76596f7e0f62cb78b019a845f20a9",
+            "content_html": "وكالة الأنباء العراقية: وزير الخارجية الإيراني يصل إلى بغداد",
+            "url": "https://t.me/aljazeeraBrk/248347",
+            "title": "وكالة الأنباء العراقية: وزير الخارجية الإيراني يصل إلى بغداد",
+            "summary": "وكالة الأنباء العراقية: وزير الخارجية الإيراني يصل إلى بغداد",
+            "date_modified": "2026-12-08T15:28:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "39afb836e1dcbd53444fc142b12e377f6f8fe758fb8e9fcfa50fabcac5c68d21",
             "content_html": "القوات الحكومية اليمنية: نفذنا 1124 عملية عسكرية خلال الساعات الماضية",
             "url": "https://t.me/aljazeeraBrk/248346",
@@ -1614,28 +1637,6 @@
             "title": "التحالف: الدفاع الجوي اعترض مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه…",
             "summary": "التحالف: الدفاع الجوي اعترض مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه المنطقة الغربية بالسعودية",
             "date_modified": "2026-12-07T14:10:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "30a96ce604417e74401eb6cd40e9a82ff41e75c9795476b65ccd7848d308583d",
-            "content_html": "القوات الحكومية اليمنية: استهدفنا بـ٣ غارات تجمعات وإمدادات جماعة_الحوثي في منطقة مجزر شمال غربي محافظة مأرب",
-            "url": "https://t.me/aljazeeraBrk/248214",
-            "title": "القوات الحكومية اليمنية: استهدفنا بـ٣ غارات تجمعات وإمدادات جماعة_الحوثي في…",
-            "summary": "القوات الحكومية اليمنية: استهدفنا بـ٣ غارات تجمعات وإمدادات جماعة_الحوثي في منطقة مجزر شمال غربي محافظة مأرب",
-            "date_modified": "2026-12-07T14:06:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "98e985349b8cf4265cde634b41d23cf8c0a21e2efd0a8b97df7a936ad527f357",
-            "content_html": "رئيس منظمة الطاقة الذرية الإيرانية: لم يصدر أي إذن من المرشد الإيراني لإجراء مفاوضات نووية",
-            "url": "https://t.me/aljazeeraBrk/248213",
-            "title": "رئيس منظمة الطاقة الذرية الإيرانية: لم يصدر أي إذن من المرشد الإيراني لإجراء…",
-            "summary": "رئيس منظمة الطاقة الذرية الإيرانية: لم يصدر أي إذن من المرشد الإيراني لإجراء مفاوضات نووية",
-            "date_modified": "2026-12-07T13:57:01.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
             }

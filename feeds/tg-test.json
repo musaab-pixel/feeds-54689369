@@ -5,6 +5,18 @@
     "description": "RSS Factory feed \"حلب اليوم — Halab Today TV (Telegram)\" (type: telegram)",
     "items": [
         {
+            "id": "04552538815af69f44461ba05dafaf5ffbe93a5a0eca82e35b6e0b171e356c47",
+            "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">محافظة طرطوس: استعراض بحري للقوارب المدنية قبالة شواطئ طرطوس احتفالًا بذكرى التحرير<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
+            "url": "https://t.me/HalabTodayTV/143739",
+            "title": "محافظة طرطوس: استعراض بحري للقوارب المدنية قبالة شواطئ طرطوس احتفالًا بذكرى…",
+            "summary": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">محافظة طرطوس: استعراض بحري للقوارب المدنية قبالة شواطئ طرطوس احتفالًا بذكرى التحرير<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
+            "image": "https://cdn4.telesco.pe/file/vKEniPKozYEi9laAYdKp_Ut9zE-Tibw6YllQYfQROLKKKyACXewCrenIRlJmBavWXtOWRfbOLEX5sTr79TbiHmaKW70FKq7zsoronwb7CepVlNz8bHFevl7NVU8LqIWIpzaa7fyZ3NuvmbvTFtX8QM1WHC4ABLexeJt8s3jAdvYLoQsJ51A-vhzY5KbBtPuWhxO9aBjFFdkt77xs-Sn9vgJtrxPsc7tR5fXcngQFdVCz-v5fns5DFBFgRyxcM0tnv9zfxiX9RLu_0knEA2xozcBfJcl35KO3jbggsaYdnhnfGpGZtz8x0FcHB2GCNRfynPorWdrn45ygvOhVDRZxIQ.jpg",
+            "date_modified": "2026-12-08T15:36:56.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
             "id": "abad11214e898bebed286a4ba63cac4bb69602150bd62fa6d2b5b5a549d3033e",
             "content_html": "سانا: الرئيس أحمد الشرع يتلقى برقية تهنئة من الملك الأردني عبد الله الثاني بمناسبة الذكرى الثانية لتحرير سوريا<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
             "url": "https://t.me/HalabTodayTV/143738",
@@ -2318,17 +2330,6 @@
             "summary": "<b>وزارة الداخلية:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>وزير الداخلية أنس خطاب يلتقي عددًا من وجهاء وأهالي محافظة إدلب بحضور المحافظ محمد عبد الرحمن وقائد الأمن الداخلي في المحافظة العميد غسان باكير<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>الوزير استمع خلال اللقاء إلى مداخلات الحضور ومطالبهم ومقترحاتهم حول الواقع الأمني والخدمي في المحافظة<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>أكد الوزير حرص الوزارة على تعزيز التواصل المباشر مع المواطنين وتكامل الجهود المجتمعية والمؤسساتية بما يسهم في ترسيخ الأمن والاستقرار والارتقاء بمستوى الخدمات<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
             "image": "https://cdn4.telesco.pe/file/DVuVCegiT9LQjIdgMu4HWtRmx1pl3OCiJDMOf_UEgW1bM6cQc7oVQwRYpJi-_yAKbd9NZXr6rmKcHs7xcKLVyakX9T8S0K-lQIESb3LetXBSEOlslWgB1uavCu4DTk3MeoGdpDcG_Jr71IxMDfaxkvHUaqweA-UOdN36wcIvGmWg6ZVaIA_y7o8GAObC_cVqco-FGVNWRqWE5KlDCvDfHhR2vvRZnD_INwk2CzVXPN7EnTTiXBkg-BMJeP6lCBJwa2aR-lRN5_2j9jcvGisZQG4NFxFNwt7rpCVL35kzIZFVaozPvJfm0VqTIL6LgrNNXQHFvScCAhUyv9XP_tRTWQ.jpg",
             "date_modified": "2026-12-01T15:13:06.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "849165f2ca42e716167a62523e6216009018d3d92da52aa7229fdba5060d4efa",
-            "content_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9B91.png')\"><b>🛑</b></i> </b><a href=\"https://t.me/?q=%23%D8%B9%D8%A7%D8%AC%D9%84\"><b>#عاجل</b></a><b> | الإخبارية: </b>مقتل طفل وإصابة شخصين آخرين بانفجار لغم من مخلفات النظام البائد شرق مدينة الضمير بريف دمشق<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/143450",
-            "title": "🛑 #عاجل | الإخبارية: مقتل طفل وإصابة شخصين آخرين بانفجار لغم من مخلفات النظام…",
-            "summary": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9B91.png')\"><b>🛑</b></i> </b><a href=\"https://t.me/?q=%23%D8%B9%D8%A7%D8%AC%D9%84\"><b>#عاجل</b></a><b> | الإخبارية: </b>مقتل طفل وإصابة شخصين آخرين بانفجار لغم من مخلفات النظام البائد شرق مدينة الضمير بريف دمشق<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "date_modified": "2026-12-01T15:01:23.000Z",
             "author": {
                 "name": "Halab Today TV قناة حلب اليوم"
             }
