@@ -5,6 +5,13 @@
     "description": "RSS Factory feed \"eda.admin.ch\" (type: website)",
     "items": [
         {
+            "id": "8b19d9b3f1d21c28f3c6cf2ed87e7f25c5cdce88dd2b895c94f87470177e2af4",
+            "url": "https://www.eda.admin.ch/en/every-country-has-room-for-improvement",
+            "title": "More about «“Every country has room for improvement”»",
+            "image": "https://prod-edach-hcms-sdweb.imgix.net/dam/en/sd-web/aSFDnIQX3n82/Barbara_Bernath%20%C2%A9%20OSCE_Piotr%20Dziubak.jpg?w=1024&auto=format",
+            "date_modified": "2026-12-08T16:38:17.609Z"
+        },
+        {
             "id": "74d3c8240fcfad840d649159a0a8e9c2ebd9f9ccb668870b2668d31eab01be51",
             "url": "https://www.eda.admin.ch/en/americas-strategy-2026-29-switzerland-strengthens-partnerships-in-the-americas",
             "title": "More about «Let's Focus – #21: The Americas»",
