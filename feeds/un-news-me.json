@@ -5,6 +5,33 @@
     "description": "RSS Factory feed \"UN News — Middle East\" (type: native)",
     "items": [
         {
+            "id": "38cd039e41afffb959878f55ff6b87c18cb8c26720c4d3dbef1113a194283ce2",
+            "content_html": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+            "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+            "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+            "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/03-03-2026-Unsplash-Iran-Tehran-01.jpg/image560x340cropped.jpg",
+            "date_modified": "2026-12-07T12:00:00.000Z"
+        },
+        {
+            "id": "b8e503dc8689f826851edbe35f19034bef0ba5d7472b64610ccd321b4aef816c",
+            "content_html": "The UN General Assembly on Monday adopted&nbsp;a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+            "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+            "summary": "The UN General Assembly on Monday adopted&nbsp;a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis.",
+            "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-08-2025-UNRWA-Gaza-05.jpg/image560x340cropped.jpg",
+            "date_modified": "2026-12-07T12:00:00.000Z"
+        },
+        {
+            "id": "76297b7ba8b5233736ecd4c474b801cdd18289512a22b172950d2a128c0f39e5",
+            "content_html": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+            "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+            "summary": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
+            "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-2026_RCO_UNIC_Chaqra.jpg/image560x340cropped.jpg",
+            "date_modified": "2026-12-07T12:00:00.000Z"
+        },
+        {
             "id": "d5b46fb6c7b531a73f83c284ee7226ae264760a34c723aa58723f95a53035064",
             "content_html": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
             "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
