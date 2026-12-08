@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 08 Dec 2026 15:50:11 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 16:01:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الإسعاف والطوارئ: مصابون في غارة من مسيرة إسرائيلية استهدفت مركبة وسط…]]></title>
+            <link>https://t.me/aljazeeraBrk/248350</link>
+            <guid isPermaLink="false">2629d5cf55d03f8b8d5423f9d12171262c49eb8980ee14554b48eb3dfa87a96c</guid>
+            <pubDate>Tue, 08 Dec 2026 16:00:02 GMT</pubDate>
+            <description><![CDATA[مصدر في الإسعاف والطوارئ: مصابون في غارة من مسيرة إسرائيلية استهدفت مركبة وسط مدينة غزة]]></description>
+            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ: مصابون في غارة من مسيرة إسرائيلية استهدفت مركبة وسط مدينة غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: مستوطنون يضرمون النار في خيمتين سكنيتين بمنطقة المالحة شرق بيت…]]></title>
             <link>https://t.me/aljazeeraBrk/248349</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 05 Dec 2026 18:26:02 GMT</pubDate>
             <description><![CDATA[رئيس الوزراء اللبناني: الاعتداءات على الجيش والقوى الامنية ليست تظاهرات سلمية]]></description>
             <content:encoded><![CDATA[رئيس الوزراء اللبناني: الاعتداءات على الجيش والقوى الامنية ليست تظاهرات سلمية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[كاتس: الحادثة تثبت ضرورة بقاء جيشنا لفترة طويلة في جبل الشيخ والمنطقة الآمنة…]]></title>
-            <link>https://t.me/aljazeeraBrk/247912</link>
-            <guid isPermaLink="false">4fdb5c00e59df91f4b4fbcf1b4244e4cf51e6d57315622c88816a37390f78b7d</guid>
-            <pubDate>Sat, 05 Dec 2026 18:00:02 GMT</pubDate>
-            <description><![CDATA[كاتس: الحادثة تثبت ضرورة بقاء جيشنا لفترة طويلة في جبل الشيخ والمنطقة الآمنة بسوريا للحماية من القوات الجهادية]]></description>
-            <content:encoded><![CDATA[كاتس: الحادثة تثبت ضرورة بقاء جيشنا لفترة طويلة في جبل الشيخ والمنطقة الآمنة بسوريا للحماية من القوات الجهادية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
