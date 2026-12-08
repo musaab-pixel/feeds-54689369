@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 08 Dec 2026 12:06:08 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 13:15:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[هيئة الطوارئ الأوكرانية: 3 قتلى و7مصابين في هجوم روسي استهدف بنية تحتية مدنية…]]></title>
+            <link>https://t.me/aljazeeraBrk/248301</link>
+            <guid isPermaLink="false">7775fef1f575ae780965f0d6d88adf8b74d8c98cd7bcfb04291653264dd03387</guid>
+            <pubDate>Tue, 08 Dec 2026 13:07:02 GMT</pubDate>
+            <description><![CDATA[هيئة الطوارئ الأوكرانية: 3 قتلى و7مصابين في هجوم روسي استهدف بنية تحتية مدنية قرب مدينة فينيتسا وسط البلاد]]></description>
+            <content:encoded><![CDATA[هيئة الطوارئ الأوكرانية: 3 قتلى و7مصابين في هجوم روسي استهدف بنية تحتية مدنية قرب مدينة فينيتسا وسط البلاد]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[التحالف: الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها المليشيا الحوثية الإرهابية…]]></title>
             <link>https://t.me/aljazeeraBrk/248300</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 05 Dec 2026 13:31:02 GMT</pubDate>
             <description><![CDATA[غوتيريش للجزيرة: الولايات المتحدة تتحمل مسؤولية كبيرة في الضغط على إسرائيل لتنفيذ ما اتفق عليه في خطة غزة]]></description>
             <content:encoded><![CDATA[غوتيريش للجزيرة: الولايات المتحدة تتحمل مسؤولية كبيرة في الضغط على إسرائيل لتنفيذ ما اتفق عليه في خطة غزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[غوتيريش للجزيرة: إسرائيل فعلت كل ما بوسعها لإفساد خطة ترمب للسلام في غزة]]></title>
-            <link>https://t.me/aljazeeraBrk/247862</link>
-            <guid isPermaLink="false">be19ce9bb254ed0d172e919cb48c25017eeb616a132fb6cdb27e70c9e0721c68</guid>
-            <pubDate>Sat, 05 Dec 2026 13:30:03 GMT</pubDate>
-            <description><![CDATA[غوتيريش للجزيرة: إسرائيل فعلت كل ما بوسعها لإفساد خطة ترمب للسلام في غزة]]></description>
-            <content:encoded><![CDATA[غوتيريش للجزيرة: إسرائيل فعلت كل ما بوسعها لإفساد خطة ترمب للسلام في غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
