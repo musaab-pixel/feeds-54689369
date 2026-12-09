@@ -4,7 +4,7 @@
         <title>francophonie.org</title>
         <link>https://www.francophonie.org/rss.xml</link>
         <description>RSS Factory feed "francophonie.org" (type: native)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 15:06:56 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 15:54:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -270,6 +270,269 @@
   </section><div class="field field--name-field-sous-titre-2 field--type-string field--label-visually_hidden">
     <div class="field__label visually-hidden">Sous-titre 2</div>
               <div class="field__item">Portraits</div>
+          </div>
+
+  <div class="field field--name-field-lien-btn-sous-titre-2 field--type-link field--label-visually_hidden">
+    <div class="field__label visually-hidden">Lien bouton sous-titre 2</div>
+              <div class="field__item"><a href="https://www.francophonie.org/portraits-8835">Découvrir</a></div>
+          </div>
+  <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4 mb-lg-0 key-number">
+  <div class="listblock text-center">
+    <div class="list-content">
+      <h1 class="Libre-bold color-key-number"></h1>
+      <p></p>
+    </div>
+  </div>
+</div>
+
+  
+    
+
+]]></content:encoded>
+            <author>skanderh</author>
+        </item>
+        <item>
+            <title><![CDATA[Construire la paix par les droits de l'Homme et le vivre-ensemble]]></title>
+            <link>https://www.francophonie.org/construire-la-paix-par-les-droits-de-l-homme-8831</link>
+            <guid isPermaLink="false">5081533d9da5a1a653ec08ab5965db9fb0622e7485f446b5f5a956b1718ade13</guid>
+            <pubDate>Wed, 09 Dec 2026 13:57:20 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Construire la paix par les droits de l'Homme et le vivre-ensemble</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">mer 09/12/2026 - 13:57</span>
+
+  <div class="field field--name-field-afficher-sur-page-dossier- field--type-list-integer field--label-above">
+    <div class="field__label">Afficher sur page dossier thématique</div>
+              <div class="field__item">Oui</div>
+          </div>
+
+  <div class="clearfix text-formatted field field--name-field-zone-de-texte-corporate field--type-text-long field--label-above">
+    <div class="field__label">Zone de texte</div>
+              <div class="field__item"><h3 class="h3content">La paix ne repose pas seulement sur l’absence de conflit. Elle se construit aussi grâce au respect des droits humains, à une justice accessible et à des institutions auxquelles les citoyens peuvent faire confiance. Partout dans l’espace francophone, l’OIF accompagne les États pour renforcer ces fondements indispensables au développement durable.</h3>
+
+<p> </p></div>
+          </div>
+  
+
+
+     <section class="py-0 owlSlider"><div class="container">
+      <div class="row">
+        <div class="col-12 col-lg-12">
+          <div class="controler owllist custom-control mb-4 text-center owl-carousel owl-theme text-center">
+
+                                        <div class="item">
+                <button data-slide="0" class="border-0 bg-transparent active">
+                                  Droits humains, justice et égalité : transformer la paix en moteur de développement durable</button>
+              </div>
+                                        <div class="item">
+                <button data-slide="1" class="border-0 bg-transparent">
+                                  À Genève, rassembler les voix francophones pour faire avancer les droits de l’Homme</button>
+              </div>
+                                        <div class="item">
+                <button data-slide="2" class="border-0 bg-transparent">
+                                  Publication : Guide et glossaire bilingue du Conseil des droits de l'Homme</button>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="owl-slide owl-carousel owl-theme slidefix">
+
+                      <div class="item">
+          <div class="background-image-maker gradient gradient-full"></div>
+          <div class="holder-image">
+            <img src="https://www.francophonie.org/sites/default/files/2026-12/Sans%20titre%2014_0.jpg" alt="c" class="img-fluid d-none" /></div>
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-lg-7">
+                <div class="slider-content text-white pb-5 pl-4">
+                                      <h2 class="Libre-bold">
+                                              <a href="https://www.francophonie.org/droits-humains-justice-et-egalite-la-paix-moteur-de-developpement-durable-8832" class="text-white">Droits humains, justice et égalité : transformer la paix en moteur de développement durable</a>
+                                          </h2>
+                  
+                  
+                                      <a href="https://www.francophonie.org/droits-humains-justice-et-egalite-la-paix-moteur-de-developpement-durable-8832" class="btn btn-orange rounded-50">Découvrir</a>
+                                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+                      <div class="item">
+          <div class="background-image-maker gradient gradient-full"></div>
+          <div class="holder-image">
+            <img src="https://www.francophonie.org/sites/default/files/2025-09/A0009.jpg" alt="c" class="img-fluid d-none" /></div>
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-lg-7">
+                <div class="slider-content text-white pb-5 pl-4">
+                                      <h2 class="Libre-bold">
+                                              <a href="https://www.francophonie.org/geneve-rassembler-les-voix-francophones-pour-faire-avancer-les-droits-de-l-homme-8833" class="text-white">À Genève, rassembler les voix francophones pour faire avancer les droits de l’Homme</a>
+                                          </h2>
+                  
+                  
+                                      <a href="https://www.francophonie.org/geneve-rassembler-les-voix-francophones-pour-faire-avancer-les-droits-de-l-homme-8833" class="btn btn-orange rounded-50">Découvrir</a>
+                                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+                      <div class="item">
+          <div class="background-image-maker gradient gradient-full"></div>
+          <div class="holder-image">
+            <img src="https://www.francophonie.org/sites/default/files/2026-12/Sans%20titre%209.jpg" alt="c" class="img-fluid d-none" /></div>
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-lg-7">
+                <div class="slider-content text-white pb-5 pl-4">
+                                      <h2 class="Libre-bold">
+                                              <a href="https://www.francophonie.org/publication-guide-et-glossaire-du-conseil-des-droits-de-l-homme-8826" class="text-white">Publication : Guide et glossaire bilingue du Conseil des droits de l'Homme</a>
+                                          </h2>
+                  
+                  
+                                      <a href="https://www.francophonie.org/publication-guide-et-glossaire-du-conseil-des-droits-de-l-homme-8826" class="btn btn-orange rounded-50">Découvrir</a>
+                                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+          </div>
+  </section><div class="field field--name-field-sous-titre-2 field--type-string field--label-visually_hidden">
+    <div class="field__label visually-hidden">Sous-titre 2</div>
+              <div class="field__item">Portraits</div>
+          </div>
+
+  <div class="field field--name-field-img-sous-titre-2 field--type-image field--label-visually_hidden">
+    <div class="field__label visually-hidden">Image sous-titre 2</div>
+              <div class="field__item">  <img loading="lazy" src="https://www.francophonie.org/sites/default/files/2026-12/Sans%20titre%20%284%29_0.png" width="2000" height="900" alt="c" /></div>
+          </div>
+
+  <div class="field field--name-field-lien-btn-sous-titre-2 field--type-link field--label-visually_hidden">
+    <div class="field__label visually-hidden">Lien bouton sous-titre 2</div>
+              <div class="field__item"><a href="https://www.francophonie.org/portraits-8835">Découvrir</a></div>
+          </div>
+  <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4 mb-lg-0 key-number">
+  <div class="listblock text-center">
+    <div class="list-content">
+      <h1 class="Libre-bold color-key-number"></h1>
+      <p></p>
+    </div>
+  </div>
+</div>
+
+  
+    
+
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Construire la paix par les droits de l'Homme et le vivre-ensemble</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">mer 09/12/2026 - 13:57</span>
+
+  <div class="field field--name-field-afficher-sur-page-dossier- field--type-list-integer field--label-above">
+    <div class="field__label">Afficher sur page dossier thématique</div>
+              <div class="field__item">Oui</div>
+          </div>
+
+  <div class="clearfix text-formatted field field--name-field-zone-de-texte-corporate field--type-text-long field--label-above">
+    <div class="field__label">Zone de texte</div>
+              <div class="field__item"><h3 class="h3content">La paix ne repose pas seulement sur l’absence de conflit. Elle se construit aussi grâce au respect des droits humains, à une justice accessible et à des institutions auxquelles les citoyens peuvent faire confiance. Partout dans l’espace francophone, l’OIF accompagne les États pour renforcer ces fondements indispensables au développement durable.</h3>
+
+<p> </p></div>
+          </div>
+  
+
+
+     <section class="py-0 owlSlider"><div class="container">
+      <div class="row">
+        <div class="col-12 col-lg-12">
+          <div class="controler owllist custom-control mb-4 text-center owl-carousel owl-theme text-center">
+
+                                        <div class="item">
+                <button data-slide="0" class="border-0 bg-transparent active">
+                                  Droits humains, justice et égalité : transformer la paix en moteur de développement durable</button>
+              </div>
+                                        <div class="item">
+                <button data-slide="1" class="border-0 bg-transparent">
+                                  À Genève, rassembler les voix francophones pour faire avancer les droits de l’Homme</button>
+              </div>
+                                        <div class="item">
+                <button data-slide="2" class="border-0 bg-transparent">
+                                  Publication : Guide et glossaire bilingue du Conseil des droits de l'Homme</button>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="owl-slide owl-carousel owl-theme slidefix">
+
+                      <div class="item">
+          <div class="background-image-maker gradient gradient-full"></div>
+          <div class="holder-image">
+            <img src="https://www.francophonie.org/sites/default/files/2026-12/Sans%20titre%2014_0.jpg" alt="c" class="img-fluid d-none" /></div>
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-lg-7">
+                <div class="slider-content text-white pb-5 pl-4">
+                                      <h2 class="Libre-bold">
+                                              <a href="https://www.francophonie.org/droits-humains-justice-et-egalite-la-paix-moteur-de-developpement-durable-8832" class="text-white">Droits humains, justice et égalité : transformer la paix en moteur de développement durable</a>
+                                          </h2>
+                  
+                  
+                                      <a href="https://www.francophonie.org/droits-humains-justice-et-egalite-la-paix-moteur-de-developpement-durable-8832" class="btn btn-orange rounded-50">Découvrir</a>
+                                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+                      <div class="item">
+          <div class="background-image-maker gradient gradient-full"></div>
+          <div class="holder-image">
+            <img src="https://www.francophonie.org/sites/default/files/2025-09/A0009.jpg" alt="c" class="img-fluid d-none" /></div>
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-lg-7">
+                <div class="slider-content text-white pb-5 pl-4">
+                                      <h2 class="Libre-bold">
+                                              <a href="https://www.francophonie.org/geneve-rassembler-les-voix-francophones-pour-faire-avancer-les-droits-de-l-homme-8833" class="text-white">À Genève, rassembler les voix francophones pour faire avancer les droits de l’Homme</a>
+                                          </h2>
+                  
+                  
+                                      <a href="https://www.francophonie.org/geneve-rassembler-les-voix-francophones-pour-faire-avancer-les-droits-de-l-homme-8833" class="btn btn-orange rounded-50">Découvrir</a>
+                                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+                      <div class="item">
+          <div class="background-image-maker gradient gradient-full"></div>
+          <div class="holder-image">
+            <img src="https://www.francophonie.org/sites/default/files/2026-12/Sans%20titre%209.jpg" alt="c" class="img-fluid d-none" /></div>
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-lg-7">
+                <div class="slider-content text-white pb-5 pl-4">
+                                      <h2 class="Libre-bold">
+                                              <a href="https://www.francophonie.org/publication-guide-et-glossaire-du-conseil-des-droits-de-l-homme-8826" class="text-white">Publication : Guide et glossaire bilingue du Conseil des droits de l'Homme</a>
+                                          </h2>
+                  
+                  
+                                      <a href="https://www.francophonie.org/publication-guide-et-glossaire-du-conseil-des-droits-de-l-homme-8826" class="btn btn-orange rounded-50">Découvrir</a>
+                                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+          </div>
+  </section><div class="field field--name-field-sous-titre-2 field--type-string field--label-visually_hidden">
+    <div class="field__label visually-hidden">Sous-titre 2</div>
+              <div class="field__item">Portraits</div>
+          </div>
+
+  <div class="field field--name-field-img-sous-titre-2 field--type-image field--label-visually_hidden">
+    <div class="field__label visually-hidden">Image sous-titre 2</div>
+              <div class="field__item">  <img loading="lazy" src="https://www.francophonie.org/sites/default/files/2026-12/Sans%20titre%20%284%29_0.png" width="2000" height="900" alt="c" /></div>
           </div>
 
   <div class="field field--name-field-lien-btn-sous-titre-2 field--type-link field--label-visually_hidden">
@@ -6238,21 +6501,6 @@
 <span property="schema:dateCreated" content="2026-08-03T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">lun 03/08/2026 - 15:43</span>
 ]]></content:encoded>
             <author>Montresor</author>
-        </item>
-        <item>
-            <title><![CDATA[Djibouti : L’OIF renforce les compétences de 53 jeunes pour préparer les talents francophones de demain]]></title>
-            <link>https://www.francophonie.org/djibouti-loif-renforce-les-competences-de-53-jeunes-pour-preparer-les-talents-francophones-de</link>
-            <guid isPermaLink="false">c707eadf1e6363ec91ca8324e344e50e5fb0da9e77663b9763a0b0b969b0c0cf</guid>
-            <pubDate>Sat, 01 Aug 2026 15:43:13 GMT</pubDate>
-            <description><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Djibouti : L’OIF renforce les compétences de 53 jeunes pour préparer les talents francophones de demain</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
-<span property="schema:dateCreated" content="2026-08-01T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">sam 01/08/2026 - 15:43</span>
-]]></description>
-            <content:encoded><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Djibouti : L’OIF renforce les compétences de 53 jeunes pour préparer les talents francophones de demain</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
-<span property="schema:dateCreated" content="2026-08-01T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">sam 01/08/2026 - 15:43</span>
-]]></content:encoded>
-            <author>skanderh</author>
         </item>
     </channel>
 </rss>
