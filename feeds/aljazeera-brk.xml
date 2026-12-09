@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 06:03:28 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 06:27:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طرقات في بيروت ومحيطها وفي منطقة البقاع…]]></title>
+            <link>https://t.me/aljazeeraBrk/248433</link>
+            <guid isPermaLink="false">da47e0b30d20f3138ad0048bc51f149696d785d15e1a51a6bd05b0e09e5bd354</guid>
+            <pubDate>Wed, 09 Dec 2026 06:17:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طرقات في بيروت ومحيطها وفي منطقة البقاع شرقي لبنان]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طرقات في بيروت ومحيطها وفي منطقة البقاع شرقي لبنان]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مفوضية اللاجئين: نزوح نحو 397 ألف شخص داخل اليمن منذ تصاعد النزاع في سبتمبر 2026]]></title>
             <link>https://t.me/aljazeeraBrk/248432</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 07 Dec 2026 08:49:02 GMT</pubDate>
             <description><![CDATA[كاتس: آيزنكوت سارع للإعلان عن حكومة فقط لمنع احتمال شن هجوم إسرائيلي أمريكي على إيران قبل تشكيل الحكومة]]></description>
             <content:encoded><![CDATA[كاتس: آيزنكوت سارع للإعلان عن حكومة فقط لمنع احتمال شن هجوم إسرائيلي أمريكي على إيران قبل تشكيل الحكومة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الخارجية الإيرانية: تغيير الحكام في سوريا لا يلغي ديونها والتزاماتها القانونية…]]></title>
-            <link>https://t.me/aljazeeraBrk/248177</link>
-            <guid isPermaLink="false">5ceaa55ad34953cd2876bea9a7bf84f97103320c1659e5b96df17da1297e9ed9</guid>
-            <pubDate>Mon, 07 Dec 2026 08:45:02 GMT</pubDate>
-            <description><![CDATA[الخارجية الإيرانية: تغيير الحكام في سوريا لا يلغي ديونها والتزاماتها القانونية بل تنتقل إلى الحكومة الجديدة]]></description>
-            <content:encoded><![CDATA[الخارجية الإيرانية: تغيير الحكام في سوريا لا يلغي ديونها والتزاماتها القانونية بل تنتقل إلى الحكومة الجديدة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
