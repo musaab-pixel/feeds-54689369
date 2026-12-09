@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 18:33:52 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 18:57:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وزير الخارجية الأمريكي: اتفاق السلام بشأن غزة قام برمته على أساس نزع سلاح حماس…]]></title>
+            <link>https://t.me/aljazeeraBrk/248501</link>
+            <guid isPermaLink="false">a813ad329f22dc957fd28d7fca2dd6617f8d07d2124bbab5da6ad226fd5282f2</guid>
+            <pubDate>Wed, 09 Dec 2026 18:56:02 GMT</pubDate>
+            <description><![CDATA[وزير الخارجية الأمريكي: اتفاق السلام بشأن غزة قام برمته على أساس نزع سلاح حماس وتجريدها من قدراتها العسكرية]]></description>
+            <content:encoded><![CDATA[وزير الخارجية الأمريكي: اتفاق السلام بشأن غزة قام برمته على أساس نزع سلاح حماس وتجريدها من قدراتها العسكرية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[روبيو: ملتزمون بضمان التوصل إلى اتفاقات سلام بين سوريا وإسرائيل وكذلك بين لبنان…]]></title>
             <link>https://t.me/aljazeeraBrk/248500</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 08 Dec 2026 08:45:02 GMT</pubDate>
             <description><![CDATA[وسائل إعلام إسرائيلية: فريقا التفاوض عن حزب يشار وتحالف يهدوت هتوراة سيلتقيان اليوم لسد ما تبقى من فجوات]]></description>
             <content:encoded><![CDATA[وسائل إعلام إسرائيلية: فريقا التفاوض عن حزب يشار وتحالف يهدوت هتوراة سيلتقيان اليوم لسد ما تبقى من فجوات]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المكتب الإعلامي الحكومي بغزة: تضرر أكثر من 1600 موقع ومركز تؤوي نازحين بسبب…]]></title>
-            <link>https://t.me/aljazeeraBrk/248283</link>
-            <guid isPermaLink="false">b617823878ee756d0f5a35f70452d876fdd9d2fafa2a358b8c307191f9cdf97a</guid>
-            <pubDate>Tue, 08 Dec 2026 08:39:02 GMT</pubDate>
-            <description><![CDATA[المكتب الإعلامي الحكومي بغزة: تضرر أكثر من 1600 موقع ومركز تؤوي نازحين بسبب المنخفضات الجوية]]></description>
-            <content:encoded><![CDATA[المكتب الإعلامي الحكومي بغزة: تضرر أكثر من 1600 موقع ومركز تؤوي نازحين بسبب المنخفضات الجوية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
