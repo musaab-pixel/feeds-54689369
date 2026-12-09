@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 16:40:49 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 17:04:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش الإسرائيلي: قتلنا قائدا باستخبارات حماس العسكرية ومسؤولا عن تطوير…]]></title>
+            <link>https://t.me/aljazeeraBrk/248490</link>
+            <guid isPermaLink="false">66f768db856a3e4e22f0548acaae3bcff11c2315ff838faeda8ade5d3549337e</guid>
+            <pubDate>Wed, 09 Dec 2026 16:56:02 GMT</pubDate>
+            <description><![CDATA[الجيش الإسرائيلي: قتلنا قائدا باستخبارات حماس العسكرية ومسؤولا عن تطوير المسيرات في غارتين على مدينة غزة أمس]]></description>
+            <content:encoded><![CDATA[الجيش الإسرائيلي: قتلنا قائدا باستخبارات حماس العسكرية ومسؤولا عن تطوير المسيرات في غارتين على مدينة غزة أمس]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[النائب عن حزب القوات اللبنانية نزيه متى للجزيرة: إغلاق مناصري حزب_الله للطرق هو…]]></title>
             <link>https://t.me/aljazeeraBrk/248489</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 08 Dec 2026 07:45:02 GMT</pubDate>
             <description><![CDATA[وزارة الخارجية القطرية: نطالب إيران بوقف جميع الأعمال العدائية التي تستهدف دول الجوار ومقدراتها ومصالحها]]></description>
             <content:encoded><![CDATA[وزارة الخارجية القطرية: نطالب إيران بوقف جميع الأعمال العدائية التي تستهدف دول الجوار ومقدراتها ومصالحها]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وزارة الخارجية القطرية: قطر تحتفظ بحقها في اتخاذ كل التدابير اللازمة لحماية…]]></title>
-            <link>https://t.me/aljazeeraBrk/248273</link>
-            <guid isPermaLink="false">413a073490bd552de3e4d9fa5340a860be8bcebd627a8a92d986dbb80638bfb7</guid>
-            <pubDate>Tue, 08 Dec 2026 07:45:02 GMT</pubDate>
-            <description><![CDATA[وزارة الخارجية القطرية: قطر تحتفظ بحقها في اتخاذ كل التدابير اللازمة لحماية أمنها ومصالحها وفق القانون الدولي]]></description>
-            <content:encoded><![CDATA[وزارة الخارجية القطرية: قطر تحتفظ بحقها في اتخاذ كل التدابير اللازمة لحماية أمنها ومصالحها وفق القانون الدولي]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
