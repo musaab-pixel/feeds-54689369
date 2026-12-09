@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 07:26:36 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 07:38:47 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسلة الجزيرة: اعتصام لمناصري حزب_الله في مدينة صور رفضا لإحالة ملف شاحنة…]]></title>
+            <link>https://t.me/aljazeeraBrk/248443</link>
+            <guid isPermaLink="false">ceab76f021303af1eaeab71496d3c78a5a209d5e3676caccdec79f6ffe7bf1c3</guid>
+            <pubDate>Wed, 09 Dec 2026 07:31:02 GMT</pubDate>
+            <description><![CDATA[مراسلة الجزيرة: اعتصام لمناصري حزب_الله في مدينة صور رفضا لإحالة ملف شاحنة متفجرات ضهر البيدر للمجلس العدلي]]></description>
+            <content:encoded><![CDATA[مراسلة الجزيرة: اعتصام لمناصري حزب_الله في مدينة صور رفضا لإحالة ملف شاحنة متفجرات ضهر البيدر للمجلس العدلي]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزير الخارجية الإيراني: حالة اللاحرب واللاسلم لا تصب في مصلحة دول المنطقة]]></title>
             <link>https://t.me/aljazeeraBrk/248442</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 07 Dec 2026 10:05:02 GMT</pubDate>
             <description><![CDATA[رئيس الوزراء اللبناني: بعض الاحتجاجات خرجت عن طابعها السلمي وهو أمر غير مقبول]]></description>
             <content:encoded><![CDATA[رئيس الوزراء اللبناني: بعض الاحتجاجات خرجت عن طابعها السلمي وهو أمر غير مقبول]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حزب يشار: تصريح كاتس أن الرئيس الإسرائيلي طلب من آيزنكوت التريث في تشكيل…]]></title>
-            <link>https://t.me/aljazeeraBrk/248188</link>
-            <guid isPermaLink="false">9c43e802b910a56c1488603ef3d119bb4aecef9e441940ded0dd244aa89ba39e</guid>
-            <pubDate>Mon, 07 Dec 2026 09:57:02 GMT</pubDate>
-            <description><![CDATA[حزب يشار: تصريح كاتس أن الرئيس الإسرائيلي طلب من آيزنكوت التريث في تشكيل الحكومة كذب مطلق آخر لكاتس]]></description>
-            <content:encoded><![CDATA[حزب يشار: تصريح كاتس أن الرئيس الإسرائيلي طلب من آيزنكوت التريث في تشكيل الحكومة كذب مطلق آخر لكاتس]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
