@@ -5,6 +5,13 @@
     "description": "RSS Factory feed \"dohafilm.com\" (type: website)",
     "items": [
         {
+            "id": "d0fd5b62529802e4d01184c760300401479dfc2fff6376deb30ca42bcbd20161",
+            "url": "https://www.dohafilm.com/en/learning-training/learning/workshops-labs/2027/b78d77a8-41a0-4270-b875-a225cadd67da",
+            "title": "LearningPractical LabsApply Now",
+            "image": "https://media.dohafilm.com/sites/default/files/prod/2026-12/PracticalLab26-706x706.jpg",
+            "date_modified": "2026-12-09T06:04:19.833Z"
+        },
+        {
             "id": "3ee44179716abcdae19eede646d5e13af269987faad1285030a5a08a2ef413fc",
             "url": "https://www.dohafilm.com/en/watch-discover/dff/films",
             "title": "Doha Film Festival 2026FilmsBuy Your Tickets Now",
