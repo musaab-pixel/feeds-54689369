@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 19:09:45 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 19:32:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الشرطة الإسرائيلية: مقتل معتقل فلسطيني تهجم على جندي وحاول الهروب من مركبة…]]></title>
+            <link>https://t.me/aljazeeraBrk/248508</link>
+            <guid isPermaLink="false">40c31067f82aff4301d8520ef203ce33d554506c1fb258701d6aae32e202f79e</guid>
+            <pubDate>Wed, 09 Dec 2026 19:28:02 GMT</pubDate>
+            <description><![CDATA[الشرطة الإسرائيلية: مقتل معتقل فلسطيني تهجم على جندي وحاول الهروب من مركبة عسكرية شمال الخليل]]></description>
+            <content:encoded><![CDATA[الشرطة الإسرائيلية: مقتل معتقل فلسطيني تهجم على جندي وحاول الهروب من مركبة عسكرية شمال الخليل]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الفيدرالي الأمريكي: التضخم مرتفع وسط حالة من عدم اليقين بشأن آفاق الاقتصاد…]]></title>
             <link>https://t.me/aljazeeraBrk/248507</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 08 Dec 2026 10:27:02 GMT</pubDate>
             <description><![CDATA[الناطق باسم قائد القوات المسلحة العراقية للجزيرة: المعابر التي لا تعترف بها هيئة المنافذ الاتحادية غير رسمية]]></description>
             <content:encoded><![CDATA[الناطق باسم قائد القوات المسلحة العراقية للجزيرة: المعابر التي لا تعترف بها هيئة المنافذ الاتحادية غير رسمية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الناطق باسم قائد القوات المسلحة العراقية للجزيرة: 13 معبرا في إقليم كردستان لا…]]></title>
-            <link>https://t.me/aljazeeraBrk/248290</link>
-            <guid isPermaLink="false">a67e0b0ca7cc9694a9be2896b8b41afcbba65eac234aaac54b3f9cd258f214bb</guid>
-            <pubDate>Tue, 08 Dec 2026 10:26:02 GMT</pubDate>
-            <description><![CDATA[الناطق باسم قائد القوات المسلحة العراقية للجزيرة: 13 معبرا في إقليم كردستان لا تعترف بها الحكومة الاتحادية]]></description>
-            <content:encoded><![CDATA[الناطق باسم قائد القوات المسلحة العراقية للجزيرة: 13 معبرا في إقليم كردستان لا تعترف بها الحكومة الاتحادية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
