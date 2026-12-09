@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 22:40:54 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 23:50:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مجلس النواب الأمريكي يحبط مجددا مشروع قرار للديمقراطيين يسعى لتوجيه اتهامات…]]></title>
+            <link>https://t.me/aljazeeraBrk/248523</link>
+            <guid isPermaLink="false">e218f288d222a8464639aefae7aa19f2ff83edc76cbc20033ed2ccd04c49a056</guid>
+            <pubDate>Wed, 09 Dec 2026 23:46:02 GMT</pubDate>
+            <description><![CDATA[مجلس النواب الأمريكي يحبط مجددا مشروع قرار للديمقراطيين يسعى لتوجيه اتهامات للرئيس ترمب بهدف عزله]]></description>
+            <content:encoded><![CDATA[مجلس النواب الأمريكي يحبط مجددا مشروع قرار للديمقراطيين يسعى لتوجيه اتهامات للرئيس ترمب بهدف عزله]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الحكومية اليمنية: الطيران الحربي يستهدف مواقع تمركز وتجمعات حوثية في…]]></title>
             <link>https://t.me/aljazeeraBrk/248522</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 08 Dec 2026 13:35:02 GMT</pubDate>
             <description><![CDATA[الرئيس عون: وقعت اليوم على قانون إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي تأكيدا على هيبة الدولة]]></description>
             <content:encoded><![CDATA[الرئيس عون: وقعت اليوم على قانون إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي تأكيدا على هيبة الدولة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الرئيس عون: ممنوع أن تنكسر هيبة الدولة وأخذنا قرارنا وسنسير به ولا تراجع عن…]]></title>
-            <link>https://t.me/aljazeeraBrk/248305</link>
-            <guid isPermaLink="false">75f27ea7d074227b2fc322679a60350cff09805d7627f5ab829c5c7ceab4fe33</guid>
-            <pubDate>Tue, 08 Dec 2026 13:34:02 GMT</pubDate>
-            <description><![CDATA[الرئيس عون: ممنوع أن تنكسر هيبة الدولة وأخذنا قرارنا وسنسير به ولا تراجع عن إحالة قضية المتفجرات للمجلس العدلي]]></description>
-            <content:encoded><![CDATA[الرئيس عون: ممنوع أن تنكسر هيبة الدولة وأخذنا قرارنا وسنسير به ولا تراجع عن إحالة قضية المتفجرات للمجلس العدلي]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
