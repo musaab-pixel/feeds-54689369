@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 12:19:11 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 12:32:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[محافظة القدس: وزير الأمن القومي الإسرائيلي المنتهية ولايته إيتمار بن غفير يقتحم…]]></title>
+            <link>https://t.me/aljazeeraBrk/248464</link>
+            <guid isPermaLink="false">a71901f0b641a32fc7c4007f78eefc64ae187ca02dd183111cd290baf732e82c</guid>
+            <pubDate>Wed, 09 Dec 2026 12:27:02 GMT</pubDate>
+            <description><![CDATA[محافظة القدس: وزير الأمن القومي الإسرائيلي المنتهية ولايته إيتمار بن غفير يقتحم المسجد الأقصى تحت حراسة مشددة]]></description>
+            <content:encoded><![CDATA[محافظة القدس: وزير الأمن القومي الإسرائيلي المنتهية ولايته إيتمار بن غفير يقتحم المسجد الأقصى تحت حراسة مشددة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القيادة المركزية الأمريكية: السفن التي عبرت هرمز تحت حمايتنا بينها ناقلات تحمل…]]></title>
             <link>https://t.me/aljazeeraBrk/248463</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 07 Dec 2026 13:49:01 GMT</pubDate>
             <description><![CDATA[بوليتيكو عن شكوى لهيئة حماية البيانات الهولندية: مايكروسوفت تساعد حكومة إسرائيل في أنشطة المراقبة في الضفة]]></description>
             <content:encoded><![CDATA[بوليتيكو عن شكوى لهيئة حماية البيانات الهولندية: مايكروسوفت تساعد حكومة إسرائيل في أنشطة المراقبة في الضفة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[بوليتيكو: شكوى تتهم مايكروسوفت بتمكين إسرائيل من مراقبة واسعة النطاق…]]></title>
-            <link>https://t.me/aljazeeraBrk/248209</link>
-            <guid isPermaLink="false">d6bf4068c137ef08f891eaf49739eccc289877b7d6204fe9f81ab7ea248a3993</guid>
-            <pubDate>Mon, 07 Dec 2026 13:47:02 GMT</pubDate>
-            <description><![CDATA[بوليتيكو: شكوى تتهم مايكروسوفت بتمكين إسرائيل من مراقبة واسعة النطاق للفلسطينيين عبر مركز بيانات في هولندا]]></description>
-            <content:encoded><![CDATA[بوليتيكو: شكوى تتهم مايكروسوفت بتمكين إسرائيل من مراقبة واسعة النطاق للفلسطينيين عبر مركز بيانات في هولندا]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
