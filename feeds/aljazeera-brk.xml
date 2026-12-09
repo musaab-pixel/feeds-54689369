@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 08:13:43 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 08:25:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: الجيش اللبناني يعمل على فتح بعض الطرقات في العاصمة بيروت]]></title>
+            <link>https://t.me/aljazeeraBrk/248445</link>
+            <guid isPermaLink="false">e07ada7d69507137e97c46558d413e67a25da7c7f10bd015253fa219f1313f9c</guid>
+            <pubDate>Wed, 09 Dec 2026 08:24:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: الجيش اللبناني يعمل على فتح بعض الطرقات في العاصمة بيروت]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: الجيش اللبناني يعمل على فتح بعض الطرقات في العاصمة بيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسلة الجزيرة: مناصرو حزب الله يغلقون طريقا في بلدة العباسية جنوبي لبنان]]></title>
             <link>https://t.me/aljazeeraBrk/248444</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 07 Dec 2026 10:43:02 GMT</pubDate>
             <description><![CDATA[الكرملين: الأجهزة الروسية ستتحقق من تقارير بشأن بدء ألمانيا تزويد كييف بإحداثيات أهداف محتملة داخل روسيا]]></description>
             <content:encoded><![CDATA[الكرملين: الأجهزة الروسية ستتحقق من تقارير بشأن بدء ألمانيا تزويد كييف بإحداثيات أهداف محتملة داخل روسيا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[القوات الحكومية اليمنية: أحبطنا محاولة تهريب شحنة أسلحة كانت في طريقها إلى…]]></title>
-            <link>https://t.me/aljazeeraBrk/248190</link>
-            <guid isPermaLink="false">30d8a0d93534602ad7f13d07df118cf495a3eace4b3d70f7d54dc40a2c2a3c77</guid>
-            <pubDate>Mon, 07 Dec 2026 10:31:02 GMT</pubDate>
-            <description><![CDATA[القوات الحكومية اليمنية: أحبطنا محاولة تهريب شحنة أسلحة كانت في طريقها إلى مليشيا الحوثي بمحافظة البيضاء]]></description>
-            <content:encoded><![CDATA[القوات الحكومية اليمنية: أحبطنا محاولة تهريب شحنة أسلحة كانت في طريقها إلى مليشيا الحوثي بمحافظة البيضاء]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
