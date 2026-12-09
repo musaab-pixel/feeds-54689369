@@ -144,7 +144,16 @@
           </div>
         </div>
           </div>
-  </section><div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4 mb-lg-0 key-number">
+  </section><div class="field field--name-field-sous-titre-2 field--type-string field--label-visually_hidden">
+    <div class="field__label visually-hidden">Sous-titre 2</div>
+              <div class="field__item">Portraits</div>
+          </div>
+
+  <div class="field field--name-field-lien-btn-sous-titre-2 field--type-link field--label-visually_hidden">
+    <div class="field__label visually-hidden">Lien bouton sous-titre 2</div>
+              <div class="field__item"><a href="https://www.francophonie.org/portraits-8835">Découvrir</a></div>
+          </div>
+  <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4 mb-lg-0 key-number">
   <div class="listblock text-center">
     <div class="list-content">
       <h1 class="Libre-bold color-key-number"></h1>
@@ -258,7 +267,16 @@
           </div>
         </div>
           </div>
-  </section><div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4 mb-lg-0 key-number">
+  </section><div class="field field--name-field-sous-titre-2 field--type-string field--label-visually_hidden">
+    <div class="field__label visually-hidden">Sous-titre 2</div>
+              <div class="field__item">Portraits</div>
+          </div>
+
+  <div class="field field--name-field-lien-btn-sous-titre-2 field--type-link field--label-visually_hidden">
+    <div class="field__label visually-hidden">Lien bouton sous-titre 2</div>
+              <div class="field__item"><a href="https://www.francophonie.org/portraits-8835">Découvrir</a></div>
+          </div>
+  <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4 mb-lg-0 key-number">
   <div class="listblock text-center">
     <div class="list-content">
       <h1 class="Libre-bold color-key-number"></h1>
