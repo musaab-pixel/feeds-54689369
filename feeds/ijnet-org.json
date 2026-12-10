@@ -5,6 +5,12 @@
     "description": "RSS Factory feed \"ijnet.org\" (type: website)",
     "items": [
         {
+            "id": "545f8786b9a30759fdfcc387e2445a5a58f06e8b9116fcad06ffc969bbfccc5d",
+            "url": "https://ijnet.org/en/opportunity/digital-security-and-training-programme-journalists-risk",
+            "title": "Digital security and training programme for journalists at-risk",
+            "date_modified": "2026-12-10T00:00:00.000Z"
+        },
+        {
             "id": "ce1b29a2e17086032a9a7d0b2089b83f91132155aa105f6ca99d6203d89914e7",
             "content_html": "<p>The Secretariat of the Southern African Development Community (SADC) is pleased to announce the launch of the 2027 SADC Media Awards competition in four categories, namely Photo, Print, Television and Radio Journalism.</p>\n<p>Established in 1996, the SADC Media Awards recognise outstanding media work that contributes to disseminating information on SADC and promoting greater public understanding of the regional integration agenda. The Awards seek to recognise journalists who demonstrate excellence, originality, accuracy, depth of research and impact in reporting on SADC and matters relating to regional cooperation and integration.</p>\n<p>The Awards further recognise the important role of the media in informing citizens about SADC programmes, policies, initiatives and achievements, while providing a platform for journalists to bring regional issues closer to communities across the SADC region. Through quality and impactful journalism, media practitioners contribute to strengthening communication, awareness and visibility of SADC and promoting greater citizen engagement in the regional integration process.</p>",
             "url": "https://ijnet.org/en/opportunity/award-radio-television-photo-and-print-journalism",
@@ -52,12 +58,6 @@
             "id": "6563688bc5e22c66a461f1d6f33ea4939688df3a602c35981283a4e1f97cae0e",
             "url": "https://ijnet.org/en/opportunity/support-holistic-safety-journalists-and-media-persons",
             "title": "Support for holistic safety for journalists and media persons",
-            "date_modified": "2026-11-27T10:59:10.888Z"
-        },
-        {
-            "id": "545f8786b9a30759fdfcc387e2445a5a58f06e8b9116fcad06ffc969bbfccc5d",
-            "url": "https://ijnet.org/en/opportunity/digital-security-and-training-programme-journalists-risk",
-            "title": "Digital security and training programme for journalists at-risk",
             "date_modified": "2026-11-27T10:59:10.888Z"
         },
         {
