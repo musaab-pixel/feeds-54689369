@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 10 Dec 2026 04:17:46 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 04:29:20 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الدفاع المدني في غزة: انتشلنا جثمان امرأة مسنة توفيت إثر انهيار سقف شقة في…]]></title>
+            <link>https://t.me/aljazeeraBrk/248552</link>
+            <guid isPermaLink="false">806997a55eaddf113d9f7a72bead65d65993dc4c7f0c839b8b3475f540f0e006</guid>
+            <pubDate>Thu, 10 Dec 2026 04:18:02 GMT</pubDate>
+            <description><![CDATA[الدفاع المدني في غزة: انتشلنا جثمان امرأة مسنة توفيت إثر انهيار سقف شقة في منطقة تل الهوى بمدينة غزة]]></description>
+            <content:encoded><![CDATA[الدفاع المدني في غزة: انتشلنا جثمان امرأة مسنة توفيت إثر انهيار سقف شقة في منطقة تل الهوى بمدينة غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الدفاع المدني في غزة: طواقمنا تبحث عن شخصين آخرين مفقودين تحت الأنقاض وأجلينا…]]></title>
             <link>https://t.me/aljazeeraBrk/248551</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 08 Dec 2026 15:04:03 GMT</pubDate>
             <description><![CDATA[وزير الخزانة الأمريكي: مسؤولون بالوزارة ينسقون في تركيا وباكستان وأوروبا وآسيا الوسطى لتسريع وتيرة عزل إيران]]></description>
             <content:encoded><![CDATA[وزير الخزانة الأمريكي: مسؤولون بالوزارة ينسقون في تركيا وباكستان وأوروبا وآسيا الوسطى لتسريع وتيرة عزل إيران]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وزير الخزانة الأمريكي: سنضيق الخناق على قمة الهرم عبر حرمان النخب الإيرانية من…]]></title>
-            <link>https://t.me/aljazeeraBrk/248334</link>
-            <guid isPermaLink="false">412a7e91d29f7c7903da361096322218f11d219b41b611c19cf8bc66a9b2fb73</guid>
-            <pubDate>Tue, 08 Dec 2026 15:02:02 GMT</pubDate>
-            <description><![CDATA[وزير الخزانة الأمريكي: سنضيق الخناق على قمة الهرم عبر حرمان النخب الإيرانية من الوصول لأصولهم خارج البلاد]]></description>
-            <content:encoded><![CDATA[وزير الخزانة الأمريكي: سنضيق الخناق على قمة الهرم عبر حرمان النخب الإيرانية من الوصول لأصولهم خارج البلاد]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
