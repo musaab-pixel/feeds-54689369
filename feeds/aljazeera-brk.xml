@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 10 Dec 2026 08:21:47 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 08:33:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الإسعاف والطوارئ: 3 وفيات بينها طفلان في انهيار مبنى وجدار في حيي تل…]]></title>
+            <link>https://t.me/aljazeeraBrk/248590</link>
+            <guid isPermaLink="false">79fc2b383f20e535767c9154843fc9462ea46fddf38fdd4ed39df1dedb398976</guid>
+            <pubDate>Thu, 10 Dec 2026 08:30:01 GMT</pubDate>
+            <description><![CDATA[مصدر في الإسعاف والطوارئ: 3 وفيات بينها طفلان في انهيار مبنى وجدار في حيي تل الهوى والرمال بغزة]]></description>
+            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ: 3 وفيات بينها طفلان في انهيار مبنى وجدار في حيي تل الهوى والرمال بغزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسلة الجزيرة: فرق الإنقاذ تواصل مساعيها لانتشال عالق ثالث من تحت أنقاض منزل…]]></title>
             <link>https://t.me/aljazeeraBrk/248589</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 08 Dec 2026 18:59:02 GMT</pubDate>
             <description><![CDATA[كوشنر: أجرينا محادثات مع السفير الروسي أوشاكوف بشأن التوصل لصفقة واسعة لتبادل الأسرى بين روسيا وأوكرانيا]]></description>
             <content:encoded><![CDATA[كوشنر: أجرينا محادثات مع السفير الروسي أوشاكوف بشأن التوصل لصفقة واسعة لتبادل الأسرى بين روسيا وأوكرانيا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[كوشنر: مباحثات عسكرية أمريكية أوكرانية أوروبية في بروكسل خلال أيام لبحث…]]></title>
-            <link>https://t.me/aljazeeraBrk/248372</link>
-            <guid isPermaLink="false">f3e498cfc3393398dbeb3f0b71e563e32b18ad8058f8b7c9388e63cb9f6a144f</guid>
-            <pubDate>Tue, 08 Dec 2026 18:57:02 GMT</pubDate>
-            <description><![CDATA[كوشنر: مباحثات عسكرية أمريكية أوكرانية أوروبية في بروكسل خلال أيام لبحث الترتيبات الأمنية لما بعد الحرب]]></description>
-            <content:encoded><![CDATA[كوشنر: مباحثات عسكرية أمريكية أوكرانية أوروبية في بروكسل خلال أيام لبحث الترتيبات الأمنية لما بعد الحرب]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
