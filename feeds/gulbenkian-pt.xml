@@ -4,7 +4,7 @@
         <title>EMIF - European Media and Information Fund (Gulbenkian)</title>
         <link>https://gulbenkian.pt/</link>
         <description>RSS Factory feed "EMIF - European Media and Information Fund (Gulbenkian)" (type: website)</description>
-        <lastBuildDate>Mon, 07 Dec 2026 08:15:18 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 09:33:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -2168,6 +2168,164 @@ Renata Cristina de Oliveira Miaia Zago Mazzoni Marcato, Universidade Federal de 
 			</div>							</li>
 																		</ul>]]></content:encoded>
             <enclosure url="https://gulbenkian.pt/wp-content/uploads/sites/3/2026/05/31_Erin-Morley-C-Chris-Gonz_4x3-576x432.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Apoios Encontros Científicos Internacionais para Investigadores dos PALOP Apoio à participação de investigadores em ciências da saúde de Angola, Cabo Verde, Guiné-Bissau, Moçambique e São Tomé e Príncipe num programa de visitas a instituições científicas de referência em Londres, Barcelona e Lisboa. até 04 jan 2027 Candidatura aberta]]></title>
+            <link>https://gulbenkian.pt/bolsas-lista/encontros-cientificos-internacionais-para-investigadores-dos-palop/</link>
+            <guid isPermaLink="false">01c2176acab868524951775e2b865b63225e7a46ce21c212b0fae987c85862cc</guid>
+            <pubDate>Mon, 04 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Esta iniciativa pretende reforçar a participação de investigadores dos Países Africanos de Língua Oficial Portuguesa (PALOP) em redes internacionais de investigação. Tem como objetivos:</p>
+<ul class="list-format-bar">
+<li>estimular a colaboração científica entre investigadores dos PALOP e investigadores de instituições europeias de referência;</li>
+<li>dar maior visibilidade à investigação desenvolvida nos PALOP e criar oportunidades de colaboração institucional, incluindo mobilidade científica e candidaturas conjuntas a financiamento internacional;</li>
+<li>proporcionar contacto com diferentes modelos de gestão da investigação e com experiências de inovação biomédica, investigação translacional e transferência de conhecimento.</li>
+</ul>
+<p>O programa inclui visitas institucionais, sessões temáticas, apresentações orais dos participantes, reuniões com investigadores e momentos de networking científico, e decorre em abril de 2027, em três etapas:</p>
+<ul class="list-format-bar">
+<li>Londres, de 20 a 23 de abril;</li>
+<li>Barcelona, a 26 e 27 de abril;</li>
+<li>Lisboa, a 29 e 30 de abril.</li>
+</ul>
+<p>A versão final do programa, com as instituições participantes, os conteúdos das sessões e os horários, será comunicada aos investigadores selecionados antes do início da iniciativa.</p>
+<p>A iniciativa é promovida pela Fundação Gulbenkian e pela Fundação “la Caixa”, com o apoio do Wellcome Trust.</p>
+<h2 class="fcg-section__title" id="condicoes">
+			<span>Condições</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Fechar</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p>Serão selecionados até 12 candidaturas. O apoio é pessoal e intransmissível e inclui:</p>
+<ul class="list-format-bar">
+	<li>viagens e seguro de viagem;</li>
+	<li>alojamento com pequeno-almoço;</li>
+	<li>deslocações locais associadas às visitas;</li>
+	<li>um <em>per diem</em> para as restantes despesas durante o programa.</li>
+</ul>
+<p>Cabe a cada participante obter, em tempo útil, os vistos necessários para o Reino Unido, Espanha e Portugal.</p>
+<p>Cada participante compromete-se a participar nas atividades previstas, a apresentar o seu trabalho e a entregar, no prazo de um mês, um breve relatório de participação.</p>
+<h2 class="fcg-section__title" id="elegibilidade">
+			<span>Elegibilidade</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Fechar</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p>Podem candidatar-se investigadores nacionais de Angola, Cabo Verde, Guiné-Bissau, Moçambique ou São Tomé e Príncipe que:</p>
+<ul class="list-format-bar">
+	<li>exerçam atividade de investigação em ciências da saúde, ciências biomédicas, saúde pública ou investigação clínica;</li>
+	<li>residam e exerçam atividade num dos PALOP;</li>
+	<li>estejam vinculados a uma instituição de ensino superior, de investigação ou de saúde, ou a outra entidade científica sem fins lucrativos, de um PALOP.</li>
+</ul>
+<p>É valorizada a existência de colaborações anteriores do candidato, ou da instituição a que está vinculado, com a Fundação Gulbenkian ou com a Fundação “la Caixa”.</p>
+<h2 class="fcg-section__title" id="contactos">
+			<span>Contactos</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Fechar</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p>Esclarecimento até 17 de dezembro de 2026 através do e-mail <a href="/cdn-cgi/l/email-protection#cdaea4a8a3aea4acbdaca1a2bd8daab8a1afa8a3a6a4aca3e3bdb9"><span class="__cf_email__" data-cfemail="99faf0fcf7faf0f8e9f8f5f6e9d9feecf5fbfcf7f2f0f8f7b7e9ed">[email&nbsp;protected]</span></a></p>]]></description>
+            <content:encoded><![CDATA[<p>Esta iniciativa pretende reforçar a participação de investigadores dos Países Africanos de Língua Oficial Portuguesa (PALOP) em redes internacionais de investigação. Tem como objetivos:</p>
+<ul class="list-format-bar">
+<li>estimular a colaboração científica entre investigadores dos PALOP e investigadores de instituições europeias de referência;</li>
+<li>dar maior visibilidade à investigação desenvolvida nos PALOP e criar oportunidades de colaboração institucional, incluindo mobilidade científica e candidaturas conjuntas a financiamento internacional;</li>
+<li>proporcionar contacto com diferentes modelos de gestão da investigação e com experiências de inovação biomédica, investigação translacional e transferência de conhecimento.</li>
+</ul>
+<p>O programa inclui visitas institucionais, sessões temáticas, apresentações orais dos participantes, reuniões com investigadores e momentos de networking científico, e decorre em abril de 2027, em três etapas:</p>
+<ul class="list-format-bar">
+<li>Londres, de 20 a 23 de abril;</li>
+<li>Barcelona, a 26 e 27 de abril;</li>
+<li>Lisboa, a 29 e 30 de abril.</li>
+</ul>
+<p>A versão final do programa, com as instituições participantes, os conteúdos das sessões e os horários, será comunicada aos investigadores selecionados antes do início da iniciativa.</p>
+<p>A iniciativa é promovida pela Fundação Gulbenkian e pela Fundação “la Caixa”, com o apoio do Wellcome Trust.</p>
+<h2 class="fcg-section__title" id="condicoes">
+			<span>Condições</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Fechar</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p>Serão selecionados até 12 candidaturas. O apoio é pessoal e intransmissível e inclui:</p>
+<ul class="list-format-bar">
+	<li>viagens e seguro de viagem;</li>
+	<li>alojamento com pequeno-almoço;</li>
+	<li>deslocações locais associadas às visitas;</li>
+	<li>um <em>per diem</em> para as restantes despesas durante o programa.</li>
+</ul>
+<p>Cabe a cada participante obter, em tempo útil, os vistos necessários para o Reino Unido, Espanha e Portugal.</p>
+<p>Cada participante compromete-se a participar nas atividades previstas, a apresentar o seu trabalho e a entregar, no prazo de um mês, um breve relatório de participação.</p>
+<h2 class="fcg-section__title" id="elegibilidade">
+			<span>Elegibilidade</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Fechar</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p>Podem candidatar-se investigadores nacionais de Angola, Cabo Verde, Guiné-Bissau, Moçambique ou São Tomé e Príncipe que:</p>
+<ul class="list-format-bar">
+	<li>exerçam atividade de investigação em ciências da saúde, ciências biomédicas, saúde pública ou investigação clínica;</li>
+	<li>residam e exerçam atividade num dos PALOP;</li>
+	<li>estejam vinculados a uma instituição de ensino superior, de investigação ou de saúde, ou a outra entidade científica sem fins lucrativos, de um PALOP.</li>
+</ul>
+<p>É valorizada a existência de colaborações anteriores do candidato, ou da instituição a que está vinculado, com a Fundação Gulbenkian ou com a Fundação “la Caixa”.</p>
+<h2 class="fcg-section__title" id="contactos">
+			<span>Contactos</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Fechar</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p>Esclarecimento até 17 de dezembro de 2026 através do e-mail <a href="/cdn-cgi/l/email-protection#cdaea4a8a3aea4acbdaca1a2bd8daab8a1afa8a3a6a4aca3e3bdb9"><span class="__cf_email__" data-cfemail="99faf0fcf7faf0f8e9f8f5f6e9d9feecf5fbfcf7f2f0f8f7b7e9ed">[email&nbsp;protected]</span></a></p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Concerto Danças Ocultas 28 nov 2026 / 19:00]]></title>
