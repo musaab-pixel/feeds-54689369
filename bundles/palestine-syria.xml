@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Thu, 10 Dec 2026 21:43:08 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 21:54:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش الإسرائيلي: إصابة إسرائيلي بجروح متوسطة جراء حادث دهس قرب بيت لحم ويجري…]]></title>
+            <link>https://t.me/aljazeeraBrk/248753</link>
+            <guid isPermaLink="false">7b2e7311903ec4712a9ff9d833454545c007295e09a19e63d76e976879995b2e</guid>
+            <pubDate>Thu, 10 Dec 2026 21:47:01 GMT</pubDate>
+            <description><![CDATA[الجيش الإسرائيلي: إصابة إسرائيلي بجروح متوسطة جراء حادث دهس قرب بيت لحم ويجري التحقيق مع مشتبه فيه]]></description>
+            <content:encoded><![CDATA[الجيش الإسرائيلي: إصابة إسرائيلي بجروح متوسطة جراء حادث دهس قرب بيت لحم ويجري التحقيق مع مشتبه فيه]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[حماس: الحكومة الجديدة مطالبة بالالتزام الكامل باستحقاقات وقف إطلاق النار…]]></title>
             <link>https://t.me/aljazeeraBrk/248752</link>
@@ -2553,15 +2562,6 @@ function init(){q(document,'.mfg').forEach(function(c){
             <pubDate>Thu, 10 Dec 2026 10:41:02 GMT</pubDate>
             <description><![CDATA[حزب الله: نعلن عن يوم احتجاج شعبي ضد السلطة وقراراتها الجائرة وندعو لأوسع مشاركة شعبية في بيروت اليوم]]></description>
             <content:encoded><![CDATA[حزب الله: نعلن عن يوم احتجاج شعبي ضد السلطة وقراراتها الجائرة وندعو لأوسع مشاركة شعبية في بيروت اليوم]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصادر حزب_الله وحركة أمل للجزيرة: وزراؤنا سيقاطعون جلسة مجلس الوزراء اللبناني…]]></title>
-            <link>https://t.me/aljazeeraBrk/248612</link>
-            <guid isPermaLink="false">258eefa84e09546e0e05b674d3cbeafef4b89e914a6bf143a278d5b2ffe9c94f</guid>
-            <pubDate>Thu, 10 Dec 2026 10:39:02 GMT</pubDate>
-            <description><![CDATA[مصادر حزب_الله وحركة أمل للجزيرة: وزراؤنا سيقاطعون جلسة مجلس الوزراء اللبناني التي ستعقد بالسراي اليوم]]></description>
-            <content:encoded><![CDATA[مصادر حزب_الله وحركة أمل للجزيرة: وزراؤنا سيقاطعون جلسة مجلس الوزراء اللبناني التي ستعقد بالسراي اليوم]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

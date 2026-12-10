@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 10 Dec 2026 21:43:08 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 21:54:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش الإسرائيلي: إصابة إسرائيلي بجروح متوسطة جراء حادث دهس قرب بيت لحم ويجري…]]></title>
+            <link>https://t.me/aljazeeraBrk/248753</link>
+            <guid isPermaLink="false">7b2e7311903ec4712a9ff9d833454545c007295e09a19e63d76e976879995b2e</guid>
+            <pubDate>Thu, 10 Dec 2026 21:47:01 GMT</pubDate>
+            <description><![CDATA[الجيش الإسرائيلي: إصابة إسرائيلي بجروح متوسطة جراء حادث دهس قرب بيت لحم ويجري التحقيق مع مشتبه فيه]]></description>
+            <content:encoded><![CDATA[الجيش الإسرائيلي: إصابة إسرائيلي بجروح متوسطة جراء حادث دهس قرب بيت لحم ويجري التحقيق مع مشتبه فيه]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[حماس: الحكومة الجديدة مطالبة بالالتزام الكامل باستحقاقات وقف إطلاق النار…]]></title>
             <link>https://t.me/aljazeeraBrk/248752</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 02:22:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: سفراء الاتحاد الأوروبي يفشلون في التوصل لاتفاق بشأن الحزمة 22 من العقوبات على روسيا]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: سفراء الاتحاد الأوروبي يفشلون في التوصل لاتفاق بشأن الحزمة 22 من العقوبات على روسيا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[القناة 13 الإسرائيلية: الكنيست أبلغ نتنياهو بأن عليه أن يخلي مكتبه صباح اليوم…]]></title>
-            <link>https://t.me/aljazeeraBrk/248538</link>
-            <guid isPermaLink="false">5b6d12469b35c82db14b6a82d1e870c876974f1a5a0bcf05a34ed85c23a78798</guid>
-            <pubDate>Thu, 10 Dec 2026 02:21:02 GMT</pubDate>
-            <description><![CDATA[القناة 13 الإسرائيلية: الكنيست أبلغ نتنياهو بأن عليه أن يخلي مكتبه صباح اليوم الخميس]]></description>
-            <content:encoded><![CDATA[القناة 13 الإسرائيلية: الكنيست أبلغ نتنياهو بأن عليه أن يخلي مكتبه صباح اليوم الخميس]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
