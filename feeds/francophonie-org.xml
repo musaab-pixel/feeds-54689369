@@ -4,10 +4,25 @@
         <title>francophonie.org</title>
         <link>https://www.francophonie.org/rss.xml</link>
         <description>RSS Factory feed "francophonie.org" (type: native)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 15:54:17 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 18:08:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[2e Forum de dialogue entre les réseaux francophones et africains de régulation des médias et les grandes plateformes numériques]]></title>
+            <link>https://www.francophonie.org/2e-forum-dialogue-reseaux-francophones-regulation-medias-et-grandes-plateformes-numeriques-8839</link>
+            <guid isPermaLink="false">12cdbdbbe12c50fda7d42712cdedcf6807af3c0202d486c66dee4b5b452f143f</guid>
+            <pubDate>Thu, 10 Dec 2026 17:35:39 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">2e Forum de dialogue entre les réseaux francophones et africains de régulation des médias et les grandes plateformes numériques</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">jeu 10/12/2026 - 17:35</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">2e Forum de dialogue entre les réseaux francophones et africains de régulation des médias et les grandes plateformes numériques</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">jeu 10/12/2026 - 17:35</span>
+]]></content:encoded>
+            <author>skanderh</author>
+        </item>
         <item>
             <title><![CDATA[À Genève, rassembler les voix francophones pour faire avancer les droits de l’Homme]]></title>
             <link>https://www.francophonie.org/geneve-rassembler-les-voix-francophones-pour-faire-avancer-les-droits-de-l-homme-8833</link>
@@ -581,7 +596,7 @@
   <div class="field field--name-field-mots-cles-evenement field--type-entity-reference field--label-above">
     <div class="field__label">Mots-Clés Evénement</div>
           <div class="field__items">
-              <div class="field__item"><a href="https://www.francophonie.org/index.php/taxonomy/term/642" hreflang="fr">FFII2026</a></div>
+              <div class="field__item"><a href="https://www.francophonie.org/taxonomy/term/642" hreflang="fr">FFII2026</a></div>
               </div>
       </div>
 ]]></description>
@@ -607,7 +622,7 @@
   <div class="field field--name-field-mots-cles-evenement field--type-entity-reference field--label-above">
     <div class="field__label">Mots-Clés Evénement</div>
           <div class="field__items">
-              <div class="field__item"><a href="https://www.francophonie.org/index.php/taxonomy/term/642" hreflang="fr">FFII2026</a></div>
+              <div class="field__item"><a href="https://www.francophonie.org/taxonomy/term/642" hreflang="fr">FFII2026</a></div>
               </div>
       </div>
 ]]></content:encoded>
@@ -6486,21 +6501,6 @@
 <span property="schema:dateCreated" content="2026-08-04T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">mar 04/08/2026 - 15:43</span>
 ]]></content:encoded>
             <author>skanderh</author>
-        </item>
-        <item>
-            <title><![CDATA[L’OIF conforte son rôle fédérateur au service de la modernisation de l’état civil en Afrique]]></title>
-            <link>https://www.francophonie.org/loif-conforte-son-role-federateur-au-service-de-la-modernisation-de-letat-civil-en-afrique-8611</link>
-            <guid isPermaLink="false">2a9ac44a6d10272706ca1a82c38e13b81055047e8706c6ce38538768f4393979</guid>
-            <pubDate>Mon, 03 Aug 2026 15:43:13 GMT</pubDate>
-            <description><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">L’OIF conforte son rôle fédérateur au service de la modernisation de l’état civil en Afrique</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/88" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">Montresor</span></span>
-<span property="schema:dateCreated" content="2026-08-03T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">lun 03/08/2026 - 15:43</span>
-]]></description>
-            <content:encoded><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">L’OIF conforte son rôle fédérateur au service de la modernisation de l’état civil en Afrique</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/88" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">Montresor</span></span>
-<span property="schema:dateCreated" content="2026-08-03T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">lun 03/08/2026 - 15:43</span>
-]]></content:encoded>
-            <author>Montresor</author>
         </item>
     </channel>
 </rss>
