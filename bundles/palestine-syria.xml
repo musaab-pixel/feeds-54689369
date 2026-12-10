@@ -4,10 +4,46 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Thu, 10 Dec 2026 18:20:11 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 18:31:48 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[نواف سلام: سنمضي في بناء الدولة القادرة العادلة ولن نتخلى عن مسؤولياتنا تجاه أي…]]></title>
+            <link>https://t.me/aljazeeraBrk/248702</link>
+            <guid isPermaLink="false">3fa3167b862bfafee37f15639960d2145a9d612e163af75d1da5df9da121c521</guid>
+            <pubDate>Thu, 10 Dec 2026 18:25:02 GMT</pubDate>
+            <description><![CDATA[نواف سلام: سنمضي في بناء الدولة القادرة العادلة ولن نتخلى عن مسؤولياتنا تجاه أي لبناني]]></description>
+            <content:encoded><![CDATA[نواف سلام: سنمضي في بناء الدولة القادرة العادلة ولن نتخلى عن مسؤولياتنا تجاه أي لبناني]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
+        <item>
+            <title><![CDATA[نواف سلام: من حق اللبنانيين معارضة الحكومة ومحاسبتها لكن إضعاف الدولة يجعل…]]></title>
+            <link>https://t.me/aljazeeraBrk/248701</link>
+            <guid isPermaLink="false">7aeca2ac626184ade524bbbfaeb541f345342a717d3d60e34ac2578753c4c27f</guid>
+            <pubDate>Thu, 10 Dec 2026 18:24:01 GMT</pubDate>
+            <description><![CDATA[نواف سلام: من حق اللبنانيين معارضة الحكومة ومحاسبتها لكن إضعاف الدولة يجعل المواطنين في خطر]]></description>
+            <content:encoded><![CDATA[نواف سلام: من حق اللبنانيين معارضة الحكومة ومحاسبتها لكن إضعاف الدولة يجعل المواطنين في خطر]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
+        <item>
+            <title><![CDATA[نواف سلام: قد يبدو التراجع تحت الضغط طريقا سريعا لإنقاذ موسم الأعياد لكن أرزاق…]]></title>
+            <link>https://t.me/aljazeeraBrk/248700</link>
+            <guid isPermaLink="false">b6c0ef2f48f2d6c7979196c9a4b51cd6548c92f8fdb11c63b256b70cc858feaa</guid>
+            <pubDate>Thu, 10 Dec 2026 18:23:02 GMT</pubDate>
+            <description><![CDATA[نواف سلام: قد يبدو التراجع تحت الضغط طريقا سريعا لإنقاذ موسم الأعياد لكن أرزاق الناس لا تتحمل تهديدا دائما]]></description>
+            <content:encoded><![CDATA[نواف سلام: قد يبدو التراجع تحت الضغط طريقا سريعا لإنقاذ موسم الأعياد لكن أرزاق الناس لا تتحمل تهديدا دائما]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
+        <item>
+            <title><![CDATA[نواف سلام: لن يتخلى أحد عن جنوب لبنان]]></title>
+            <link>https://t.me/aljazeeraBrk/248699</link>
+            <guid isPermaLink="false">e9491d431d14971260b4ccdfce304a98c1de4d50ae2b0b21cc5c1cc7311fe347</guid>
+            <pubDate>Thu, 10 Dec 2026 18:20:02 GMT</pubDate>
+            <description><![CDATA[نواف سلام: لن يتخلى أحد عن جنوب لبنان]]></description>
+            <content:encoded><![CDATA[نواف سلام: لن يتخلى أحد عن جنوب لبنان]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[نواف سلام: قرارات الحكومة لا تناقش باتهامها بالخضوع لإملاءات أمريكية أو…]]></title>
             <link>https://t.me/aljazeeraBrk/248698</link>
@@ -2607,50 +2643,6 @@ function init(){q(document,'.mfg').forEach(function(c){
             <pubDate>Thu, 10 Dec 2026 08:01:02 GMT</pubDate>
             <description><![CDATA[رئيس بلدية مدينة غزة للجزيرة: لا بد من إنهاء الاحتلال وفتح جميع المعابر لتأمين الغذاء والدواء]]></description>
             <content:encoded><![CDATA[رئيس بلدية مدينة غزة للجزيرة: لا بد من إنهاء الاحتلال وفتح جميع المعابر لتأمين الغذاء والدواء]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس بلدية مدينة غزة للجزيرة: القطاع يدفع ثمنا باهظا مع اشتداد الحصار وغياب…]]></title>
-            <link>https://t.me/aljazeeraBrk/248584</link>
-            <guid isPermaLink="false">76964e44cfc4da4d58549890385f33c425278b18f8885d26a56db53dea027ec4</guid>
-            <pubDate>Thu, 10 Dec 2026 08:00:02 GMT</pubDate>
-            <description><![CDATA[رئيس بلدية مدينة غزة للجزيرة: القطاع يدفع ثمنا باهظا مع اشتداد الحصار وغياب الخدمات]]></description>
-            <content:encoded><![CDATA[رئيس بلدية مدينة غزة للجزيرة: القطاع يدفع ثمنا باهظا مع اشتداد الحصار وغياب الخدمات]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: لسنا قادرين على صيانة المركبات ونعطي…]]></title>
-            <link>https://t.me/aljazeeraBrk/248583</link>
-            <guid isPermaLink="false">aea3a55f47b60cd31dadbf80adc8d88b7c071fd7cf567ebe15c63fd1f7efc76f</guid>
-            <pubDate>Thu, 10 Dec 2026 07:59:02 GMT</pubDate>
-            <description><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: لسنا قادرين على صيانة المركبات  ونعطي الأولوية للمناطق الأشد تضررا]]></description>
-            <content:encoded><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: لسنا قادرين على صيانة المركبات  ونعطي الأولوية للمناطق الأشد تضررا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[اسقاط مروّج مخدرات في ضربة ثانية خلال 48 ساعة]]></title>
-            <link>https://actionpal.org.uk/post/999137662</link>
-            <guid isPermaLink="false">9904fdf87e1854999f5a4d8c527a7f8cc43e0b8d9ef8c76d149267fb21642381</guid>
-            <pubDate>Thu, 10 Dec 2026 07:58:29 GMT</pubDate>
-            <description><![CDATA[<p><span style="color: #993300"><strong>مخيم خان دنون – مجموعة العمل</strong></span></p>
-<p>وجّه الأمن الداخلي في <strong><span style="color: #993300"><a style="color: #993300" href="http://مخيم خان دنون" rel="nofollow">مخيم خان دنون</a></span></strong> ضربة جديدة وموجعة لشبكات ترويج المخدرات، أسفرت عن إلقاء القبض على المدعو (أ. م) متلبساً بالجرم المشهود، وذلك في ثاني عملية من نوعها خلال 48 ساعة فقط، في مؤشر على تصاعد وتيرة الملاحقة الأمنية لتجار السموم ومروجيها.</p>
-<p>وبحسب تفاصيل العملية، جاءت عملية الإلقاء بعد رصد دقيق ومتابعة حثيثة لعناصر الشبكة، حيث ضُبط المشتبه به وبحوزته كميات مُعدّة للترويج والبيع من <span style="color: #993300"><strong>المواد المخدرة</strong></span>، شملت مادة الحشيش المخدر، وحبوب الكبتاغون، وحبوب الزلام (Zelam)، إضافة إلى مادة الكريستال الخطيرة.</p>
-<p>وأكد الأمن الداخلي في مخيم خان دنون أن العملية تأتي كرسالة واضحة لكل من تسوّل له نفسه العبث بأمن المخيم وصحة أبنائه، مشدداً على استمرارية جهوده وعزيمته الثابتة في ملاحقة كافة مروجي وتجار ومتعاطي المواد المخدرة بلا تهاون ولا تراجع، حتى اجتثاث هذه الآفة بالكامل.</p>
-<p>وتعكس العمليتان المتتاليتان خلال 48 ساعة حالة اليقظة الأمنية المستمرة والعزم على التصدي لظاهرة المخدرات التي تهدد المجتمع المحلي، في وقت يترقب فيه الأهالي مزيداً من الإجراءات الصارمة التي تضمن حماية الشباب والمجتمع من مخاطر هذه الآفة.</p>]]></description>
-            <content:encoded><![CDATA[<p><span style="color: #993300"><strong>مخيم خان دنون – مجموعة العمل</strong></span></p>
-<p>وجّه الأمن الداخلي في <strong><span style="color: #993300"><a style="color: #993300" href="http://مخيم خان دنون" rel="nofollow">مخيم خان دنون</a></span></strong> ضربة جديدة وموجعة لشبكات ترويج المخدرات، أسفرت عن إلقاء القبض على المدعو (أ. م) متلبساً بالجرم المشهود، وذلك في ثاني عملية من نوعها خلال 48 ساعة فقط، في مؤشر على تصاعد وتيرة الملاحقة الأمنية لتجار السموم ومروجيها.</p>
-<p>وبحسب تفاصيل العملية، جاءت عملية الإلقاء بعد رصد دقيق ومتابعة حثيثة لعناصر الشبكة، حيث ضُبط المشتبه به وبحوزته كميات مُعدّة للترويج والبيع من <span style="color: #993300"><strong>المواد المخدرة</strong></span>، شملت مادة الحشيش المخدر، وحبوب الكبتاغون، وحبوب الزلام (Zelam)، إضافة إلى مادة الكريستال الخطيرة.</p>
-<p>وأكد الأمن الداخلي في مخيم خان دنون أن العملية تأتي كرسالة واضحة لكل من تسوّل له نفسه العبث بأمن المخيم وصحة أبنائه، مشدداً على استمرارية جهوده وعزيمته الثابتة في ملاحقة كافة مروجي وتجار ومتعاطي المواد المخدرة بلا تهاون ولا تراجع، حتى اجتثاث هذه الآفة بالكامل.</p>
-<p>وتعكس العمليتان المتتاليتان خلال 48 ساعة حالة اليقظة الأمنية المستمرة والعزم على التصدي لظاهرة المخدرات التي تهدد المجتمع المحلي، في وقت يترقب فيه الأهالي مزيداً من الإجراءات الصارمة التي تضمن حماية الشباب والمجتمع من مخاطر هذه الآفة.</p>]]></content:encoded>
-            <enclosure url="https://actionpal.org.uk/wp-content/uploads/2026/12/unnamed-file-25.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[رئيس بلدية مدينة غزة للجزيرة: الاحتلال لم يستجب لمطالبنا بتزويدنا بما يلزم…]]></title>
-            <link>https://t.me/aljazeeraBrk/248581</link>
-            <guid isPermaLink="false">1ae55de6f49036e9ff1622a8e1cbf117c7bd96765f69b47eb74ae70fb514dd33</guid>
-            <pubDate>Thu, 10 Dec 2026 07:57:02 GMT</pubDate>
-            <description><![CDATA[رئيس بلدية مدينة غزة للجزيرة: الاحتلال لم يستجب لمطالبنا بتزويدنا بما يلزم للتقليل من الأخطار المحتملة]]></description>
-            <content:encoded><![CDATA[رئيس بلدية مدينة غزة للجزيرة: الاحتلال لم يستجب لمطالبنا بتزويدنا بما يلزم للتقليل من الأخطار المحتملة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
