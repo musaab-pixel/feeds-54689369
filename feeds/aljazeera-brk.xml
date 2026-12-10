@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 10 Dec 2026 15:09:35 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 15:32:47 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القناة 14: المؤسسة الأمنية الإسرائيلية تقدر أن الصاروخ الاعتراضي في جنوب…]]></title>
+            <link>https://t.me/aljazeeraBrk/248648</link>
+            <guid isPermaLink="false">4725bdcc017c05e4495b3c2a11e2e8e6466943fc3fa72797dcf5e8aa259187b9</guid>
+            <pubDate>Thu, 10 Dec 2026 15:23:02 GMT</pubDate>
+            <description><![CDATA[القناة 14: المؤسسة الأمنية الإسرائيلية تقدر أن الصاروخ الاعتراضي في جنوب الجولان استهدف مسيرة أطلقت من إيران]]></description>
+            <content:encoded><![CDATA[القناة 14: المؤسسة الأمنية الإسرائيلية تقدر أن الصاروخ الاعتراضي في جنوب الجولان استهدف مسيرة أطلقت من إيران]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزارة الصحة بغزة: وفاة طفل رضيع في خان يونس بسبب موجة البرد القارس وانخفاض…]]></title>
             <link>https://t.me/aljazeeraBrk/248647</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 09 Dec 2026 09:27:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: القوى الأمنية تفتح طرقات أغلقها مناصرو حزب الله صباح اليوم في بيروت ومحيطها والبقاع]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: القوى الأمنية تفتح طرقات أغلقها مناصرو حزب الله صباح اليوم في بيروت ومحيطها والبقاع]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المنافذ الحدودية في العراق: إعادة افتتاح منفذ مندلي الحدودي مع إيران بعد اكتمال…]]></title>
-            <link>https://t.me/aljazeeraBrk/248448</link>
-            <guid isPermaLink="false">f0ae9c7a9508486d4bea97eb4bc9f8a03900e371cc9ee6fe4c045fea23ea50fa</guid>
-            <pubDate>Wed, 09 Dec 2026 09:18:01 GMT</pubDate>
-            <description><![CDATA[المنافذ الحدودية في العراق: إعادة افتتاح منفذ مندلي الحدودي مع إيران بعد اكتمال الإجراءات الفنية فيه]]></description>
-            <content:encoded><![CDATA[المنافذ الحدودية في العراق: إعادة افتتاح منفذ مندلي الحدودي مع إيران بعد اكتمال الإجراءات الفنية فيه]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
