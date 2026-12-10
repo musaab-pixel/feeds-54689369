@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 10 Dec 2026 14:57:48 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 15:09:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وزارة الصحة بغزة: وفاة طفل رضيع في خان يونس بسبب موجة البرد القارس وانخفاض…]]></title>
+            <link>https://t.me/aljazeeraBrk/248647</link>
+            <guid isPermaLink="false">278b439932814d3b0b54438813392c43f233b1e20b242cfb975edff1706ea5d5</guid>
+            <pubDate>Thu, 10 Dec 2026 15:05:02 GMT</pubDate>
+            <description><![CDATA[وزارة الصحة بغزة: وفاة طفل رضيع في خان يونس بسبب موجة البرد القارس وانخفاض درجات الحرارة]]></description>
+            <content:encoded><![CDATA[وزارة الصحة بغزة: وفاة طفل رضيع في خان يونس بسبب موجة البرد القارس وانخفاض درجات الحرارة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجيش الإسرائيلي: لم يتم تفعيل الإنذارات بعد إطلاق الصاروخ الاعتراضي في منطقة…]]></title>
             <link>https://t.me/aljazeeraBrk/248646</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 09 Dec 2026 09:18:01 GMT</pubDate>
             <description><![CDATA[المنافذ الحدودية في العراق: إعادة افتتاح منفذ مندلي الحدودي مع إيران بعد اكتمال الإجراءات الفنية فيه]]></description>
             <content:encoded><![CDATA[المنافذ الحدودية في العراق: إعادة افتتاح منفذ مندلي الحدودي مع إيران بعد اكتمال الإجراءات الفنية فيه]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[محافظة القدس: سلطات الاحتلال تنذر بهدم 10 عقارات ومنشأة صناعية في بلدة عناتا…]]></title>
-            <link>https://t.me/aljazeeraBrk/248447</link>
-            <guid isPermaLink="false">a07608e1dd9fdf414465d808cb1255e92170b1c3067f686bb30f4579a850ddd3</guid>
-            <pubDate>Wed, 09 Dec 2026 08:43:02 GMT</pubDate>
-            <description><![CDATA[محافظة القدس: سلطات الاحتلال تنذر بهدم 10 عقارات ومنشأة صناعية في بلدة عناتا بقضاء القدس]]></description>
-            <content:encoded><![CDATA[محافظة القدس: سلطات الاحتلال تنذر بهدم 10 عقارات ومنشأة صناعية في بلدة عناتا بقضاء القدس]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
