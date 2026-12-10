@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 10 Dec 2026 07:23:33 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 07:46:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسلة الجزيرة: استمرار عمليات البحث عن مفقودين تحت أنقاض المباني المدمرة في غزة]]></title>
+            <link>https://t.me/aljazeeraBrk/248575</link>
+            <guid isPermaLink="false">f5a24dac889d820a8f0835716154a0bedec5e526644a2ef23caf7762f8ba77f1</guid>
+            <pubDate>Thu, 10 Dec 2026 07:35:02 GMT</pubDate>
+            <description><![CDATA[مراسلة الجزيرة: استمرار عمليات البحث عن مفقودين تحت أنقاض المباني المدمرة في غزة]]></description>
+            <content:encoded><![CDATA[مراسلة الجزيرة: استمرار عمليات البحث عن مفقودين تحت أنقاض المباني المدمرة في غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الجوية الأوكرانية: روسيا استهدفت مناطق في البلاد الليلة الماضية بـ105…]]></title>
             <link>https://t.me/aljazeeraBrk/248574</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 08 Dec 2026 17:04:02 GMT</pubDate>
             <description><![CDATA[نتنياهو: آيزنكوت كذب على ناخبيه وذهب مع أحزاب داعمة للإرهاب وكارهة لإسرائيل]]></description>
             <content:encoded><![CDATA[نتنياهو: آيزنكوت كذب على ناخبيه وذهب مع أحزاب داعمة للإرهاب وكارهة لإسرائيل]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[نتنياهو: أنا باق ولن أذهب إلى البيت وسوف أقود معارضة حيوية]]></title>
-            <link>https://t.me/aljazeeraBrk/248357</link>
-            <guid isPermaLink="false">86a61d02af39b2119551e15a094c4405e38f03336edb2f5a236ea00870fbc077</guid>
-            <pubDate>Tue, 08 Dec 2026 17:03:02 GMT</pubDate>
-            <description><![CDATA[نتنياهو: أنا باق ولن أذهب إلى البيت وسوف أقود معارضة حيوية]]></description>
-            <content:encoded><![CDATA[نتنياهو: أنا باق ولن أذهب إلى البيت وسوف أقود معارضة حيوية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
