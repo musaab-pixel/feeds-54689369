@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"francophonie.org\" (type: native)",
     "items": [
         {
+            "id": "a251daa7c6e39fb607cd51b4f64a8f0ac6b861e3cbbecae84844ab4cb365a165",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Etat civil : deux initiatives illustrent la mobilisation de l’OIF, de l’État et de la société civile à Madagascar</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 11/12/2026 - 11:21</span>\n",
+            "url": "https://www.francophonie.org/etat-civil-deux-initiatives-pour-illustrer-la-mobilisation-oif-etat-et-societe-civile-8842",
+            "title": "Etat civil : deux initiatives illustrent la mobilisation de l’OIF, de l’État et de la société civile à Madagascar",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Etat civil : deux initiatives illustrent la mobilisation de l’OIF, de l’État et de la société civile à Madagascar</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 11/12/2026 - 11:21</span>\n",
+            "date_modified": "2026-12-11T11:21:28.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
             "id": "370ee21e6f3afc16d1d8197b931e4ca0b913d110f1ec29c431ba71a68ec6fed9",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">L'OIF dans le monde</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 11/12/2026 - 10:48</span>\n\n  <div class=\"field field--name-field-document-ressource field--type-file field--label-above\">\n    <div class=\"field__label\">Document</div>\n              <div class=\"field__item\">\n<span class=\"file file--mime-application-pdf file--application-pdf\"> <a href=\"https://www.francophonie.org/sites/default/files/2026-12/carte_OIF_2027_800X600.pdf\" type=\"application/pdf\">carte_OIF_2027_800X600.pdf</a></span>\n</div>\n          </div>\n\n  <div class=\"field field--name-field-public field--type-boolean field--label-above\">\n    <div class=\"field__label\">Aparait sur la page ressources</div>\n              <div class=\"field__item\">Publié</div>\n          </div>\n\n  <div class=\"field field--name-field-field-type-de-ressource field--type-entity-reference field--label-above\">\n    <div class=\"field__label\">Type de ressource</div>\n          <div class=\"field__items\">\n              <div class=\"field__item\"><a href=\"https://www.francophonie.org/taxonomy/term/634\" hreflang=\"fr\">Carte officielle</a></div>\n              </div>\n      </div>\n",
             "url": "https://www.francophonie.org/node/8841",
@@ -2189,17 +2200,6 @@
             "title": "12 jeunes font revivre les contes nomades de Djibouti",
             "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">12 jeunes font revivre les contes nomades de Djibouti</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-07T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 07/08/2026 - 15:43</span>\n",
             "date_modified": "2026-08-07T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "b92c77d36285edec90605c238d6e2e3b8d92823c95aa95a576a3b5cd12993f0a",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Togo : Campagne nationale de rattrapage, 7400 personnes obtiennent un acte de naissance</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-06T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">jeu 06/08/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/togo-campagne-rattrapage-7400-personnes-obtiennent-un-acte-de-naissance-8624",
-            "title": "Togo : Campagne nationale de rattrapage, 7400 personnes obtiennent un acte de naissance",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Togo : Campagne nationale de rattrapage, 7400 personnes obtiennent un acte de naissance</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-06T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">jeu 06/08/2026 - 15:43</span>\n",
-            "date_modified": "2026-08-06T15:43:13.000Z",
             "author": {
                 "name": "skanderh"
             }

@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 11 Dec 2026 11:05:48 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 11:29:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الادعاء العام الأوكراني: فتح تحقيق في انفجار سيارة وسط كييف أسفر عن سقوط 4 قتلى…]]></title>
+            <link>https://t.me/aljazeeraBrk/248829</link>
+            <guid isPermaLink="false">5b11a9f14e8bbfd7d15c45974792009a71dc8cb74365adc1f955833bdbb66d2a</guid>
+            <pubDate>Fri, 11 Dec 2026 11:24:02 GMT</pubDate>
+            <description><![CDATA[الادعاء العام الأوكراني: فتح تحقيق في انفجار سيارة وسط كييف أسفر عن سقوط 4 قتلى باعتباره عملا إرهابيا]]></description>
+            <content:encoded><![CDATA[الادعاء العام الأوكراني: فتح تحقيق في انفجار سيارة وسط كييف أسفر عن سقوط 4 قتلى باعتباره عملا إرهابيا]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[أكسيوس عن ترمب: لا أخطط لاتخاذ أية قرارات كبيرة بشأن إيران قبل يناير]]></title>
             <link>https://t.me/aljazeeraBrk/248828</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 07:53:02 GMT</pubDate>
             <description><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: أخرجنا 40 مواطنا من تحت أنقاض المبنى المدمر بحالات صحية متفاوتة]]></description>
             <content:encoded><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: أخرجنا 40 مواطنا من تحت أنقاض المبنى المدمر بحالات صحية متفاوتة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: أخرجنا 40 مواطنا من تحت أنقاض المبنى…]]></title>
-            <link>https://t.me/aljazeeraBrk/248576</link>
-            <guid isPermaLink="false">423d9f634d9112ecebd3e44bfb84e73d54a317a4b368a1ec28879049f9e62b86</guid>
-            <pubDate>Thu, 10 Dec 2026 07:52:02 GMT</pubDate>
-            <description><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: أخرجنا 40 مواطنا من تحت أنقاض المبنى المدمر]]></description>
-            <content:encoded><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: أخرجنا 40 مواطنا من تحت أنقاض المبنى المدمر]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
