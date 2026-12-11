@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"francophonie.org\" (type: native)",
     "items": [
         {
+            "id": "b2765475f2e223f884bf0cc535fc44d999ab1dbc15d9fc9a6f175900fedfb6c1",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Gabon : l’OIF et TotalEnergies au service de l’autonomisation économique des femmes</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 11/12/2026 - 11:51</span>\n",
+            "url": "https://www.francophonie.org/gabon-l-oif-et-totalenergies-au-service-de-l-autonomisation-economique-des-femmes-8845",
+            "title": "Gabon : l’OIF et TotalEnergies au service de l’autonomisation économique des femmes",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Gabon : l’OIF et TotalEnergies au service de l’autonomisation économique des femmes</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 11/12/2026 - 11:51</span>\n",
+            "date_modified": "2026-12-11T11:51:20.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
             "id": "f0107bf70ca507d8325a2a5c33ad0829ca8d7ddd3cc36376cbc9e76a75807b01",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">A Addis-Abeba, l’OIF renforce les capacités des diplomates francophones sur le enjeux climatiques et financiers</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 11/12/2026 - 11:32</span>\n",
             "url": "https://www.francophonie.org/addis-abeba-renforcement-capacites-diplomates-francophones-enjeux-climatiques-et-financiers-8843",
@@ -2188,17 +2199,6 @@
             "url": "https://www.francophonie.org/vietnam-la-premiere-promotion-des-enseignante-volontaires-8625",
             "title": "Vietnam : la première promotion des enseignant(e) volontaires",
             "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Vietnam : la première promotion des enseignant(e) volontaires</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-07T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 07/08/2026 - 15:43</span>\n",
-            "date_modified": "2026-08-07T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "54e8c41d78cd7bb373923507d9f6a61e20052550a9696d6eb6079eac0ad2927f",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Journée africaine de l’état civil 2026 : l’OIF engagée pour une identité juridique au service des droits et du développement</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-07T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 07/08/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/journee-africaine-de-l-etat-civil-2026-8622",
-            "title": "Journée africaine de l’état civil 2026 : l’OIF engagée pour une identité juridique au service des droits et du développement",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Journée africaine de l’état civil 2026 : l’OIF engagée pour une identité juridique au service des droits et du développement</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-07T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 07/08/2026 - 15:43</span>\n",
             "date_modified": "2026-08-07T15:43:13.000Z",
             "author": {
                 "name": "skanderh"

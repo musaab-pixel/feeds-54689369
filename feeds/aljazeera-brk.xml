@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 11 Dec 2026 11:52:09 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 12:15:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[هيئة البث الإسرائيلية: بدء اجتماع تسليم المهام بين نتنياهو وآيزنكوت]]></title>
+            <link>https://t.me/aljazeeraBrk/248831</link>
+            <guid isPermaLink="false">6b9e26efea6ac3a8172111d618b3451320f656c9141e8bcdc7fff0b4c27b9e16</guid>
+            <pubDate>Fri, 11 Dec 2026 12:07:02 GMT</pubDate>
+            <description><![CDATA[هيئة البث الإسرائيلية: بدء اجتماع تسليم المهام بين نتنياهو وآيزنكوت]]></description>
+            <content:encoded><![CDATA[هيئة البث الإسرائيلية: بدء اجتماع تسليم المهام بين نتنياهو وآيزنكوت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الحكومية اليمنية: قصفنا بالمدفعية مواقع وتجمعات لجماعة الحوثي جنوب شرقي…]]></title>
             <link>https://t.me/aljazeeraBrk/248830</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 07:55:02 GMT</pubDate>
             <description><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: لا توجد لدينا إمكانيات للتعامل مع الحوادث الكبرى وما يجري بجهود فردية]]></description>
             <content:encoded><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: لا توجد لدينا إمكانيات للتعامل مع الحوادث الكبرى وما يجري بجهود فردية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: 10 مبان آيلة للسقوط في محيط المبنى…]]></title>
-            <link>https://t.me/aljazeeraBrk/248578</link>
-            <guid isPermaLink="false">28b4da7f2f4aa83ad6ee393002c5d0c6edc3b7930f0b2297925dfb326854b668</guid>
-            <pubDate>Thu, 10 Dec 2026 07:53:03 GMT</pubDate>
-            <description><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: 10 مبان آيلة للسقوط في محيط المبنى المدمر بغزة]]></description>
-            <content:encoded><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: 10 مبان آيلة للسقوط في محيط المبنى المدمر بغزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
