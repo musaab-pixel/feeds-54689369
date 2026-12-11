@@ -4,10 +4,63 @@
         <title>francophonie.org</title>
         <link>https://www.francophonie.org/rss.xml</link>
         <description>RSS Factory feed "francophonie.org" (type: native)</description>
-        <lastBuildDate>Fri, 11 Dec 2026 10:18:19 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 10:54:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[L'OIF dans le monde]]></title>
+            <link>https://www.francophonie.org/node/8841</link>
+            <guid isPermaLink="false">370ee21e6f3afc16d1d8197b931e4ca0b913d110f1ec29c431ba71a68ec6fed9</guid>
+            <pubDate>Fri, 11 Dec 2026 10:48:09 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">L'OIF dans le monde</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">ven 11/12/2026 - 10:48</span>
+
+  <div class="field field--name-field-document-ressource field--type-file field--label-above">
+    <div class="field__label">Document</div>
+              <div class="field__item">
+<span class="file file--mime-application-pdf file--application-pdf"> <a href="https://www.francophonie.org/sites/default/files/2026-12/carte_OIF_2027_800X600.pdf" type="application/pdf">carte_OIF_2027_800X600.pdf</a></span>
+</div>
+          </div>
+
+  <div class="field field--name-field-public field--type-boolean field--label-above">
+    <div class="field__label">Aparait sur la page ressources</div>
+              <div class="field__item">Publié</div>
+          </div>
+
+  <div class="field field--name-field-field-type-de-ressource field--type-entity-reference field--label-above">
+    <div class="field__label">Type de ressource</div>
+          <div class="field__items">
+              <div class="field__item"><a href="https://www.francophonie.org/taxonomy/term/634" hreflang="fr">Carte officielle</a></div>
+              </div>
+      </div>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">L'OIF dans le monde</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">ven 11/12/2026 - 10:48</span>
+
+  <div class="field field--name-field-document-ressource field--type-file field--label-above">
+    <div class="field__label">Document</div>
+              <div class="field__item">
+<span class="file file--mime-application-pdf file--application-pdf"> <a href="https://www.francophonie.org/sites/default/files/2026-12/carte_OIF_2027_800X600.pdf" type="application/pdf">carte_OIF_2027_800X600.pdf</a></span>
+</div>
+          </div>
+
+  <div class="field field--name-field-public field--type-boolean field--label-above">
+    <div class="field__label">Aparait sur la page ressources</div>
+              <div class="field__item">Publié</div>
+          </div>
+
+  <div class="field field--name-field-field-type-de-ressource field--type-entity-reference field--label-above">
+    <div class="field__label">Type de ressource</div>
+          <div class="field__items">
+              <div class="field__item"><a href="https://www.francophonie.org/taxonomy/term/634" hreflang="fr">Carte officielle</a></div>
+              </div>
+      </div>
+]]></content:encoded>
+            <author>skanderh</author>
+        </item>
         <item>
             <title><![CDATA[10 finalistes en lice pour le Prix des cinq continents 2027]]></title>
             <link>https://www.francophonie.org/10-finalistes-en-lice-pour-le-prix-des-cinq-continents-2027-8840</link>
@@ -611,7 +664,7 @@
   <div class="field field--name-field-mots-cles-evenement field--type-entity-reference field--label-above">
     <div class="field__label">Mots-Clés Evénement</div>
           <div class="field__items">
-              <div class="field__item"><a href="https://www.francophonie.org/index.php/taxonomy/term/642" hreflang="fr">FFII2026</a></div>
+              <div class="field__item"><a href="https://www.francophonie.org/taxonomy/term/642" hreflang="fr">FFII2026</a></div>
               </div>
       </div>
 ]]></description>
@@ -637,7 +690,7 @@
   <div class="field field--name-field-mots-cles-evenement field--type-entity-reference field--label-above">
     <div class="field__label">Mots-Clés Evénement</div>
           <div class="field__items">
-              <div class="field__item"><a href="https://www.francophonie.org/index.php/taxonomy/term/642" hreflang="fr">FFII2026</a></div>
+              <div class="field__item"><a href="https://www.francophonie.org/taxonomy/term/642" hreflang="fr">FFII2026</a></div>
               </div>
       </div>
 ]]></content:encoded>
@@ -6484,21 +6537,6 @@
             <content:encoded><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Togo : Campagne nationale de rattrapage, 7400 personnes obtiennent un acte de naissance</span>
 <span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
 <span property="schema:dateCreated" content="2026-08-06T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">jeu 06/08/2026 - 15:43</span>
-]]></content:encoded>
-            <author>skanderh</author>
-        </item>
-        <item>
-            <title><![CDATA[L’OIF forme 30 jeunes diplomates à Montevideo]]></title>
-            <link>https://www.francophonie.org/loif-forme-30-jeunes-diplomates-a-montevideo-8623</link>
-            <guid isPermaLink="false">66ddfed3c60d2f84b012cfb30d60f5b5c6a9cca5baa9c70614900f763dffbb65</guid>
-            <pubDate>Wed, 05 Aug 2026 15:43:13 GMT</pubDate>
-            <description><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">L’OIF forme 30 jeunes diplomates à Montevideo</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
-<span property="schema:dateCreated" content="2026-08-05T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">mer 05/08/2026 - 15:43</span>
-]]></description>
-            <content:encoded><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">L’OIF forme 30 jeunes diplomates à Montevideo</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
-<span property="schema:dateCreated" content="2026-08-05T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">mer 05/08/2026 - 15:43</span>
 ]]></content:encoded>
             <author>skanderh</author>
         </item>
