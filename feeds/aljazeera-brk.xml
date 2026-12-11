@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 11 Dec 2026 21:30:46 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 21:43:01 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[فوكس نيوز عن مسؤول بالبيت الأبيض: تم إطلاع الرئيس ترمب على حادث إطلاق النار…]]></title>
+            <link>https://t.me/aljazeeraBrk/248917</link>
+            <guid isPermaLink="false">048b9f3d5ead0209974613f4d88619c6df01544922ab0415b2b6da56df4dbecb</guid>
+            <pubDate>Fri, 11 Dec 2026 21:39:02 GMT</pubDate>
+            <description><![CDATA[فوكس نيوز عن مسؤول بالبيت الأبيض: تم إطلاع الرئيس ترمب على حادث إطلاق النار بالمركز الإسلامي بمدينة ميلووكي]]></description>
+            <content:encoded><![CDATA[فوكس نيوز عن مسؤول بالبيت الأبيض: تم إطلاع الرئيس ترمب على حادث إطلاق النار بالمركز الإسلامي بمدينة ميلووكي]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[إي بي سي عن مسؤولين أمريكيين: التحقيقات جارية لتحديد دوافع إطلاق النار في…]]></title>
             <link>https://t.me/aljazeeraBrk/248916</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 15:55:02 GMT</pubDate>
             <description><![CDATA[آيزنكوت: الحكومة ستقود تغييرا في ما يتعلق بالخدمة العسكرية والمدنية بإسرائيل وسنطرح خطط تجنيد تاريخية]]></description>
             <content:encoded><![CDATA[آيزنكوت: الحكومة ستقود تغييرا في ما يتعلق بالخدمة العسكرية والمدنية بإسرائيل وسنطرح خطط تجنيد تاريخية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[آيزنكوت: سنعمل على تطبيق كامل لخطة ترمب في غزة وتفكيك سلطة حماس وقدراتها…]]></title>
-            <link>https://t.me/aljazeeraBrk/248664</link>
-            <guid isPermaLink="false">331c227ecaefaa396c1e3b7d6f75be0a9e53aa627be9b34ab34a0ee3cc0a7002</guid>
-            <pubDate>Thu, 10 Dec 2026 15:54:02 GMT</pubDate>
-            <description><![CDATA[آيزنكوت: سنعمل على تطبيق كامل لخطة ترمب في غزة وتفكيك سلطة حماس وقدراتها العسكرية]]></description>
-            <content:encoded><![CDATA[آيزنكوت: سنعمل على تطبيق كامل لخطة ترمب في غزة وتفكيك سلطة حماس وقدراتها العسكرية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
