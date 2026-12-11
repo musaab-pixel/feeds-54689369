@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"francophonie.org\" (type: native)",
     "items": [
         {
+            "id": "f0107bf70ca507d8325a2a5c33ad0829ca8d7ddd3cc36376cbc9e76a75807b01",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">A Addis-Abeba, l’OIF renforce les capacités des diplomates francophones sur le enjeux climatiques et financiers</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 11/12/2026 - 11:32</span>\n",
+            "url": "https://www.francophonie.org/addis-abeba-renforcement-capacites-diplomates-francophones-enjeux-climatiques-et-financiers-8843",
+            "title": "A Addis-Abeba, l’OIF renforce les capacités des diplomates francophones sur le enjeux climatiques et financiers",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">A Addis-Abeba, l’OIF renforce les capacités des diplomates francophones sur le enjeux climatiques et financiers</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 11/12/2026 - 11:32</span>\n",
+            "date_modified": "2026-12-11T11:32:52.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
             "id": "a251daa7c6e39fb607cd51b4f64a8f0ac6b861e3cbbecae84844ab4cb365a165",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Etat civil : deux initiatives illustrent la mobilisation de l’OIF, de l’État et de la société civile à Madagascar</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">ven 11/12/2026 - 11:21</span>\n",
             "url": "https://www.francophonie.org/etat-civil-deux-initiatives-pour-illustrer-la-mobilisation-oif-etat-et-societe-civile-8842",
@@ -2188,17 +2199,6 @@
             "url": "https://www.francophonie.org/journee-africaine-de-l-etat-civil-2026-8622",
             "title": "Journée africaine de l’état civil 2026 : l’OIF engagée pour une identité juridique au service des droits et du développement",
             "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Journée africaine de l’état civil 2026 : l’OIF engagée pour une identité juridique au service des droits et du développement</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-07T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 07/08/2026 - 15:43</span>\n",
-            "date_modified": "2026-08-07T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "c4de60013dac4947005f9374c5e46d42faf3366208da8b65d47b04ae58727737",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">12 jeunes font revivre les contes nomades de Djibouti</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-07T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 07/08/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/12-jeunes-font-revivre-les-contes-nomades-de-djibouti-8626",
-            "title": "12 jeunes font revivre les contes nomades de Djibouti",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">12 jeunes font revivre les contes nomades de Djibouti</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-07T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">ven 07/08/2026 - 15:43</span>\n",
             "date_modified": "2026-08-07T15:43:13.000Z",
             "author": {
                 "name": "skanderh"
