@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 11 Dec 2026 16:01:04 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 16:25:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[المتحدث باسم القوات الحكومية اليمنية: نفذنا ٨٧٢ عملية استهداف لمليشيا الحوثي…]]></title>
+            <link>https://t.me/aljazeeraBrk/248868</link>
+            <guid isPermaLink="false">d63b1cd6d8c062327cad0ad5ee9295c296d335c733242a78982d2b3cb8159f0e</guid>
+            <pubDate>Fri, 11 Dec 2026 16:23:02 GMT</pubDate>
+            <description><![CDATA[المتحدث باسم القوات الحكومية اليمنية: نفذنا ٨٧٢ عملية استهداف لمليشيا الحوثي الإرهابية خلال الساعات الماضية]]></description>
+            <content:encoded><![CDATA[المتحدث باسم القوات الحكومية اليمنية: نفذنا ٨٧٢ عملية استهداف لمليشيا الحوثي الإرهابية خلال الساعات الماضية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مجلس الأمن الدولي يعتمد بالإجماع قرارا بتمديد نظام العقوبات المفروض على السودان]]></title>
             <link>https://t.me/aljazeeraBrk/248867</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 10:55:01 GMT</pubDate>
             <description><![CDATA[حماس: ندعو الأمم المتحدة والمؤسسات الدولية للضغط من أجل فتح المعابر وإدخال معدات الإنقاذ وحماية المدنيين]]></description>
             <content:encoded><![CDATA[حماس: ندعو الأمم المتحدة والمؤسسات الدولية للضغط من أجل فتح المعابر وإدخال معدات الإنقاذ وحماية المدنيين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حماس: استمرار الحصار وعرقلة إدخال مستلزمات الإغاثة والإنقاذ يفاقمان معاناة…]]></title>
-            <link>https://t.me/aljazeeraBrk/248615</link>
-            <guid isPermaLink="false">fcb0fb77109c3caed0442aaddda119ed47ffc45db026cb7fa6161307b192da4f</guid>
-            <pubDate>Thu, 10 Dec 2026 10:54:03 GMT</pubDate>
-            <description><![CDATA[حماس: استمرار الحصار وعرقلة إدخال مستلزمات الإغاثة والإنقاذ يفاقمان معاناة المدنيين في قطاع غزة]]></description>
-            <content:encoded><![CDATA[حماس: استمرار الحصار وعرقلة إدخال مستلزمات الإغاثة والإنقاذ يفاقمان معاناة المدنيين في قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
