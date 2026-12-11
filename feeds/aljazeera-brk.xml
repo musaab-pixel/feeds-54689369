@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 11 Dec 2026 13:15:07 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 13:50:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الإسعاف والطوارىء في غزة: مصابون في قصف إسرائيلي على مخيم النصيرات وسط القطاع]]></title>
+            <link>https://t.me/aljazeeraBrk/248838</link>
+            <guid isPermaLink="false">8a81552676a28022cdf369d87fe369ec3ca7950488af16fb5a96cde1fdae9a23</guid>
+            <pubDate>Fri, 11 Dec 2026 13:44:02 GMT</pubDate>
+            <description><![CDATA[الإسعاف والطوارىء في غزة: مصابون في قصف إسرائيلي على مخيم النصيرات وسط القطاع]]></description>
+            <content:encoded><![CDATA[الإسعاف والطوارىء في غزة: مصابون في قصف إسرائيلي على مخيم النصيرات وسط القطاع]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[رئيس الوزراء العراقي: لن نسمح لأي جهة بتهديد الأمن الداخلي أو أمن دول الجوار]]></title>
             <link>https://t.me/aljazeeraBrk/248837</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 08:03:02 GMT</pubDate>
             <description><![CDATA[الهلال الأحمر الفلسطيني: حالتا وفاة و13 مصابا في انهيار مبان بمدينة غزة بسبب المنخفض الجوي]]></description>
             <content:encoded><![CDATA[الهلال الأحمر الفلسطيني: حالتا وفاة و13 مصابا في انهيار مبان بمدينة غزة بسبب المنخفض الجوي]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس بلدية مدينة غزة للجزيرة: لا بد من إنهاء الاحتلال وفتح جميع المعابر لتأمين…]]></title>
-            <link>https://t.me/aljazeeraBrk/248585</link>
-            <guid isPermaLink="false">728684a128fae6362762ac508b85cb38f660e5815eb65698dbcbbc6dc513695a</guid>
-            <pubDate>Thu, 10 Dec 2026 08:01:02 GMT</pubDate>
-            <description><![CDATA[رئيس بلدية مدينة غزة للجزيرة: لا بد من إنهاء الاحتلال وفتح جميع المعابر لتأمين الغذاء والدواء]]></description>
-            <content:encoded><![CDATA[رئيس بلدية مدينة غزة للجزيرة: لا بد من إنهاء الاحتلال وفتح جميع المعابر لتأمين الغذاء والدواء]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
