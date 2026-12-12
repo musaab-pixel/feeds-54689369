@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 20:21:43 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 20:33:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[هآرتس: الشرطة في تل أبيب تستخدم قنابل صوت لتفريق المتظاهرين في شارع أيالون]]></title>
+            <link>https://t.me/aljazeeraBrk/249046</link>
+            <guid isPermaLink="false">b4184609b73b3831ecc1fdab3c81e19d226a397a39ff61163a1f7abe114b2425</guid>
+            <pubDate>Sat, 12 Dec 2026 20:28:02 GMT</pubDate>
+            <description><![CDATA[هآرتس: الشرطة في تل أبيب تستخدم قنابل صوت لتفريق المتظاهرين في شارع أيالون]]></description>
+            <content:encoded><![CDATA[هآرتس: الشرطة في تل أبيب تستخدم قنابل صوت لتفريق المتظاهرين في شارع أيالون]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الشرطة الإسرائيلية: اعتقلنا 3 من المتظاهرين الذين أغلقوا شارع أيالون في تل أبيب]]></title>
             <link>https://t.me/aljazeeraBrk/249045</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 14:26:02 GMT</pubDate>
             <description><![CDATA[هيئة الطيران المدني الروسية: تعليق حركة الطيران في عدد من مطارات موسكو مؤقتا]]></description>
             <content:encoded><![CDATA[هيئة الطيران المدني الروسية: تعليق حركة الطيران في عدد من مطارات موسكو مؤقتا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[عمدة موسكو: إسقاط 12 مسيرة كانت متجهة نحو العاصمة الروسية]]></title>
-            <link>https://t.me/aljazeeraBrk/248846</link>
-            <guid isPermaLink="false">30f3f3f59f56b19c9aba77e712e898be684957367b08c96603f1ee72abda8f97</guid>
-            <pubDate>Fri, 11 Dec 2026 14:25:02 GMT</pubDate>
-            <description><![CDATA[عمدة موسكو: إسقاط 12 مسيرة كانت متجهة نحو العاصمة الروسية]]></description>
-            <content:encoded><![CDATA[عمدة موسكو: إسقاط 12 مسيرة كانت متجهة نحو العاصمة الروسية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
