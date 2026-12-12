@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 05:58:49 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 06:10:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصادر في مستشفيات غزة: 13 شهيدا بنيران الاحتلال الإسرائيلي في مناطق بالقطاع منذ…]]></title>
+            <link>https://t.me/aljazeeraBrk/248961</link>
+            <guid isPermaLink="false">72602fa525624f808b6308520ebd00f45ffaf9b506b813367f3f65f549084967</guid>
+            <pubDate>Sat, 12 Dec 2026 06:05:02 GMT</pubDate>
+            <description><![CDATA[مصادر في مستشفيات غزة: 13 شهيدا بنيران الاحتلال الإسرائيلي في مناطق بالقطاع منذ فجر الجمعة]]></description>
+            <content:encoded><![CDATA[مصادر في مستشفيات غزة: 13 شهيدا بنيران الاحتلال الإسرائيلي في مناطق بالقطاع منذ فجر الجمعة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[التلفزيون الصربي: انفجارات داخل منشأة للصناعات العسكرية في بلدة باريتش قرب…]]></title>
             <link>https://t.me/aljazeeraBrk/248960</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 18:55:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: تأهب بين صفوف الجيش اللبناني وقوى الأمن تزامنا مع احتجاجات لمؤيدي حزب_الله قرب السراي الحكومي]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: تأهب بين صفوف الجيش اللبناني وقوى الأمن تزامنا مع احتجاجات لمؤيدي حزب_الله قرب السراي الحكومي]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: مناصرون لحزب الله يشعلون الإطارات قرب أحد مداخل السراي الحكومي…]]></title>
-            <link>https://t.me/aljazeeraBrk/248708</link>
-            <guid isPermaLink="false">1ad74db967fe227b2fb425349a07735c1bbd1f3f0751aef43ca00a3df06a3bc1</guid>
-            <pubDate>Thu, 10 Dec 2026 18:49:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: مناصرون لحزب الله يشعلون الإطارات قرب أحد مداخل السراي الحكومي في بيروت]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: مناصرون لحزب الله يشعلون الإطارات قرب أحد مداخل السراي الحكومي في بيروت]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
