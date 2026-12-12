@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 15:08:32 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 15:55:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[محافظ تعز: إغلاق المنفذ الأخير للمدينة يفاقم الحصار ويهدد بتدهور الأوضاع…]]></title>
+            <link>https://t.me/aljazeeraBrk/249010</link>
+            <guid isPermaLink="false">a7ee5c6d7c708eb271147db8f8191ce0dd7fb33be500a451c8c59aabeb38fa9b</guid>
+            <pubDate>Sat, 12 Dec 2026 15:45:02 GMT</pubDate>
+            <description><![CDATA[محافظ تعز: إغلاق المنفذ الأخير للمدينة يفاقم الحصار ويهدد بتدهور الأوضاع الإنسانية والمعيشية للسكان]]></description>
+            <content:encoded><![CDATA[محافظ تعز: إغلاق المنفذ الأخير للمدينة يفاقم الحصار ويهدد بتدهور الأوضاع الإنسانية والمعيشية للسكان]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصادر في مستشفيات غزة: 18 شهيدا بنيران قوات الاحتلال في مناطق عدة بالقطاع منذ…]]></title>
             <link>https://t.me/aljazeeraBrk/249009</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 07:12:02 GMT</pubDate>
             <description><![CDATA[حاكم بريانسك الروسية: 5 مصابين بينهم 3 أطفال إثر هجوم أوكراني بالمسيرات على مبنى سكني في المقاطعة]]></description>
             <content:encoded><![CDATA[حاكم بريانسك الروسية: 5 مصابين بينهم 3 أطفال إثر هجوم أوكراني بالمسيرات على مبنى سكني في المقاطعة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حاكم مقاطعة دنيبروبيتروفسك: مقتل 3 أشخاص وإصابة 9 في هجمات روسية على مدينة…]]></title>
-            <link>https://t.me/aljazeeraBrk/248810</link>
-            <guid isPermaLink="false">818ef338a87383515fff2d710d2f08605135076f538750ed8d0a0294d7ada6f4</guid>
-            <pubDate>Fri, 11 Dec 2026 06:19:02 GMT</pubDate>
-            <description><![CDATA[حاكم مقاطعة دنيبروبيتروفسك: مقتل 3 أشخاص وإصابة 9 في هجمات روسية على مدينة دنيبرو]]></description>
-            <content:encoded><![CDATA[حاكم مقاطعة دنيبروبيتروفسك: مقتل 3 أشخاص وإصابة 9 في هجمات روسية على مدينة دنيبرو]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
