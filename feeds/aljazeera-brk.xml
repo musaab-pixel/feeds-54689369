@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 01:11:50 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 02:08:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون التمويل لتفادي إغلاق حكومي]]></title>
+            <link>https://t.me/aljazeeraBrk/248940</link>
+            <guid isPermaLink="false">3a7a3064dff5190d1c16373c5d8a3aae5112868ab536059ce6090b7683a3fd9c</guid>
+            <pubDate>Sat, 12 Dec 2026 02:07:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون التمويل لتفادي إغلاق حكومي]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون التمويل لتفادي إغلاق حكومي]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وول ستريت جورنال عن مصدر: الهجوم الإلكتروني المحتمل يبدو كعمل منسق ولا تزال…]]></title>
             <link>https://t.me/aljazeeraBrk/248939</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 18:11:02 GMT</pubDate>
             <description><![CDATA[نواف سلام: لا يمكن أن تبقى حياة اللبنانيين معلقة بقرار يتخذه طرف واحد]]></description>
             <content:encoded><![CDATA[نواف سلام: لا يمكن أن تبقى حياة اللبنانيين معلقة بقرار يتخذه طرف واحد]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[نواف سلام: حزب الله يتحمل المسؤولية السياسية عن قراره إدخال لبنان بالحرب]]></title>
-            <link>https://t.me/aljazeeraBrk/248687</link>
-            <guid isPermaLink="false">8849aaa402fe8aea9f448f7e9f56a370597c2b0f605c27da03e943b09447d60e</guid>
-            <pubDate>Thu, 10 Dec 2026 18:10:02 GMT</pubDate>
-            <description><![CDATA[نواف سلام: حزب الله يتحمل المسؤولية السياسية عن قراره إدخال لبنان بالحرب]]></description>
-            <content:encoded><![CDATA[نواف سلام: حزب الله يتحمل المسؤولية السياسية عن قراره إدخال لبنان بالحرب]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
