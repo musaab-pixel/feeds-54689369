@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 06:47:02 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 07:00:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[أ.ف.ب: نحو 300 مصاب إثر انفجار في مصنع للمتفجرات قرب العاصمة الصربية بلغراد]]></title>
+            <link>https://t.me/aljazeeraBrk/248965</link>
+            <guid isPermaLink="false">0cc7234014564687f9a2acdbd81cefe3f3be06682a63c209d537017cb7a9c6e6</guid>
+            <pubDate>Sat, 12 Dec 2026 06:48:02 GMT</pubDate>
+            <description><![CDATA[أ.ف.ب: نحو 300 مصاب إثر انفجار في مصنع للمتفجرات قرب العاصمة الصربية بلغراد]]></description>
+            <content:encoded><![CDATA[أ.ف.ب: نحو 300 مصاب إثر انفجار في مصنع للمتفجرات قرب العاصمة الصربية بلغراد]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[حاكم بيلغورود الروسية: 3 قتلى و18 مصابا في هجمات أوكرانية على المقاطعة خلال 24…]]></title>
             <link>https://t.me/aljazeeraBrk/248964</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 20:16:01 GMT</pubDate>
             <description><![CDATA[نفتالي بينت وأعضاء في حزبي إسرائيل بيتنا ويهدوت هتوراه يصوتون بحجب الثقة عن حكومة آيزنكوت]]></description>
             <content:encoded><![CDATA[نفتالي بينت وأعضاء في حزبي إسرائيل بيتنا ويهدوت هتوراه يصوتون بحجب الثقة عن حكومة آيزنكوت]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[أعضاء القائمة العربية المشتركة يمتنعون عن التصويت على حكومة آيزنكوت]]></title>
-            <link>https://t.me/aljazeeraBrk/248727</link>
-            <guid isPermaLink="false">ea323b671631b0b78cbabae0875ee10651713bb82851d50a0c9ec27805b28106</guid>
-            <pubDate>Thu, 10 Dec 2026 20:08:02 GMT</pubDate>
-            <description><![CDATA[أعضاء القائمة العربية المشتركة يمتنعون عن التصويت على حكومة آيزنكوت]]></description>
-            <content:encoded><![CDATA[أعضاء القائمة العربية المشتركة يمتنعون عن التصويت على حكومة آيزنكوت]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
