@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 02:08:29 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 02:21:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مشروع القانون الذي أقره مجلس الشيوخ يمول المؤسسات الفيدرالية حتى…]]></title>
+            <link>https://t.me/aljazeeraBrk/248941</link>
+            <guid isPermaLink="false">79f6187644fa03bd91ba7f92264b088951bedb0044dcfe5fe9363bc96a3f65a8</guid>
+            <pubDate>Sat, 12 Dec 2026 02:09:01 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مشروع القانون الذي أقره مجلس الشيوخ يمول المؤسسات الفيدرالية حتى 19 مارس المقبل]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مشروع القانون الذي أقره مجلس الشيوخ يمول المؤسسات الفيدرالية حتى 19 مارس المقبل]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون التمويل لتفادي إغلاق حكومي]]></title>
             <link>https://t.me/aljazeeraBrk/248940</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 18:11:03 GMT</pubDate>
             <description><![CDATA[نواف سلام: كان من واجب الدولة ضبط متفجرات ضهر البيدر والتحقيق في القضية لمسها بأمن الدولة]]></description>
             <content:encoded><![CDATA[نواف سلام: كان من واجب الدولة ضبط متفجرات ضهر البيدر والتحقيق في القضية لمسها بأمن الدولة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[نواف سلام: لا يمكن أن تبقى حياة اللبنانيين معلقة بقرار يتخذه طرف واحد]]></title>
-            <link>https://t.me/aljazeeraBrk/248688</link>
-            <guid isPermaLink="false">ee8946e2fefb7ff95b0474902050f294c6bc4f321bdb5c75cf9fc206530ec04c</guid>
-            <pubDate>Thu, 10 Dec 2026 18:11:02 GMT</pubDate>
-            <description><![CDATA[نواف سلام: لا يمكن أن تبقى حياة اللبنانيين معلقة بقرار يتخذه طرف واحد]]></description>
-            <content:encoded><![CDATA[نواف سلام: لا يمكن أن تبقى حياة اللبنانيين معلقة بقرار يتخذه طرف واحد]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
