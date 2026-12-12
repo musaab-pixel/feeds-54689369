@@ -4,7 +4,7 @@
         <title>gulbenkian.pt</title>
         <link>https://gulbenkian.pt/en/</link>
         <description>RSS Factory feed "gulbenkian.pt" (type: website)</description>
-        <lastBuildDate>Fri, 11 Dec 2026 09:10:18 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 12:11:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -4013,6 +4013,113 @@ In 2019 Martina Batič received the Slovenian national prize “Prešeren Fund A
 <p class="tw-text-xs tw-mb-0">
 		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>]]></content:encoded>
             <enclosure url="https://gulbenkian.pt/wp-content/uploads/sites/3/2026/05/30_photos_nutcracker_4x3-576x432.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Conference Migrant Citizens' Assembly 18 Dec 2026 / 16:00]]></title>
+            <link>https://gulbenkian.pt/en/agenda/migrant-citizens-assembly/</link>
+            <guid isPermaLink="false">1a0f9a93622bed7231f2a73a785f268c76a9f695ff7ea25b043f6ed4eaf73a63</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[<h2 class="assist">Event Slider</h2>
+<h4 class="assist">Date</h4>
+<ul class="fcg-event-schedule">
+					<li class="fcg-event-schedule__item">
+						<span x-cloak="" x-show="isCancelled()">
+							<span x-bind="sessionStartTime">
+								16:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Cancelled							</span>
+						</span>
+						<span x-cloak="" x-show="isSoldOut()">
+							<span x-bind="sessionStartTime">
+								16:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Sold out							</span>
+						</span>
+						<span x-show="!isSoldOut()">
+															<span x-bind="sessionDuration">
+									Friday, 16:00								</span>
+													</span>
+					</li>
+				</ul>
+<h4 class="assist">Location</h4>
+<h4 class="assist">Pricing</h4>
+<p>How could Portugal do better at welcoming migrants? That question brought 50 people of different nationalities, ages and socio-economic backgrounds together over four Saturdays for the country’s first Migrant Citizens’ Assembly. Between May and June 2026, they identified problems and shared their experiences and perspectives. Together, they drew up 44 proposals for improving how Portugal welcomes immigrants.</p>
+<p>At this closing event, members of the Assembly will present five of their 44 recommendations. The Calouste Gulbenkian Foundation promoted the initiative, and Associação Pão a Pão ran it in partnership with Fórum dos Cidadãos.</p>
+<p>The session also includes the premiere of Fábio Silva’s film <em>Todos Temos uma História</em> (We All Have a Story), which he made with young people from migrant and non-migrant backgrounds.</p>
+<h2 class="fcg-section__title" id="programme">
+			<span>Programme</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Close</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<h4 class="fcg-programme__title">16:00 / Welcome and opening remarks</h4>
+<h4 class="fcg-programme__title">16:20 / Screening: <em>Todos Temos uma História</em> (We All Have a Story), by Fábio Silva</h4>
+<h4 class="fcg-programme__title">16:50 / Presentation and handover of the proposals</h4>
+<h4 class="fcg-programme__title">17:50 / Closing remarks</h4>
+<p class="tw-text-xs tw-mb-0">
+		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>]]></description>
+            <content:encoded><![CDATA[<h2 class="assist">Event Slider</h2>
+<h4 class="assist">Date</h4>
+<ul class="fcg-event-schedule">
+					<li class="fcg-event-schedule__item">
+						<span x-cloak="" x-show="isCancelled()">
+							<span x-bind="sessionStartTime">
+								16:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Cancelled							</span>
+						</span>
+						<span x-cloak="" x-show="isSoldOut()">
+							<span x-bind="sessionStartTime">
+								16:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Sold out							</span>
+						</span>
+						<span x-show="!isSoldOut()">
+															<span x-bind="sessionDuration">
+									Friday, 16:00								</span>
+													</span>
+					</li>
+				</ul>
+<h4 class="assist">Location</h4>
+<h4 class="assist">Pricing</h4>
+<p>How could Portugal do better at welcoming migrants? That question brought 50 people of different nationalities, ages and socio-economic backgrounds together over four Saturdays for the country’s first Migrant Citizens’ Assembly. Between May and June 2026, they identified problems and shared their experiences and perspectives. Together, they drew up 44 proposals for improving how Portugal welcomes immigrants.</p>
+<p>At this closing event, members of the Assembly will present five of their 44 recommendations. The Calouste Gulbenkian Foundation promoted the initiative, and Associação Pão a Pão ran it in partnership with Fórum dos Cidadãos.</p>
+<p>The session also includes the premiere of Fábio Silva’s film <em>Todos Temos uma História</em> (We All Have a Story), which he made with young people from migrant and non-migrant backgrounds.</p>
+<h2 class="fcg-section__title" id="programme">
+			<span>Programme</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Close</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<h4 class="fcg-programme__title">16:00 / Welcome and opening remarks</h4>
+<h4 class="fcg-programme__title">16:20 / Screening: <em>Todos Temos uma História</em> (We All Have a Story), by Fábio Silva</h4>
+<h4 class="fcg-programme__title">16:50 / Presentation and handover of the proposals</h4>
+<h4 class="fcg-programme__title">17:50 / Closing remarks</h4>
+<p class="tw-text-xs tw-mb-0">
+		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>]]></content:encoded>
+            <enclosure url="https://gulbenkian.pt/wp-content/uploads/2026/12/AssembleiaImigrantes-71-260620_4x3-1-576x432.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Christmas Oratorio 17 Dec 2026 / 20:00]]></title>
