@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 08:49:12 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 09:01:16 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الإسعاف والطوارئ: إصابة فلسطيني بنيران قوات الاحتلال الإسرائيلي في بيت…]]></title>
+            <link>https://t.me/aljazeeraBrk/248971</link>
+            <guid isPermaLink="false">edfb96423f89a75b54430d03e91ebe17715fc1ab250c488ad51ade948077815b</guid>
+            <pubDate>Sat, 12 Dec 2026 08:49:02 GMT</pubDate>
+            <description><![CDATA[مصدر في الإسعاف والطوارئ: إصابة فلسطيني بنيران قوات الاحتلال الإسرائيلي في بيت لاهيا شمالي قطاع غزة]]></description>
+            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ: إصابة فلسطيني بنيران قوات الاحتلال الإسرائيلي في بيت لاهيا شمالي قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[التلفزيون الرسمي الصربي: مقتل رجل إطفاء وإصابة 700 شخص في انفجارات المصنع…]]></title>
             <link>https://t.me/aljazeeraBrk/248970</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 20:19:02 GMT</pubDate>
             <description><![CDATA[الكنيست يمنح الثقة لحكومة آيزنكوت]]></description>
             <content:encoded><![CDATA[الكنيست يمنح الثقة لحكومة آيزنكوت]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الكنيست يصوت بمنح الثقة لحكومة آيزنكوت بغالبية 58 مقابل 50 وامتناع 11 وتغيب 1]]></title>
-            <link>https://t.me/aljazeeraBrk/248733</link>
-            <guid isPermaLink="false">23027b8de2a7b9e59b97b96d2d8be3684a0f79730293c955bbc1822440966f16</guid>
-            <pubDate>Thu, 10 Dec 2026 20:18:03 GMT</pubDate>
-            <description><![CDATA[الكنيست يصوت بمنح الثقة لحكومة آيزنكوت بغالبية 58 مقابل 50 وامتناع 11 وتغيب 1]]></description>
-            <content:encoded><![CDATA[الكنيست يصوت بمنح الثقة لحكومة آيزنكوت بغالبية 58 مقابل 50 وامتناع 11 وتغيب 1]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
