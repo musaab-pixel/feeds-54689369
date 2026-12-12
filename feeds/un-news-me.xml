@@ -4,10 +4,19 @@
         <title>UN News — Middle East</title>
         <link>https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml</link>
         <description>RSS Factory feed "UN News — Middle East" (type: native)</description>
-        <lastBuildDate>Wed, 09 Dec 2026 06:03:24 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 14:00:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Security Council LIVE: Syria’s fragile progress]]></title>
+            <link>https://news.un.org/feed/view/en/story/2026/12/1168990</link>
+            <guid isPermaLink="false">a0c75272eb797c7a90e169fe7a316b87a8303570a989fab474254e957a4f3e64</guid>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.]]></description>
+            <content:encoded><![CDATA[Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.]]></content:encoded>
+            <enclosure url="https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-04-2025-UNOCHA-Syria-11.jpg/image560x340cropped.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Nearly 4 million Syrians return home two years after political transition]]></title>
             <link>https://news.un.org/feed/view/en/story/2026/12/1168961</link>
