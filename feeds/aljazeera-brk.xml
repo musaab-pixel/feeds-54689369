@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 20:56:33 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 21:07:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش الإسرائيلي: قوات من سلاح البحرية قتلت شخصين خرقا الطوق البحري واقتربا من…]]></title>
+            <link>https://t.me/aljazeeraBrk/249052</link>
+            <guid isPermaLink="false">3e2a15ed91e4089a3429c2dba429d88137e43a90b0e16dcd2115259a1127ca04</guid>
+            <pubDate>Sat, 12 Dec 2026 20:59:02 GMT</pubDate>
+            <description><![CDATA[الجيش الإسرائيلي: قوات من سلاح البحرية قتلت شخصين خرقا الطوق البحري واقتربا من القوات في جنوب قطاع غزة]]></description>
+            <content:encoded><![CDATA[الجيش الإسرائيلي: قوات من سلاح البحرية قتلت شخصين خرقا الطوق البحري واقتربا من القوات في جنوب قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: مناصرو حزب الله يطلقون مفرقعات نارية باتجاه قوى الأمن بمحيط…]]></title>
             <link>https://t.me/aljazeeraBrk/249051</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 14:59:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: مناصرون لحزب الله يغلقون طريق سلام سليم في بيروت]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: مناصرون لحزب الله يغلقون طريق سلام سليم في بيروت]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[عمدة موسكو: دفاعاتنا الجوية اعترضت 27 مسيرة كانت تحلق باتجاه العاصمة]]></title>
-            <link>https://t.me/aljazeeraBrk/248852</link>
-            <guid isPermaLink="false">f1cad2a0833173694506c33a09a3f220c1851c7f537f2ad116698e4d3a460dd5</guid>
-            <pubDate>Fri, 11 Dec 2026 14:55:02 GMT</pubDate>
-            <description><![CDATA[عمدة موسكو: دفاعاتنا الجوية اعترضت 27 مسيرة كانت تحلق باتجاه العاصمة]]></description>
-            <content:encoded><![CDATA[عمدة موسكو: دفاعاتنا الجوية اعترضت 27 مسيرة كانت تحلق باتجاه العاصمة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
