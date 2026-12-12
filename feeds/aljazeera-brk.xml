@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 20:33:27 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 20:44:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مناصرو حزب الله يطلقون مفرقعات نارية باتجاه قوى الأمن في محيط…]]></title>
+            <link>https://t.me/aljazeeraBrk/249047</link>
+            <guid isPermaLink="false">34dc81946c33673bcb064810fada4e5399674e0dd935b134e628e6e823bdb132</guid>
+            <pubDate>Sat, 12 Dec 2026 20:35:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مناصرو حزب الله يطلقون مفرقعات نارية باتجاه قوى الأمن في محيط السراي الحكومي وسط بيروت]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مناصرو حزب الله يطلقون مفرقعات نارية باتجاه قوى الأمن في محيط السراي الحكومي وسط بيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[هآرتس: الشرطة في تل أبيب تستخدم قنابل صوت لتفريق المتظاهرين في شارع أيالون]]></title>
             <link>https://t.me/aljazeeraBrk/249046</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 14:34:02 GMT</pubDate>
             <description><![CDATA[مجمع الشفاء الطبي: إصابة فلسطيني برصاص جيش الاحتلال خارج مناطق سيطرته في بيت لاهيا شمالي قطاع غزة]]></description>
             <content:encoded><![CDATA[مجمع الشفاء الطبي: إصابة فلسطيني برصاص جيش الاحتلال خارج مناطق سيطرته في بيت لاهيا شمالي قطاع غزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[هيئة الطيران المدني الروسية: تعليق حركة الطيران في عدد من مطارات موسكو مؤقتا]]></title>
-            <link>https://t.me/aljazeeraBrk/248847</link>
-            <guid isPermaLink="false">1a66055e3c9c7a2d1298c80463910baa1c41c4e6de5c0d1e564324bea8d2475b</guid>
-            <pubDate>Fri, 11 Dec 2026 14:26:02 GMT</pubDate>
-            <description><![CDATA[هيئة الطيران المدني الروسية: تعليق حركة الطيران في عدد من مطارات موسكو مؤقتا]]></description>
-            <content:encoded><![CDATA[هيئة الطيران المدني الروسية: تعليق حركة الطيران في عدد من مطارات موسكو مؤقتا]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
