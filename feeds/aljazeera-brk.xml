@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 12:47:02 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 12:59:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[فايننشال تايمز: هجوم سيبراني يستهدف هيئة الطاقة الذرية في بريطانيا]]></title>
+            <link>https://t.me/aljazeeraBrk/248989</link>
+            <guid isPermaLink="false">718ffd4cd95cc914173956b3e394e4a6ff9f8528cbb055481f898f365f1a756f</guid>
+            <pubDate>Sat, 12 Dec 2026 12:48:02 GMT</pubDate>
+            <description><![CDATA[فايننشال تايمز: هجوم سيبراني يستهدف هيئة الطاقة الذرية في بريطانيا]]></description>
+            <content:encoded><![CDATA[فايننشال تايمز: هجوم سيبراني يستهدف هيئة الطاقة الذرية في بريطانيا]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الشرطة الصربية: 7 قتلى على الأقل في انفجارات المصنع العسكري قرب العاصمة بلغراد]]></title>
             <link>https://t.me/aljazeeraBrk/248988</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 10 Dec 2026 21:37:02 GMT</pubDate>
             <description><![CDATA[حماس: الحكومة الجديدة مطالبة بالالتزام الكامل باستحقاقات وقف إطلاق النار والانسحاب وإدخال المساعدات لغزة]]></description>
             <content:encoded><![CDATA[حماس: الحكومة الجديدة مطالبة بالالتزام الكامل باستحقاقات وقف إطلاق النار والانسحاب وإدخال المساعدات لغزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حماس: تغيير الحكومات في إسرائيل لا يغير طبيعة الاحتلال الاستيطانية ولا يعفي…]]></title>
-            <link>https://t.me/aljazeeraBrk/248751</link>
-            <guid isPermaLink="false">de6fcf0ed8add706c7d68e52c4fd9c9d34210dece6da7434ba943e81fe029560</guid>
-            <pubDate>Thu, 10 Dec 2026 21:35:02 GMT</pubDate>
-            <description><![CDATA[حماس: تغيير الحكومات في إسرائيل لا يغير طبيعة الاحتلال الاستيطانية ولا يعفي قادته من مسؤولية الجرائم]]></description>
-            <content:encoded><![CDATA[حماس: تغيير الحكومات في إسرائيل لا يغير طبيعة الاحتلال الاستيطانية ولا يعفي قادته من مسؤولية الجرائم]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
