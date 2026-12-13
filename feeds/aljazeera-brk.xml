@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 09:48:09 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 10:11:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[رئاسة الوزراء الإسرائيلية: آيزنكوت أبلغ المحكمة العليا أنه سيقر غدا تشكيل لجنة…]]></title>
+            <link>https://t.me/aljazeeraBrk/249084</link>
+            <guid isPermaLink="false">4e207808191c283c16fed6aed877cb45ec5ff7b63f49469de1c817411e42c4de</guid>
+            <pubDate>Sun, 13 Dec 2026 10:01:02 GMT</pubDate>
+            <description><![CDATA[رئاسة الوزراء الإسرائيلية: آيزنكوت أبلغ المحكمة العليا أنه سيقر غدا تشكيل لجنة تحقيق رسمية في أحداث 7 أكتوبر]]></description>
+            <content:encoded><![CDATA[رئاسة الوزراء الإسرائيلية: آيزنكوت أبلغ المحكمة العليا أنه سيقر غدا تشكيل لجنة تحقيق رسمية في أحداث 7 أكتوبر]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزارة الدفاع الروسية: استهدفنا مطارات عسكرية أوكرانية وورشا لإنتاج المسيرات…]]></title>
             <link>https://t.me/aljazeeraBrk/249083</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 17:41:02 GMT</pubDate>
             <description><![CDATA[وزارة الدفاع الصومالية: مصرع 13 شخصا في سقوط مروحية تابعة للجيش قرب مدينة بورهكبا]]></description>
             <content:encoded><![CDATA[وزارة الدفاع الصومالية: مصرع 13 شخصا في سقوط مروحية تابعة للجيش قرب مدينة بورهكبا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مجلس الشيوخ الأمريكي يصوت بأغلبية 85 مقابل 14 لصالح إنهاء النقاش بشأن مشروع…]]></title>
-            <link>https://t.me/aljazeeraBrk/248884</link>
-            <guid isPermaLink="false">00ee69a13451488211af6f33f22a46f236ba15035da680ef4b8d39f790d4882a</guid>
-            <pubDate>Fri, 11 Dec 2026 17:38:02 GMT</pubDate>
-            <description><![CDATA[مجلس الشيوخ الأمريكي يصوت بأغلبية 85 مقابل 14 لصالح إنهاء النقاش بشأن مشروع قانون التمويل الحكومي]]></description>
-            <content:encoded><![CDATA[مجلس الشيوخ الأمريكي يصوت بأغلبية 85 مقابل 14 لصالح إنهاء النقاش بشأن مشروع قانون التمويل الحكومي]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
