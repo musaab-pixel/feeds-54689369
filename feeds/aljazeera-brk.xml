@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 16:21:27 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 16:32:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[خليل الحية: نؤكد العمل على حفظ الوحدة الجغرافية والسياسية لأرضنا وغزة المعمرة…]]></title>
+            <link>https://t.me/aljazeeraBrk/249125</link>
+            <guid isPermaLink="false">0bec576ab842552e141d2d5c6c192dd1f51a96c76e5298ec1579a9e8fafab868</guid>
+            <pubDate>Sun, 13 Dec 2026 16:21:02 GMT</pubDate>
+            <description><![CDATA[خليل الحية: نؤكد العمل على حفظ الوحدة الجغرافية والسياسية لأرضنا وغزة المعمرة ستبقى جزءا من أرض فلسطين]]></description>
+            <content:encoded><![CDATA[خليل الحية: نؤكد العمل على حفظ الوحدة الجغرافية والسياسية لأرضنا وغزة المعمرة ستبقى جزءا من أرض فلسطين]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[خليل الحية: نؤكد أولوية قضية الأسرى في سجون الاحتلال وتحريرهم واجب علينا وجزء…]]></title>
             <link>https://t.me/aljazeeraBrk/249123</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 22:25:02 GMT</pubDate>
             <description><![CDATA[رئيس شرطة ميلووكي: مطلق النار توفي جراء إصابته]]></description>
             <content:encoded><![CDATA[رئيس شرطة ميلووكي: مطلق النار توفي جراء إصابته]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس شرطة ميلووكي: نعتقد أن الهجوم كان يستهدف المجتمع الإسلامي في المدينة]]></title>
-            <link>https://t.me/aljazeeraBrk/248926</link>
-            <guid isPermaLink="false">28b81eb700c3722f47c8de3343a653cc7c6c1ba257621be95259b04585c114e7</guid>
-            <pubDate>Fri, 11 Dec 2026 22:25:02 GMT</pubDate>
-            <description><![CDATA[رئيس شرطة ميلووكي: نعتقد أن الهجوم كان يستهدف المجتمع الإسلامي في المدينة]]></description>
-            <content:encoded><![CDATA[رئيس شرطة ميلووكي: نعتقد أن الهجوم كان يستهدف المجتمع الإسلامي في المدينة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

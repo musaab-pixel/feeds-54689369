@@ -307,11 +307,11 @@
 
                   </div>
     <div class="para__country-region__main">
-            <form action method="get" id="country-search-4742" accept-charset="UTF-8">
+            <form action method="get" id="country-search-8386" accept-charset="UTF-8">
         <div class="form-search-header form-search-region flex justify-center flex-col">
           <div class="my-4">
-            <label for="select-country-search-4742" class="sr-only">Sélectionner un pays</label>
-            <select id="select-country-search-4742" name="country" class="fr-select">
+            <label for="select-country-search-8386" class="sr-only">Sélectionner un pays</label>
+            <select id="select-country-search-8386" name="country" class="fr-select">
                 <option value>Sélectionner un pays</option>
                                     <option value="/fr/page-region-pays/argentine">Argentine</option>
                                     <option value="/fr/pays-regions/perou">Pérou</option>
@@ -323,8 +323,8 @@
                                     <option value="/fr/pays-regions/uruguay">Uruguay</option>
                             </select>
                                   </div>
-          <button type="submit" id="submit-country-search-4742" class="submit-btn js-form-search-region" onclick="
-              var select = document.getElementById('select-country-search-4742');
+          <button type="submit" id="submit-country-search-8386" class="submit-btn js-form-search-region" onclick="
+              var select = document.getElementById('select-country-search-8386');
               if (select &amp;&amp; select.value) window.location.href = select.value;
               return false;
             ">
@@ -649,11 +649,11 @@
 
                   </div>
     <div class="para__country-region__main">
-            <form action method="get" id="country-search-4742" accept-charset="UTF-8">
+            <form action method="get" id="country-search-8386" accept-charset="UTF-8">
         <div class="form-search-header form-search-region flex justify-center flex-col">
           <div class="my-4">
-            <label for="select-country-search-4742" class="sr-only">Sélectionner un pays</label>
-            <select id="select-country-search-4742" name="country" class="fr-select">
+            <label for="select-country-search-8386" class="sr-only">Sélectionner un pays</label>
+            <select id="select-country-search-8386" name="country" class="fr-select">
                 <option value>Sélectionner un pays</option>
                                     <option value="/fr/page-region-pays/argentine">Argentine</option>
                                     <option value="/fr/pays-regions/perou">Pérou</option>
@@ -665,8 +665,8 @@
                                     <option value="/fr/pays-regions/uruguay">Uruguay</option>
                             </select>
                                   </div>
-          <button type="submit" id="submit-country-search-4742" class="submit-btn js-form-search-region" onclick="
-              var select = document.getElementById('select-country-search-4742');
+          <button type="submit" id="submit-country-search-8386" class="submit-btn js-form-search-region" onclick="
+              var select = document.getElementById('select-country-search-8386');
               if (select &amp;&amp; select.value) window.location.href = select.value;
               return false;
             ">
@@ -3019,11 +3019,11 @@
             <author>evof@afd.fr</author>
         </item>
         <item>
-            <title><![CDATA[Dix ans d’alliance AFD – Caisse des dépôts : un nouveau cap stratégique]]></title>
+            <title><![CDATA[Dix ans d’alliance AFD-Caisse des dépôts : un nouveau cap stratégique]]></title>
             <link>https://www.afd.fr/fr/actualites/10-ans-alliance-afd-caisse-des-depots</link>
             <guid isPermaLink="false">64aadffa07d5cc4b2f7aa95d58efa61661e9edaaa54828b08e0469b77dadf2a5</guid>
             <pubDate>Fri, 11 Dec 2026 13:32:45 GMT</pubDate>
-            <description><![CDATA[Dix ans d’alliance AFD – Caisse des dépôts : un nouveau cap stratégique
+            <description><![CDATA[Dix ans d’alliance AFD-Caisse des dépôts : un nouveau cap stratégique
 <span><span>cataneseb@afd.fr</span></span>
 <time datetime="2026-12-11T14:32:45+01:00" title="Vendredi 11 décembre 2026 - 14:32">ven 11/12/2026 - 14:32</time>
     <a href="https://www.afd.fr/fr/taxonomy/term/741" hreflang="fr">Infos AFD</a>    <time datetime="2026-12-11T12:00:00Z">11 décembre 2026</time>
@@ -3047,7 +3047,7 @@
 
   </div>
 </div>]]></description>
-            <content:encoded><![CDATA[Dix ans d’alliance AFD – Caisse des dépôts : un nouveau cap stratégique
+            <content:encoded><![CDATA[Dix ans d’alliance AFD-Caisse des dépôts : un nouveau cap stratégique
 <span><span>cataneseb@afd.fr</span></span>
 <time datetime="2026-12-11T14:32:45+01:00" title="Vendredi 11 décembre 2026 - 14:32">ven 11/12/2026 - 14:32</time>
     <a href="https://www.afd.fr/fr/taxonomy/term/741" hreflang="fr">Infos AFD</a>    <time datetime="2026-12-11T12:00:00Z">11 décembre 2026</time>
