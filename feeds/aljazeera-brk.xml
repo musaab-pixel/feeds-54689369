@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 05:34:57 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 06:20:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بجروح أصيب بها في قصف إسرائيلي على…]]></title>
+            <link>https://t.me/aljazeeraBrk/249069</link>
+            <guid isPermaLink="false">8e8517130bfc10dd87f0e7a40a3f1e4436fc2714945f9fb152ecd27a981735ba</guid>
+            <pubDate>Sun, 13 Dec 2026 06:10:02 GMT</pubDate>
+            <description><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بجروح أصيب بها في قصف إسرائيلي على مواصي خان يونس جنوبي قطاع غزة]]></description>
+            <content:encoded><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بجروح أصيب بها في قصف إسرائيلي على مواصي خان يونس جنوبي قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر في الإسعاف والطوارئ: إصابة فلسطيني برصاص قوات الاحتلال الإسرائيلي في مدينة…]]></title>
             <link>https://t.me/aljazeeraBrk/249068</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 16:30:02 GMT</pubDate>
             <description><![CDATA[القيادة المركزية الأمريكية: نواصل فرض حصار صارم ومحكم على إيران]]></description>
             <content:encoded><![CDATA[القيادة المركزية الأمريكية: نواصل فرض حصار صارم ومحكم على إيران]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[القيادة المركزية الأمريكية: أعدنا توجيه ١٧٠ سفينة تجارية منذ استئناف الحصار…]]></title>
-            <link>https://t.me/aljazeeraBrk/248869</link>
-            <guid isPermaLink="false">9f5db6c586ead5810a7a60bfdc807e1c79947ce382f22cc7e31a879a45a65e87</guid>
-            <pubDate>Fri, 11 Dec 2026 16:29:02 GMT</pubDate>
-            <description><![CDATA[القيادة المركزية الأمريكية: أعدنا توجيه ١٧٠ سفينة تجارية منذ استئناف الحصار البحري على إيران]]></description>
-            <content:encoded><![CDATA[القيادة المركزية الأمريكية: أعدنا توجيه ١٧٠ سفينة تجارية منذ استئناف الحصار البحري على إيران]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
