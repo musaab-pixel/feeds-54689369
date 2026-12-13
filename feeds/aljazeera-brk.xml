@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 21:46:41 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 21:58:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القوات الحكومية اليمنية: مليشيا الحوثي قصفت مستشفى الثورة العام في مدينة تعز]]></title>
+            <link>https://t.me/aljazeeraBrk/249155</link>
+            <guid isPermaLink="false">3d72c204c73ef3df2dadeae31197437414290f5bcbdfa6874d72906e41ba47c3</guid>
+            <pubDate>Sun, 13 Dec 2026 21:55:02 GMT</pubDate>
+            <description><![CDATA[القوات الحكومية اليمنية: مليشيا الحوثي قصفت مستشفى الثورة العام في مدينة تعز]]></description>
+            <content:encoded><![CDATA[القوات الحكومية اليمنية: مليشيا الحوثي قصفت مستشفى الثورة العام في مدينة تعز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تتوغل بـ10 آليات في قرية عابدين بحوض…]]></title>
             <link>https://t.me/aljazeeraBrk/249154</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 04:20:02 GMT</pubDate>
             <description><![CDATA[الجيش الإيراني: اندلاع حريق في ناقلة نفط بعد اصطدامها بلغم في المنطقة المحظورة شرقي مضيق هرمز]]></description>
             <content:encoded><![CDATA[الجيش الإيراني: اندلاع حريق في ناقلة نفط بعد اصطدامها بلغم في المنطقة المحظورة شرقي مضيق هرمز]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر طبي بمستشفى ناصر: شهيدان ومصابون بنيران مسيرة إسرائيلية في مواصي خان يونس]]></title>
-            <link>https://t.me/aljazeeraBrk/248955</link>
-            <guid isPermaLink="false">f778608f12f10defb652885ae2808f8929ff0af71afe9e0345c21992409fe342</guid>
-            <pubDate>Sat, 12 Dec 2026 04:05:02 GMT</pubDate>
-            <description><![CDATA[مصدر طبي بمستشفى ناصر: شهيدان ومصابون بنيران مسيرة إسرائيلية في مواصي خان يونس]]></description>
-            <content:encoded><![CDATA[مصدر طبي بمستشفى ناصر: شهيدان ومصابون بنيران مسيرة إسرائيلية في مواصي خان يونس]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
