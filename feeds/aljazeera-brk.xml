@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 12:29:45 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 12:41:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مستشفى شهداء الأقصى: استشهاد طفلة بنيران قوات الاحتلال شرقي مدينة دير البلح وسط…]]></title>
+            <link>https://t.me/aljazeeraBrk/249099</link>
+            <guid isPermaLink="false">6d4e82ce45e6693cda3c81c6571356f9518568fa836b2cb2612fb4024cd075c0</guid>
+            <pubDate>Sun, 13 Dec 2026 12:34:02 GMT</pubDate>
+            <description><![CDATA[مستشفى شهداء الأقصى: استشهاد طفلة بنيران قوات الاحتلال شرقي مدينة دير البلح وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مستشفى شهداء الأقصى: استشهاد طفلة بنيران قوات الاحتلال شرقي مدينة دير البلح وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[رئيس القائمة العربية المشتركة يوسف جبارين للجزيرة: نحذر من أن تحريض نتنياهو ضد…]]></title>
             <link>https://t.me/aljazeeraBrk/249098</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 20:16:01 GMT</pubDate>
             <description><![CDATA[حماس: على ملادينوف عدم تبني الموقف الإسرائيلي والبدء بتطبيق وقف إطلاق النار وتفعيل لجنة التحقيق في الخروقات]]></description>
             <content:encoded><![CDATA[حماس: على ملادينوف عدم تبني الموقف الإسرائيلي والبدء بتطبيق وقف إطلاق النار وتفعيل لجنة التحقيق في الخروقات]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حماس: تصعيد كبير من قوات الاحتلال من خلال عمليات الاستهداف في اليوم الأول…]]></title>
-            <link>https://t.me/aljazeeraBrk/248898</link>
-            <guid isPermaLink="false">c6d5627734322e4754ad43ba05c73508795a12f266f05a1c80291d282583b09f</guid>
-            <pubDate>Fri, 11 Dec 2026 20:15:02 GMT</pubDate>
-            <description><![CDATA[حماس: تصعيد كبير من قوات الاحتلال من خلال عمليات الاستهداف في اليوم الأول للحكومة الجديدة]]></description>
-            <content:encoded><![CDATA[حماس: تصعيد كبير من قوات الاحتلال من خلال عمليات الاستهداف في اليوم الأول للحكومة الجديدة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
