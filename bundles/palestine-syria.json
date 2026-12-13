@@ -5,6 +5,28 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "7a348842a03c95fedcf857af2baf2430eb10ac735c9c43653df81e4cd566603a",
+            "content_html": "مراسل الجزيرة: مستوطنون أقاموا بؤرة استيطانية بمنطقة أبو عشرة جنوب غربي الخليل ونقلوا إليها بيوتا متنقلة اليوم",
+            "url": "https://t.me/aljazeeraBrk/249085",
+            "title": "مراسل الجزيرة: مستوطنون أقاموا بؤرة استيطانية بمنطقة أبو عشرة جنوب غربي الخليل…",
+            "summary": "مراسل الجزيرة: مستوطنون أقاموا بؤرة استيطانية بمنطقة أبو عشرة جنوب غربي الخليل ونقلوا إليها بيوتا متنقلة اليوم",
+            "date_modified": "2026-12-13T10:12:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
+            "id": "a9d5e9cc49310f80d09cef6382870d4bfd76c62cbf3d10b10c0e97af0df9e094",
+            "content_html": "مراسل الجزيرة: قوات الاحتلال تقتحم مدرسة الساوية الثانوية جنوب نابلس في الضفة الغربية",
+            "url": "https://t.me/aljazeeraBrk/249086",
+            "title": "مراسل الجزيرة: قوات الاحتلال تقتحم مدرسة الساوية الثانوية جنوب نابلس في الضفة…",
+            "summary": "مراسل الجزيرة: قوات الاحتلال تقتحم مدرسة الساوية الثانوية جنوب نابلس في الضفة الغربية",
+            "date_modified": "2026-12-13T10:12:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "9e9dbf5f8070fb64a9a1d63c0cc90b632aa6a42818721c5ea979962577c7672a",
             "content_html": "<p data-path-to-node=\"2\" dir=\"rtl\" style=\"text-align: justify;\">وزّعت اللجنة الشعبية لخدمات مخيم طولكرم للاجئين شمال الضفة الغربية المحتلة، منحة الطالب الجامعي للعام الدراسي 2025/2026، المقدّمة من دائرة شؤون اللاجئين في منظمة التحرير الفلسطينية ضمن منحة الرئيس محمود عباس، مستهدفةً 120 طالباً وطالبة من أبناء المخيم.</p>\n<p data-path-to-node=\"3\" dir=\"rtl\" style=\"text-align: justify;\">وأوضحت اللجنة أن المنحة تهدف إلى مساندة الطلبة الجامعيين والتخفيف من الأعباء المالية عن أسرهم، في ظل الظروف الإنسانية والاقتصادية الصعبة التي يواجهها أهالي مخيم طولكرم جراء التهجير القسري والنزوح.</p>\n<p data-path-to-node=\"4\" dir=\"rtl\" style=\"text-align: justify;\">وبيّنت اللجنة الشعبية أن اختيار الطلبة المستفيدين جرى وفق معايير وإجراءات واضحة تضمن النزاهة والشفافية والعدالة، بما يكفل وصول المنحة إلى مستحقّيها ومساعدتهم على مواصلة تحصيلهم الجامعي.</p>\n<p data-path-to-node=\"5\" dir=\"rtl\" style=\"text-align: justify;\">وأعربت اللجنة عن تقديرها لجهود الرئيس محمود عباس، وعضو اللجنة التنفيذية لمنظمة التحرير ورئيس دائرة شؤون اللاجئين أحمد أبو هولي، وطواقم الدائرة، في دعم الطلبة الجامعيين ومساندة أبناء المخيمات، مؤكدةً أن دعم التعليم يشكّل ركيزة أساسية لتعزيز صمود الطلبة والحفاظ على الهوية الوطنية والاستثمار في مستقبل الأجيال الفلسطينية.</p>",
             "url": "https://refugeesps.net/post/38148/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%A8%D9%85%D8%AE%D9%8A%D9%85-%D8%B7%D9%88%D9%84%D9%83%D8%B1%D9%85-%D8%AA%D9%88%D8%B2-%D8%B9-%D9%85%D9%86%D8%AD%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A-%D8%B9%D9%84%D9%89-120-%D9%85%D8%B3%D8%AA%D9%81%D9%8A%D8%AF%D8%A7",
@@ -1596,27 +1618,6 @@
             "summary": "نجاح الأطباء في استخراج جنين من رحم والدته الشهيدة جراء استهداف خيمة نازحين في مواصي خان يونس بقطاع غزة<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
             "image": "https://cdn4.telesco.pe/file/vYmRxOucAs_NQJY9EJObQtZDSo4HFJYziiI_xXACMUCniXm6YTifGko42XCK-mg7bCJKw7GNrXoCvzy1T2073FHKjGBKkiyC0YTkyEj79WLuWgCTz9rmcCmeHvzhzVTU3wfLtmclyRrRjj10m5JxWv9WJEdLVJFEycmSUDuX4KFJrWwvLKlB4ywsJlaP3xv2JYvtFiDn6whvjLb22Cw839DQQQSaqHgPYU4P5PQNd5YvZHaz9lBJTGLVt2DhS5LTwPpUBDwzOb1BOflxZiE8gmqcozhbch1-x9_f59pd9noWqAvX5jE0aK5qCgqQl8Wx5YvqD0KJkprt6A_3ApFvJw.jpg",
             "date_modified": "2026-12-12T12:06:19.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "fb38fcd8510a602e7fa658d1514b830b05a46e78d36bb6b033efc19c0479051f",
-            "content_html": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-            "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-            "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-            "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNNews_Firas_Market_02.jpg/image560x340cropped.jpg",
-            "date_modified": "2026-12-12T12:00:00.000Z"
-        },
-        {
-            "id": "43e603e89768aebb4be3464c393e9fea2f1f1a3f19b1647e3acfd264f0ee1742",
-            "content_html": "سانا: انطلاق الامتحان الذي تنظمه نقابة المحامين في سوريا لطالبي الانتساب إليها بمشاركة نحو 8500 متقدم وذلك ضمن مراكز محددة بعدد من المحافظات<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/143870",
-            "title": "سانا: انطلاق الامتحان الذي تنظمه نقابة المحامين في سوريا لطالبي الانتساب إليها…",
-            "summary": "سانا: انطلاق الامتحان الذي تنظمه نقابة المحامين في سوريا لطالبي الانتساب إليها بمشاركة نحو 8500 متقدم وذلك ضمن مراكز محددة بعدد من المحافظات<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "image": "https://cdn4.telesco.pe/file/my1ogLL69kNwLaidjJWVRC0vG0Md1wCBQClpAW6LM-mg4o5Fxb08ovzp-Pcxrjxm_PnA3ursB4Lh6Ax2sXtytU_yAH9LJhClTI8vA6OIFJiDGa5zczWrqhlMGrCCqJ-pXXPf6YhLU1ChCFqxbEDzUasXy8_6tBtKja43URJv-NfoxbbHg5NzfkWcKhDBAhX04nHewZlutS9ly01LE-mVmb-CAMb-s_Jndp0acjRUQ1uCYYyYndMzKgJjrRc7XiatD09fF-qAR_Kc_jGbRPuwIAV7cCP9pdeH5L_5Vkez3DoGXmZWuVXFziattIkSVHXd4Iw7lq6umKjXwnQ9Wp1TBg.jpg",
-            "date_modified": "2026-12-12T11:53:19.000Z",
             "author": {
                 "name": "Halab Today TV قناة حلب اليوم"
             }
