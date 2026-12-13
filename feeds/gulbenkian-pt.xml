@@ -4,10 +4,107 @@
         <title>EMIF - European Media and Information Fund (Gulbenkian)</title>
         <link>https://gulbenkian.pt/</link>
         <description>RSS Factory feed "EMIF - European Media and Information Fund (Gulbenkian)" (type: website)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 12:10:07 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 00:38:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Transmissão Silent Night 20 mar 2027 / 17:00]]></title>
+            <link>https://gulbenkian.pt/agenda/silent-night/</link>
+            <guid isPermaLink="false">a190c2ff80ce21fd6a99b17ef372447891aa8c1699b3a613985197611a8b2248</guid>
+            <pubDate>Sat, 20 Mar 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[<ul class="fcg-list-unstyled">
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Metropolitan Opera Orchestra									</span>
+										</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Dalia Stasevska									</span>
+											<span class="tw-ml-xs tw-text-sm">Maestra</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											James Robinson									</span>
+											<span class="tw-ml-xs tw-text-sm">Encenação</span>
+							</li>
+			</ul>
+<h4 class="fcg-programme__title">Kevin Puts</h4>
+<p>Após a produção da ópera <em>The Hours</em> de Kevin Puts, uma adaptação do romance homónimo de Michael Cunningham, a Metropolitan Opera de Nova Iorque regressa ao compositor norte-americano, desta vez com uma produção da sua primeira ópera, <em>Silent Night</em>, distinguida com o Prémio Pulitzer em 2012. O jornal inglês&nbsp; <em>The Guardian</em> descreveu <em>Silent Night</em> como “uma experiência emocional avassaladora”, tendo sido inspirada pela história verídica das tréguas no campo de batalha durante o Natal de 1914.&nbsp; Com direção da maestra Dalia Stasevska, tem Elza van den Heever, Ben Bliss e Rolando Villazón nos protagonistas.</p>
+<h2 class="fcg-section__title" id="ficha-tecnica">
+			<span>Ficha técnica</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Fechar</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p class="tw-text-22 tw-font-sans tw-mb-1">Elenco</p>
+<p>Elza van den Heever<br>
+Ben Bliss<br>
+Rolando Villazón<br>
+Ben Reisinger<br>
+Mattia Olivieri<br>
+Justin Austin<br>
+Ryan McKinny<br>
+Kyle Ketelsen</p>
+<h3 class="fcg-sponsors__title">Mecenas Gulbenkian Música</h3>
+<p class="tw-text-xs tw-mb-0">
+		A Fundação Calouste Gulbenkian reserva-se o direito de recolher e conservar registos de imagens, sons e voz para a difusão e preservação da memória da sua atividade cultural e artística. Caso pretenda obter algum esclarecimento, poderá contactar-nos através do formulário <a href="https://gulbenkian.pt/pedido-informacao/" target="_blank">Pedido de Informação</a>.	</p>]]></description>
+            <content:encoded><![CDATA[<ul class="fcg-list-unstyled">
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Metropolitan Opera Orchestra									</span>
+										</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Dalia Stasevska									</span>
+											<span class="tw-ml-xs tw-text-sm">Maestra</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											James Robinson									</span>
+											<span class="tw-ml-xs tw-text-sm">Encenação</span>
+							</li>
+			</ul>
+<h4 class="fcg-programme__title">Kevin Puts</h4>
+<p>Após a produção da ópera <em>The Hours</em> de Kevin Puts, uma adaptação do romance homónimo de Michael Cunningham, a Metropolitan Opera de Nova Iorque regressa ao compositor norte-americano, desta vez com uma produção da sua primeira ópera, <em>Silent Night</em>, distinguida com o Prémio Pulitzer em 2012. O jornal inglês&nbsp; <em>The Guardian</em> descreveu <em>Silent Night</em> como “uma experiência emocional avassaladora”, tendo sido inspirada pela história verídica das tréguas no campo de batalha durante o Natal de 1914.&nbsp; Com direção da maestra Dalia Stasevska, tem Elza van den Heever, Ben Bliss e Rolando Villazón nos protagonistas.</p>
+<h2 class="fcg-section__title" id="ficha-tecnica">
+			<span>Ficha técnica</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Fechar</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p class="tw-text-22 tw-font-sans tw-mb-1">Elenco</p>
+<p>Elza van den Heever<br>
+Ben Bliss<br>
+Rolando Villazón<br>
+Ben Reisinger<br>
+Mattia Olivieri<br>
+Justin Austin<br>
+Ryan McKinny<br>
+Kyle Ketelsen</p>
+<h3 class="fcg-sponsors__title">Mecenas Gulbenkian Música</h3>
+<p class="tw-text-xs tw-mb-0">
+		A Fundação Calouste Gulbenkian reserva-se o direito de recolher e conservar registos de imagens, sons e voz para a difusão e preservação da memória da sua atividade cultural e artística. Caso pretenda obter algum esclarecimento, poderá contactar-nos através do formulário <a href="https://gulbenkian.pt/pedido-informacao/" target="_blank">Pedido de Informação</a>.	</p>]]></content:encoded>
+            <enclosure url="https://gulbenkian.pt/wp-content/uploads/sites/3/2026/05/57_MET_Silent_1849_4x3-576x432.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Concerto Sinfonia n.º 7 de Sibelius 18 mar 2027 / 20:00]]></title>
             <link>https://gulbenkian.pt/agenda/sinfonia-n-o-7-de-sibelius/</link>
