@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 10:23:16 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 10:34:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القوات الحكومية اليمنية: نخوض مواجهات عنيفة مع الحوثيين على جبهات عدة غرب مدينة…]]></title>
+            <link>https://t.me/aljazeeraBrk/249087</link>
+            <guid isPermaLink="false">c21c7c59c25f4c3e78c36913cdf578101cdcabfdf34cf45bfd81c1aafe0630bd</guid>
+            <pubDate>Sun, 13 Dec 2026 10:24:02 GMT</pubDate>
+            <description><![CDATA[القوات الحكومية اليمنية: نخوض مواجهات عنيفة مع الحوثيين على جبهات عدة غرب مدينة تعز]]></description>
+            <content:encoded><![CDATA[القوات الحكومية اليمنية: نخوض مواجهات عنيفة مع الحوثيين على جبهات عدة غرب مدينة تعز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: مستوطنون أقاموا بؤرة استيطانية بمنطقة أبو عشرة جنوب غربي الخليل…]]></title>
             <link>https://t.me/aljazeeraBrk/249085</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 18:13:02 GMT</pubDate>
             <description><![CDATA[مصادر في مستشفيات غزة: 9 شهداء في غارات إسرائيلية على القطاع منذ فجر اليوم بينهم 5 بمدينة غزة وشمالي القطاع]]></description>
             <content:encoded><![CDATA[مصادر في مستشفيات غزة: 9 شهداء في غارات إسرائيلية على القطاع منذ فجر اليوم بينهم 5 بمدينة غزة وشمالي القطاع]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر في الإسعاف والطوارئ: مصابون بغارة إسرائيلية استهدفت مدرسة تؤوي نازحين في…]]></title>
-            <link>https://t.me/aljazeeraBrk/248887</link>
-            <guid isPermaLink="false">c6709a05490010556cc66b8173fb055b8035459508700de6acfce34d9f5fe1be</guid>
-            <pubDate>Fri, 11 Dec 2026 17:58:03 GMT</pubDate>
-            <description><![CDATA[مصدر في الإسعاف والطوارئ: مصابون بغارة إسرائيلية استهدفت مدرسة تؤوي نازحين في حي الدرج بمدينة غزة]]></description>
-            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ: مصابون بغارة إسرائيلية استهدفت مدرسة تؤوي نازحين في حي الدرج بمدينة غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

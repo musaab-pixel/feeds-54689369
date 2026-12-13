@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "c21c7c59c25f4c3e78c36913cdf578101cdcabfdf34cf45bfd81c1aafe0630bd",
+            "content_html": "القوات الحكومية اليمنية: نخوض مواجهات عنيفة مع الحوثيين على جبهات عدة غرب مدينة تعز",
+            "url": "https://t.me/aljazeeraBrk/249087",
+            "title": "القوات الحكومية اليمنية: نخوض مواجهات عنيفة مع الحوثيين على جبهات عدة غرب مدينة…",
+            "summary": "القوات الحكومية اليمنية: نخوض مواجهات عنيفة مع الحوثيين على جبهات عدة غرب مدينة تعز",
+            "date_modified": "2026-12-13T10:24:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "7a348842a03c95fedcf857af2baf2430eb10ac735c9c43653df81e4cd566603a",
             "content_html": "مراسل الجزيرة: مستوطنون أقاموا بؤرة استيطانية بمنطقة أبو عشرة جنوب غربي الخليل ونقلوا إليها بيوتا متنقلة اليوم",
             "url": "https://t.me/aljazeeraBrk/249085",
@@ -1608,18 +1619,6 @@
             "date_modified": "2026-12-12T12:07:01.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "578ec976e9d73ffb78d28d14328331d1c58b7f95979ccfab167506de07813e3c",
-            "content_html": "نجاح الأطباء في استخراج جنين من رحم والدته الشهيدة جراء استهداف خيمة نازحين في مواصي خان يونس بقطاع غزة<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/143871",
-            "title": "نجاح الأطباء في استخراج جنين من رحم والدته الشهيدة جراء استهداف خيمة نازحين في…",
-            "summary": "نجاح الأطباء في استخراج جنين من رحم والدته الشهيدة جراء استهداف خيمة نازحين في مواصي خان يونس بقطاع غزة<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "image": "https://cdn4.telesco.pe/file/vYmRxOucAs_NQJY9EJObQtZDSo4HFJYziiI_xXACMUCniXm6YTifGko42XCK-mg7bCJKw7GNrXoCvzy1T2073FHKjGBKkiyC0YTkyEj79WLuWgCTz9rmcCmeHvzhzVTU3wfLtmclyRrRjj10m5JxWv9WJEdLVJFEycmSUDuX4KFJrWwvLKlB4ywsJlaP3xv2JYvtFiDn6whvjLb22Cw839DQQQSaqHgPYU4P5PQNd5YvZHaz9lBJTGLVt2DhS5LTwPpUBDwzOb1BOflxZiE8gmqcozhbch1-x9_f59pd9noWqAvX5jE0aK5qCgqQl8Wx5YvqD0KJkprt6A_3ApFvJw.jpg",
-            "date_modified": "2026-12-12T12:06:19.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
             }
         }
     ]
