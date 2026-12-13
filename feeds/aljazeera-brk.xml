@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 21:00:05 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 21:23:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القوات الحكومية اليمنية: إحباط هجومين حوثيين على مواقع الجيش في قرية كحلان…]]></title>
+            <link>https://t.me/aljazeeraBrk/249153</link>
+            <guid isPermaLink="false">6d81889de2380cf609bcd6844cf47c5c9740fde20bf5a9563f71ef476bb70d48</guid>
+            <pubDate>Sun, 13 Dec 2026 21:15:02 GMT</pubDate>
+            <description><![CDATA[القوات الحكومية اليمنية: إحباط هجومين حوثيين على مواقع الجيش في قرية كحلان بمديرية صبر الموادم شرقي تعز]]></description>
+            <content:encoded><![CDATA[القوات الحكومية اليمنية: إحباط هجومين حوثيين على مواقع الجيش في قرية كحلان بمديرية صبر الموادم شرقي تعز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مجمع الشفاء الطبي: شهيدان ومصابون في استهداف الاحتلال مجموعة مواطنين بمخيم…]]></title>
             <link>https://t.me/aljazeeraBrk/249152</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 03:45:02 GMT</pubDate>
             <description><![CDATA[القوات الحكومية اليمنية: مواجهات عنيفة مع الحوثيين في جبهات غرب تعز وجبل صبر]]></description>
             <content:encoded><![CDATA[القوات الحكومية اليمنية: مواجهات عنيفة مع الحوثيين في جبهات غرب تعز وجبل صبر]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[القوات الحكومية اليمنية: إحباط هجمات ومحاولات تسلل للحوثيين في عدد من جبهات تعز]]></title>
-            <link>https://t.me/aljazeeraBrk/248953</link>
-            <guid isPermaLink="false">8660005b2f14c122ab2841da069fe4961fc3b9e76e27e9ace8ce77759fbebdcf</guid>
-            <pubDate>Sat, 12 Dec 2026 03:44:02 GMT</pubDate>
-            <description><![CDATA[القوات الحكومية اليمنية: إحباط هجمات ومحاولات تسلل للحوثيين في عدد من جبهات تعز]]></description>
-            <content:encoded><![CDATA[القوات الحكومية اليمنية: إحباط هجمات ومحاولات تسلل للحوثيين في عدد من جبهات تعز]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
