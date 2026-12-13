@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 09:24:49 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 09:48:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وزارة الدفاع الروسية: استهدفنا مطارات عسكرية أوكرانية وورشا لإنتاج المسيرات…]]></title>
+            <link>https://t.me/aljazeeraBrk/249083</link>
+            <guid isPermaLink="false">416c0fded2f425512d8a69f9c8057757b1c8d88093751221d8b4292290ee29db</guid>
+            <pubDate>Sun, 13 Dec 2026 09:36:02 GMT</pubDate>
+            <description><![CDATA[وزارة الدفاع الروسية: استهدفنا مطارات عسكرية أوكرانية وورشا لإنتاج المسيرات ومواقع لتخزينها وإطلاقها]]></description>
+            <content:encoded><![CDATA[وزارة الدفاع الروسية: استهدفنا مطارات عسكرية أوكرانية وورشا لإنتاج المسيرات ومواقع لتخزينها وإطلاقها]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[رابطة الصحافة الأجنبية: نحث آيزنكوت وحكومته على التحرك بسرعة للسماح بوصول…]]></title>
             <link>https://t.me/aljazeeraBrk/249082</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 17:38:02 GMT</pubDate>
             <description><![CDATA[مجلس الشيوخ الأمريكي يصوت بأغلبية 85 مقابل 14 لصالح إنهاء النقاش بشأن مشروع قانون التمويل الحكومي]]></description>
             <content:encoded><![CDATA[مجلس الشيوخ الأمريكي يصوت بأغلبية 85 مقابل 14 لصالح إنهاء النقاش بشأن مشروع قانون التمويل الحكومي]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مجلس الشيوخ الأمريكي يتجاوز عقبة إجرائية أمام إقرار مشروع قانون لتفادي الإغلاق…]]></title>
-            <link>https://t.me/aljazeeraBrk/248883</link>
-            <guid isPermaLink="false">0c1589abb3eced3edb2b4b20b106e63f42809f3b50e6b17f83e212c9804d784f</guid>
-            <pubDate>Fri, 11 Dec 2026 17:37:02 GMT</pubDate>
-            <description><![CDATA[مجلس الشيوخ الأمريكي يتجاوز عقبة إجرائية أمام إقرار مشروع قانون لتفادي الإغلاق الحكومي]]></description>
-            <content:encoded><![CDATA[مجلس الشيوخ الأمريكي يتجاوز عقبة إجرائية أمام إقرار مشروع قانون لتفادي الإغلاق الحكومي]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
