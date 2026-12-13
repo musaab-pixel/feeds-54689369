@@ -5,6 +5,18 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "66293d79433a8edd58e2c3c92879466ddf5c309ed26546db63a92170fad7aa26",
+            "content_html": "<b>غرفة تجارة حلب:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>عقد مجلس إدارة غرفة تجارة حلب اجتماعه الثالث والعشرين اليوم الأحد برئاسة رئيس الغرفة محمد سعيد شيخ الكار وبحضور أعضاء مجلس الإدارة<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>الاجتماع بحث عددًا من الموضوعات المدرجة على جدول الأعمال ومناقشة القضايا المتعلقة بعمل الغرفة وشؤون القطاع التجاري واتخاذ القرارات والتوصيات اللازمة بما يسهم في تعزيز دور الغرفة وخدمة التجار والمنتسبين<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "url": "https://t.me/HalabTodayTV/143902",
+            "title": "غرفة تجارة حلب: 📌عقد مجلس إدارة غرفة تجارة حلب اجتماعه الثالث والعشرين اليوم…",
+            "summary": "<b>غرفة تجارة حلب:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>عقد مجلس إدارة غرفة تجارة حلب اجتماعه الثالث والعشرين اليوم الأحد برئاسة رئيس الغرفة محمد سعيد شيخ الكار وبحضور أعضاء مجلس الإدارة<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>الاجتماع بحث عددًا من الموضوعات المدرجة على جدول الأعمال ومناقشة القضايا المتعلقة بعمل الغرفة وشؤون القطاع التجاري واتخاذ القرارات والتوصيات اللازمة بما يسهم في تعزيز دور الغرفة وخدمة التجار والمنتسبين<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "image": "https://cdn4.telesco.pe/file/sDvdr7Y1_4GnG278GHMBal4MDbtarbFWRGvcxQ_mMwAm8F9y1qu3Gb8aUbtGnV_adf6YFXl9ulWQQRRAuvFXuEyMX_RwvmAS7EB6r5bSd_74k-piZYMcYTCutlKrYEMTI_lyPVBdHTgMr7_6ko4j84_0nENSk_9v2oPRtK39FtvqI0e-raRLkUvs3LRjDraCrNiqiK5RMbZUSHXHqPBmQJ-b4U6NWT0YsIWkqF-kAwacbgEXSsmQ-BBOjSEqUPPIxoNR7Pm40I1sMQFcrrrYIShVLPjcyBiRIlxmotJRodI9wV1hJKIQHcant4shyy0BzRxJKL7dQppkSbj6tpnMCA.jpg",
+            "date_modified": "2026-12-13T10:37:52.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
             "id": "c21c7c59c25f4c3e78c36913cdf578101cdcabfdf34cf45bfd81c1aafe0630bd",
             "content_html": "القوات الحكومية اليمنية: نخوض مواجهات عنيفة مع الحوثيين على جبهات عدة غرب مدينة تعز",
             "url": "https://t.me/aljazeeraBrk/249087",
@@ -1606,17 +1618,6 @@
             "title": "المدير العام لوزارة الصحة بغزة للجزيرة: حرب الإبادة مستمرة ووتيرة القتل لم…",
             "summary": "المدير العام لوزارة الصحة بغزة للجزيرة: حرب الإبادة مستمرة ووتيرة القتل لم تتغير مع تغير حكومة الاحتلال",
             "date_modified": "2026-12-12T12:15:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "7af40c9aba038246772f8e603f0c99bf1258cc96f556458c24b52dfd97f22d45",
-            "content_html": "مدير مستشفى الأطفال بمجمع ناصر الطبي: الجنين الذي أنقذ من رحم والدته مصاب بشظية في البطن ويخضع للعلاج",
-            "url": "https://t.me/aljazeeraBrk/248982",
-            "title": "مدير مستشفى الأطفال بمجمع ناصر الطبي: الجنين الذي أنقذ من رحم والدته مصاب بشظية…",
-            "summary": "مدير مستشفى الأطفال بمجمع ناصر الطبي: الجنين الذي أنقذ من رحم والدته مصاب بشظية في البطن ويخضع للعلاج",
-            "date_modified": "2026-12-12T12:07:01.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
             }
