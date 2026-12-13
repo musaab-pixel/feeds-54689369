@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 02:32:38 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 04:37:47 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[التحالف: اعتراض وتدمير طائر ة مسيرة أطلقتها المليشيا الحوثية الإرهابية باتجاه…]]></title>
+            <link>https://t.me/aljazeeraBrk/249066</link>
+            <guid isPermaLink="false">69e5c4aff9c7cce4660bccaf65fae16cf226a53d94a4b4fa293fe859b45ecd8e</guid>
+            <pubDate>Sun, 13 Dec 2026 04:37:02 GMT</pubDate>
+            <description><![CDATA[التحالف: اعتراض وتدمير طائر ة مسيرة أطلقتها المليشيا الحوثية الإرهابية باتجاه منطقة الرياض]]></description>
+            <content:encoded><![CDATA[التحالف: اعتراض وتدمير طائر ة مسيرة أطلقتها المليشيا الحوثية الإرهابية باتجاه منطقة الرياض]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الحكومية اليمنية: الطيران الحربي استهدف مواقع وتجمعات مليشيا الحوثي…]]></title>
             <link>https://t.me/aljazeeraBrk/249065</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 15:59:02 GMT</pubDate>
             <description><![CDATA[مجلس الأمن الدولي يعتمد بالإجماع قرارا بتمديد نظام العقوبات المفروض على السودان]]></description>
             <content:encoded><![CDATA[مجلس الأمن الدولي يعتمد بالإجماع قرارا بتمديد نظام العقوبات المفروض على السودان]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: مناصرون لحزب الله يغلقون طريق سليم سلام في بيروت]]></title>
-            <link>https://t.me/aljazeeraBrk/248866</link>
-            <guid isPermaLink="false">921a82550738a618474baedebd89c6b83a1002d59c24075f39110b456aba2c41</guid>
-            <pubDate>Fri, 11 Dec 2026 15:48:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: مناصرون لحزب الله يغلقون طريق سليم سلام في بيروت]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: مناصرون لحزب الله يغلقون طريق سليم سلام في بيروت]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
