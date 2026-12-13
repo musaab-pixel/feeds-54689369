@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 06:20:33 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 06:43:40 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مستشفى شهداء الأقصى: مصابان بنيران قوات الاحتلال الإسرائيلي شرق دير البلح وفي…]]></title>
+            <link>https://t.me/aljazeeraBrk/249070</link>
+            <guid isPermaLink="false">8b466a62fca64ee40461195ae5cb4720bd3463dfb32dcdded4a80befd3ccc799</guid>
+            <pubDate>Sun, 13 Dec 2026 06:36:02 GMT</pubDate>
+            <description><![CDATA[مستشفى شهداء الأقصى: مصابان بنيران قوات الاحتلال الإسرائيلي شرق دير البلح وفي بلدة المصدر وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مستشفى شهداء الأقصى: مصابان بنيران قوات الاحتلال الإسرائيلي شرق دير البلح وفي بلدة المصدر وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بجروح أصيب بها في قصف إسرائيلي على…]]></title>
             <link>https://t.me/aljazeeraBrk/249069</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 17:10:02 GMT</pubDate>
             <description><![CDATA[ترمب: بوتين وافق على وقف إطلاق النار من 31 ديسمبر حتى 2 يناير ومن 6 إلى 8 يناير]]></description>
             <content:encoded><![CDATA[ترمب: بوتين وافق على وقف إطلاق النار من 31 ديسمبر حتى 2 يناير ومن 6 إلى 8 يناير]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[القيادة المركزية الأمريكية: نواصل فرض حصار صارم ومحكم على إيران]]></title>
-            <link>https://t.me/aljazeeraBrk/248870</link>
-            <guid isPermaLink="false">6c49476bd80788e5bb7c398ab600fe8a7f1a23ff40fa45d047bef5c186491a47</guid>
-            <pubDate>Fri, 11 Dec 2026 16:30:02 GMT</pubDate>
-            <description><![CDATA[القيادة المركزية الأمريكية: نواصل فرض حصار صارم ومحكم على إيران]]></description>
-            <content:encoded><![CDATA[القيادة المركزية الأمريكية: نواصل فرض حصار صارم ومحكم على إيران]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
