@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 20:01:08 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 20:13:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القوات الحكومية اليمنية: نفذنا 5 غارات على مخازن أسلحة تابعة لمليشيا الحوثي…]]></title>
+            <link>https://t.me/aljazeeraBrk/249151</link>
+            <guid isPermaLink="false">29b8fdd0204f8ddb1f2317116dc78d512820f92b86b4e1de90cd5c01fbc85114</guid>
+            <pubDate>Sun, 13 Dec 2026 20:05:02 GMT</pubDate>
+            <description><![CDATA[القوات الحكومية اليمنية: نفذنا 5 غارات على مخازن أسلحة تابعة لمليشيا الحوثي الإرهابية في تبة سوفتيل شرقي تعز]]></description>
+            <content:encoded><![CDATA[القوات الحكومية اليمنية: نفذنا 5 غارات على مخازن أسلحة تابعة لمليشيا الحوثي الإرهابية في تبة سوفتيل شرقي تعز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القيادة المركزية الأمريكية: ممرات العبور في مضيق هرمز لا تزال خالية من الألغام…]]></title>
             <link>https://t.me/aljazeeraBrk/249150</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 03:29:02 GMT</pubDate>
             <description><![CDATA[وول ستريت جورنال عن محققين: محطات أرضية أوروبية تابعة لستارلينك تعرضت لهجمات بأوامر من أجهزة استخبارات روسية]]></description>
             <content:encoded><![CDATA[وول ستريت جورنال عن محققين: محطات أرضية أوروبية تابعة لستارلينك تعرضت لهجمات بأوامر من أجهزة استخبارات روسية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وول ستريت جورنال عن مسؤولين غربيين: روسيا تقف وراء سلسلة حرائق وانفجارات وقعت…]]></title>
-            <link>https://t.me/aljazeeraBrk/248951</link>
-            <guid isPermaLink="false">62ba4d22a7a3c72771386d4a6b2054c39a0d9b97f61b1ad95d4082f4793fa008</guid>
-            <pubDate>Sat, 12 Dec 2026 03:28:02 GMT</pubDate>
-            <description><![CDATA[وول ستريت جورنال عن مسؤولين غربيين: روسيا تقف وراء سلسلة حرائق وانفجارات وقعت مؤخرا في مصانع أسلحة أوروبية]]></description>
-            <content:encoded><![CDATA[وول ستريت جورنال عن مسؤولين غربيين: روسيا تقف وراء سلسلة حرائق وانفجارات وقعت مؤخرا في مصانع أسلحة أوروبية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
