@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 05:12:06 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 05:34:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الإسعاف والطوارئ: إصابة فلسطيني برصاص قوات الاحتلال الإسرائيلي في مدينة…]]></title>
+            <link>https://t.me/aljazeeraBrk/249068</link>
+            <guid isPermaLink="false">563530e698566886d807d4b62a677e97d50275089e754e4f7d668b0fa053e8db</guid>
+            <pubDate>Sun, 13 Dec 2026 05:24:02 GMT</pubDate>
+            <description><![CDATA[مصدر في الإسعاف والطوارئ: إصابة فلسطيني برصاص قوات الاحتلال الإسرائيلي في مدينة خان يونس جنوبي قطاع غزة]]></description>
+            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ: إصابة فلسطيني برصاص قوات الاحتلال الإسرائيلي في مدينة خان يونس جنوبي قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[معاريف عن مصادر: آيزنكوت يدرس إقالة رئيس جهاز الشاباك ديفيد زيني]]></title>
             <link>https://t.me/aljazeeraBrk/249067</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 16:29:02 GMT</pubDate>
             <description><![CDATA[القيادة المركزية الأمريكية: أعدنا توجيه ١٧٠ سفينة تجارية منذ استئناف الحصار البحري على إيران]]></description>
             <content:encoded><![CDATA[القيادة المركزية الأمريكية: أعدنا توجيه ١٧٠ سفينة تجارية منذ استئناف الحصار البحري على إيران]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المتحدث باسم القوات الحكومية اليمنية: نفذنا ٨٧٢ عملية استهداف لمليشيا الحوثي…]]></title>
-            <link>https://t.me/aljazeeraBrk/248868</link>
-            <guid isPermaLink="false">d63b1cd6d8c062327cad0ad5ee9295c296d335c733242a78982d2b3cb8159f0e</guid>
-            <pubDate>Fri, 11 Dec 2026 16:23:02 GMT</pubDate>
-            <description><![CDATA[المتحدث باسم القوات الحكومية اليمنية: نفذنا ٨٧٢ عملية استهداف لمليشيا الحوثي الإرهابية خلال الساعات الماضية]]></description>
-            <content:encoded><![CDATA[المتحدث باسم القوات الحكومية اليمنية: نفذنا ٨٧٢ عملية استهداف لمليشيا الحوثي الإرهابية خلال الساعات الماضية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
