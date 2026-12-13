@@ -5,6 +5,15 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "dc22c3c0d05a7beab936110941bd594682da456402b7802bbf157896a3b1a53d",
+            "content_html": "<p style=\"text-align: justify;\"><strong><span style=\"color: #800000;\">مجموعة العمل – حلب</span></strong></p>\n<p style=\"text-align: justify;\">توفيت سيدتان وأصيب تسعة أشخاص بجروح، إثر حادث سير ناجم عن <a href=\"https://www.facebook.com/reel/1834106724308158\" rel=\"nofollow noopener\" target=\"_blank\">اصطدام شاحنة بحافلة صغيرة</a> لنقل الركاب (ميكرو) في محافظة حلب، كان على متنها عدد من أبناء مخيمي النيرب وحندرات للاجئين الفلسطينيين.</p>\n<p style=\"text-align: justify;\">وأسفر الحادث عن وفاة السيدة حياة حمادة، من أبناء مخيم حندرات، والسيدة جمانة جدوع، فيما أصيب تسعة آخرون.</p>\n<p style=\"text-align: justify;\">وعُرف من بين المصابين كل من فتحية سلامة، ورهف عزام، ولارين محمود زيدان، من أبناء مخيم النيرب، وليا حمادي ويونس حمادي، من أبناء مخيم حندرات، إضافة إلى أنس أحمد، وحسين الصالح، وأحمد جدعوة، وشعبان مصطفى.</p>\n<p style=\"text-align: justify;\">وعقب وقوع الحادث، نُقل المصابون إلى مشفيي الرازي والهادي الجراحي في مدينة حلب لتلقي العلاج والرعاية الطبية اللازمة، فيما تشير المعلومات المتوفرة إلى استقرار أوضاعهم الصحية.</p>\n<p style=\"text-align: justify;\">وتسلط هذه الحادثة الضوء على أهمية تعزيز إجراءات السلامة المرورية، وتشديد الرقابة على وسائل النقل الجماعي والشاحنات، والتأكد من جاهزيتها الفنية، فضلاً عن ضرورة التزام السائقين بقواعد السير والسرعات المحددة، بما يسهم في الحد من الحوادث المرورية وحماية أرواح الركاب، ولا سيما أن وسائل النقل الجماعي</p>",
+            "url": "https://actionpal.org.uk/post/999137827",
+            "title": "وفاتان و9 إصابات في حادث سير يطال أبناء مخيمي النيرب وحندرات",
+            "summary": "<p style=\"text-align: justify;\"><strong><span style=\"color: #800000;\">مجموعة العمل – حلب</span></strong></p>\n<p style=\"text-align: justify;\">توفيت سيدتان وأصيب تسعة أشخاص بجروح، إثر حادث سير ناجم عن <a href=\"https://www.facebook.com/reel/1834106724308158\" rel=\"nofollow noopener\" target=\"_blank\">اصطدام شاحنة بحافلة صغيرة</a> لنقل الركاب (ميكرو) في محافظة حلب، كان على متنها عدد من أبناء مخيمي النيرب وحندرات للاجئين الفلسطينيين.</p>\n<p style=\"text-align: justify;\">وأسفر الحادث عن وفاة السيدة حياة حمادة، من أبناء مخيم حندرات، والسيدة جمانة جدوع، فيما أصيب تسعة آخرون.</p>\n<p style=\"text-align: justify;\">وعُرف من بين المصابين كل من فتحية سلامة، ورهف عزام، ولارين محمود زيدان، من أبناء مخيم النيرب، وليا حمادي ويونس حمادي، من أبناء مخيم حندرات، إضافة إلى أنس أحمد، وحسين الصالح، وأحمد جدعوة، وشعبان مصطفى.</p>\n<p style=\"text-align: justify;\">وعقب وقوع الحادث، نُقل المصابون إلى مشفيي الرازي والهادي الجراحي في مدينة حلب لتلقي العلاج والرعاية الطبية اللازمة، فيما تشير المعلومات المتوفرة إلى استقرار أوضاعهم الصحية.</p>\n<p style=\"text-align: justify;\">وتسلط هذه الحادثة الضوء على أهمية تعزيز إجراءات السلامة المرورية، وتشديد الرقابة على وسائل النقل الجماعي والشاحنات، والتأكد من جاهزيتها الفنية، فضلاً عن ضرورة التزام السائقين بقواعد السير والسرعات المحددة، بما يسهم في الحد من الحوادث المرورية وحماية أرواح الركاب، ولا سيما أن وسائل النقل الجماعي</p>",
+            "image": "https://actionpal.org.uk/wp-content/uploads/2026/12/Gemini_Generated_Image_9nq5gq9nq5gq9nq5-1.jpeg",
+            "date_modified": "2026-12-13T20:24:45.868Z"
+        },
+        {
             "id": "29b8fdd0204f8ddb1f2317116dc78d512820f92b86b4e1de90cd5c01fbc85114",
             "content_html": "القوات الحكومية اليمنية: نفذنا 5 غارات على مخازن أسلحة تابعة لمليشيا الحوثي الإرهابية في تبة سوفتيل شرقي تعز",
             "url": "https://t.me/aljazeeraBrk/249151",
@@ -1610,18 +1619,6 @@
             "date_modified": "2026-12-12T23:18:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "884a691c5b2c5b71716db03ae49b9c5a676210049433a9c00eba6741ca9ee2cf",
-            "content_html": "منطقة اعزاز: افتتاح \"دار هيفاء صبره\" لإيواء الأيتام وأمهاتهم بطاقة استيعابية تصل إلى 24 عائلة مع توفير الرعاية والخدمات المتكاملة لهم في مدينة اعزاز شمال حلب<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/143882",
-            "title": "منطقة اعزاز: افتتاح \"دار هيفاء صبره\" لإيواء الأيتام وأمهاتهم بطاقة استيعابية…",
-            "summary": "منطقة اعزاز: افتتاح \"دار هيفاء صبره\" لإيواء الأيتام وأمهاتهم بطاقة استيعابية تصل إلى 24 عائلة مع توفير الرعاية والخدمات المتكاملة لهم في مدينة اعزاز شمال حلب<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "image": "https://cdn4.telesco.pe/file/pwzJF6CVJn3maXdKqcnSXMN6rNh2FvFcPPEIcuFR6KW7Ymejwa4xJ4p0m9kDbct-GwSe3oSBAEBG8P5-cyCYFY35XY_njEnL7XF8DOyQRUxnqxfk2nrQh-fYLRQpTs0Vd93sbcXADfoLmhoif0NV2Dav_Sw74YxKIKtNosUa0mATWZCo0_R63rn-FrT11JZGR0fln3A3vbMNgToC3hPOXa0rg_emxQZT3ffYKoFE5tSUVC_rxeb33x2u7t35BBtcxmxoRGkWX91f_B5ylKKAJruhujUOCO3DhJU9d6B7PTYX3f3l2uwgSkzO0OYSuL1ieaEDsVB9A2Tzi59eDXX81Q.jpg",
-            "date_modified": "2026-12-12T21:34:37.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
             }
         }
     ]
