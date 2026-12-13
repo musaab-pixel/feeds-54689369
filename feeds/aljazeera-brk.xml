@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 13 Dec 2026 11:32:20 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 12:06:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القوات الحكومية اليمنية: 4 غارات على مواقع لمليشيا الحوثي في وادي حنش ومدرات…]]></title>
+            <link>https://t.me/aljazeeraBrk/249095</link>
+            <guid isPermaLink="false">08a768222c16ccf38856306fa9788cd1381a499ad06c94c6f9dbe6077ce79fca</guid>
+            <pubDate>Sun, 13 Dec 2026 11:57:02 GMT</pubDate>
+            <description><![CDATA[القوات الحكومية اليمنية: 4 غارات على مواقع لمليشيا الحوثي في وادي حنش ومدرات شمال غرب مدينة تعز]]></description>
+            <content:encoded><![CDATA[القوات الحكومية اليمنية: 4 غارات على مواقع لمليشيا الحوثي في وادي حنش ومدرات شمال غرب مدينة تعز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مسؤول حكومي عراقي رفيع للجزيرة: جلسة ثالثة ستعقد خلال أيام لبحث إمكانية التوصل…]]></title>
             <link>https://t.me/aljazeeraBrk/249094</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 11 Dec 2026 20:05:02 GMT</pubDate>
             <description><![CDATA[وسائل إعلام أوكرانية: اتصال بين ترمب وزيلنسكي بحث هدنة الأعياد وتبادل الأسرى مع روسيا]]></description>
             <content:encoded><![CDATA[وسائل إعلام أوكرانية: اتصال بين ترمب وزيلنسكي بحث هدنة الأعياد وتبادل الأسرى مع روسيا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: غارات إسرائيلية على بلدات كفرتبنيت والمنصوري وبيوت السياد ومحيط…]]></title>
-            <link>https://t.me/aljazeeraBrk/248895</link>
-            <guid isPermaLink="false">ada2cc2b7db85c2755db36c93443c8c0fe7bd635c17a0de3b2416d02fc3f08cb</guid>
-            <pubDate>Fri, 11 Dec 2026 20:04:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: غارات إسرائيلية على بلدات كفرتبنيت والمنصوري وبيوت السياد ومحيط برعشيت جنوبي لبنان]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: غارات إسرائيلية على بلدات كفرتبنيت والمنصوري وبيوت السياد ومحيط برعشيت جنوبي لبنان]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
