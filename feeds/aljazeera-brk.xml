@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 08:06:31 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 09:03:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[نادي الأسير الفلسطيني: الاحتلال الإسرائيلي نفذ 120 اعتقالا وتحقيقا ميدانيا في…]]></title>
+            <link>https://t.me/aljazeeraBrk/249222</link>
+            <guid isPermaLink="false">807b0e56a43b6a66c9eec9d6cd0e722f8d14697464373d4f3fa697e45210770a</guid>
+            <pubDate>Mon, 14 Dec 2026 09:03:02 GMT</pubDate>
+            <description><![CDATA[نادي الأسير الفلسطيني: الاحتلال الإسرائيلي نفذ 120 اعتقالا وتحقيقا ميدانيا في الضفة الغربية اليوم]]></description>
+            <content:encoded><![CDATA[نادي الأسير الفلسطيني: الاحتلال الإسرائيلي نفذ 120 اعتقالا وتحقيقا ميدانيا في الضفة الغربية اليوم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الإذاعة الإسرائيلية: مؤيدون لنتنياهو يتجمعون قبالة ديوان رئاسة الوزراء تزامنا…]]></title>
             <link>https://t.me/aljazeeraBrk/249221</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 17:42:01 GMT</pubDate>
             <description><![CDATA[ترمب: يجب التوصل إلى سلام بين روسيا وأوكرانيا وأن تتوقف الحرب]]></description>
             <content:encoded><![CDATA[ترمب: يجب التوصل إلى سلام بين روسيا وأوكرانيا وأن تتوقف الحرب]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسلة الجزيرة: مناصرو حزب الله يغلقون طرق المطار وسليم سلام والرينغ في بيروت]]></title>
-            <link>https://t.me/aljazeeraBrk/249022</link>
-            <guid isPermaLink="false">4f4218d45f0ca480a1cd94d23fb2f1825c5789db66391cadd1fa8a3047f42196</guid>
-            <pubDate>Sat, 12 Dec 2026 17:33:01 GMT</pubDate>
-            <description><![CDATA[مراسلة الجزيرة: مناصرو حزب الله يغلقون طرق المطار وسليم سلام والرينغ في بيروت]]></description>
-            <content:encoded><![CDATA[مراسلة الجزيرة: مناصرو حزب الله يغلقون طرق المطار وسليم سلام والرينغ في بيروت]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
