@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 09:15:44 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 09:27:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام إسرائيلية: الحكومة تصدق بالإجماع على تشكيل لجنة تحقيق رسمية في…]]></title>
+            <link>https://t.me/aljazeeraBrk/249227</link>
+            <guid isPermaLink="false">964393e82e576b12c87570c771a522d6ad50ae1dd11d1c1616e2c7f35cd14543</guid>
+            <pubDate>Mon, 14 Dec 2026 09:26:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام إسرائيلية: الحكومة تصدق بالإجماع على تشكيل لجنة تحقيق رسمية في إخفاق السابع من أكتوبر]]></description>
+            <content:encoded><![CDATA[وسائل إعلام إسرائيلية: الحكومة تصدق بالإجماع على تشكيل لجنة تحقيق رسمية في إخفاق السابع من أكتوبر]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[هيئة البث الإسرائيلية: حملة الاعتقالات في الضفة تأتي في إطار الاستعدادات…]]></title>
             <link>https://t.me/aljazeeraBrk/249226</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 18:05:02 GMT</pubDate>
             <description><![CDATA[القوات الحكومية اليمنية: الطيران الحربي يستهدف مواقع الحوثيين في تبة الكسارة بالضباب غربي تعز]]></description>
             <content:encoded><![CDATA[القوات الحكومية اليمنية: الطيران الحربي يستهدف مواقع الحوثيين في تبة الكسارة بالضباب غربي تعز]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس جهاز الاستخبارات العامة السورية: اعتقال قيادي بارز في تنظيم الدولة]]></title>
-            <link>https://t.me/aljazeeraBrk/249027</link>
-            <guid isPermaLink="false">dfe6925bfd2ad258e18e7c2fa73ce441bf61ef694e43e10cfb149916161ede64</guid>
-            <pubDate>Sat, 12 Dec 2026 18:04:02 GMT</pubDate>
-            <description><![CDATA[رئيس جهاز الاستخبارات العامة السورية: اعتقال قيادي بارز في تنظيم الدولة]]></description>
-            <content:encoded><![CDATA[رئيس جهاز الاستخبارات العامة السورية: اعتقال قيادي بارز في تنظيم الدولة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
