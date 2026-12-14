@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 01:35:17 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 01:47:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[ترمب: لدينا علاقة جيدة مع الحوثيين ونتحدث معهم كثيرا وتعهدوا بعدم مهاجمتنا…]]></title>
+            <link>https://t.me/aljazeeraBrk/249179</link>
+            <guid isPermaLink="false">ba5ec6a63b6443f3121b9460d4e9b566248d68290b8a55b59e2ae3337c301a33</guid>
+            <pubDate>Mon, 14 Dec 2026 01:46:02 GMT</pubDate>
+            <description><![CDATA[ترمب: لدينا علاقة جيدة مع الحوثيين ونتحدث معهم كثيرا وتعهدوا بعدم مهاجمتنا مجددا ولم يهاجمونا بالفعل]]></description>
+            <content:encoded><![CDATA[ترمب: لدينا علاقة جيدة مع الحوثيين ونتحدث معهم كثيرا وتعهدوا بعدم مهاجمتنا مجددا ولم يهاجمونا بالفعل]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[ترمب: إجمالي فترة القتال الفعلي ضد إيران تراوح بين 3 و4 أسابيع وحققنا النصر]]></title>
             <link>https://t.me/aljazeeraBrk/249177</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 11:24:02 GMT</pubDate>
             <description><![CDATA[القوات الحكومية اليمنية: مواجهات عنيفة مع مليشيا الحوثي في جبهة العاوات صبر والجبل الأسود غربي تعز]]></description>
             <content:encoded><![CDATA[القوات الحكومية اليمنية: مواجهات عنيفة مع مليشيا الحوثي في جبهة العاوات صبر والجبل الأسود غربي تعز]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسلة الجزيرة: إصابة فلسطيني برصاص مستوطنين في قرية أوصرين بقضاء نابلس شمالي…]]></title>
-            <link>https://t.me/aljazeeraBrk/248979</link>
-            <guid isPermaLink="false">b643e6d8e1b1f8fbb6ed7799ecf0c9ff4e4e7e69573404b270f8350f5846bce0</guid>
-            <pubDate>Sat, 12 Dec 2026 10:56:02 GMT</pubDate>
-            <description><![CDATA[مراسلة الجزيرة: إصابة فلسطيني برصاص مستوطنين في قرية أوصرين بقضاء نابلس شمالي الضفة الغربية]]></description>
-            <content:encoded><![CDATA[مراسلة الجزيرة: إصابة فلسطيني برصاص مستوطنين في قرية أوصرين بقضاء نابلس شمالي الضفة الغربية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

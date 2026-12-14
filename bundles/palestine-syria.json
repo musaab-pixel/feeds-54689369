@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "ba5ec6a63b6443f3121b9460d4e9b566248d68290b8a55b59e2ae3337c301a33",
+            "content_html": "ترمب: لدينا علاقة جيدة مع الحوثيين ونتحدث معهم كثيرا وتعهدوا بعدم مهاجمتنا مجددا ولم يهاجمونا بالفعل",
+            "url": "https://t.me/aljazeeraBrk/249179",
+            "title": "ترمب: لدينا علاقة جيدة مع الحوثيين ونتحدث معهم كثيرا وتعهدوا بعدم مهاجمتنا…",
+            "summary": "ترمب: لدينا علاقة جيدة مع الحوثيين ونتحدث معهم كثيرا وتعهدوا بعدم مهاجمتنا مجددا ولم يهاجمونا بالفعل",
+            "date_modified": "2026-12-14T01:46:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "b4f7b9c3d02f3cbb509951f8523bc74e8f1ae7cef22fd83a161c5a35b83871e0",
             "content_html": "ترمب: إجمالي فترة القتال الفعلي ضد إيران تراوح بين 3 و4 أسابيع وحققنا النصر",
             "url": "https://t.me/aljazeeraBrk/249177",
@@ -1610,18 +1621,6 @@
             "date_modified": "2026-12-13T07:38:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "321782d06efe123c29ce8aa8c6112839b220f96145b227e2a0d9304090e208d8",
-            "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">صباح الخير لمتابعينا من جامع الأطروش بحلب<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
-            "url": "https://t.me/HalabTodayTV/143891",
-            "title": "صباح الخير لمتابعينا من جامع الأطروش بحلب لمتابعة أحدث الأخبار والتطورات في…",
-            "summary": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">صباح الخير لمتابعينا من جامع الأطروش بحلب<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
-            "image": "https://cdn4.telesco.pe/file/h5sdBWqdSnFT67eLoGV5JeAX90oUO7Vm7mSxcrYHPlaPBImQh58B1jWQBr61yam25PmIsXkqH9abTLPMyWY-HoQ0g1dmjmCJYblw635bB8ulmF1Imo3A2oQDkmhm9V--ggiYneM-WAkZhgiiGEPJXpFoHi5HcWbf_en0SNzR_yGcDhoLlPJLlnEs38pQdE4W67guHCkm2FPaPbE0b7iY9Bmi2hL2QhBMAXO6SyyheJd71UZno4wb_x_WhItv-wckCqLVkBKR7kfxuwdxRCjKf9lHuK5mtOgIFKTuKKw_rqbyLEb-PRh11D4Rk5Suy9R9JO1yQ2WbNuU1wt0lM-inAg.jpg",
-            "date_modified": "2026-12-13T07:28:32.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
             }
         }
     ]
