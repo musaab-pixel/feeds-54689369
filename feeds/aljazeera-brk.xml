@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 04:05:13 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 04:16:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تنفذ 4 عمليات نسف واسعة شرق مدينة غزة]]></title>
+            <link>https://t.me/aljazeeraBrk/249196</link>
+            <guid isPermaLink="false">aa7da9237fefa9a97d840ef4f1c0c84372e5835be895f45ff43dd1abb1b8a424</guid>
+            <pubDate>Mon, 14 Dec 2026 04:11:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تنفذ 4 عمليات نسف واسعة شرق مدينة غزة]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تنفذ 4 عمليات نسف واسعة شرق مدينة غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجيش السوداني: المسيرات التي استهدفت الخرطوم أطلقتها مليشيا الدعم السريع من…]]></title>
             <link>https://t.me/aljazeeraBrk/249195</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 14:13:02 GMT</pubDate>
             <description><![CDATA[السلطة المحلية بعدن: نحمل الحوثيين مسؤولية الهجوم الذي وقع إثر اعتراض سفينة يشتبه بتهريبها أسلحة إيرانية]]></description>
             <content:encoded><![CDATA[السلطة المحلية بعدن: نحمل الحوثيين مسؤولية الهجوم الذي وقع إثر اعتراض سفينة يشتبه بتهريبها أسلحة إيرانية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[السلطة المحلية بعدن: مقتل 4 أشخاص وإصابة 3 وفقدان اثنين في قصف استهدف مقر خفر…]]></title>
-            <link>https://t.me/aljazeeraBrk/248996</link>
-            <guid isPermaLink="false">c79a2ff6aa91bdb73fef6138a70db10d5b74dd5773fb4c73d9680b4e856ca8c1</guid>
-            <pubDate>Sat, 12 Dec 2026 14:11:02 GMT</pubDate>
-            <description><![CDATA[السلطة المحلية بعدن: مقتل 4 أشخاص وإصابة 3 وفقدان اثنين في قصف استهدف مقر خفر السواحل بمديرية التواهي]]></description>
-            <content:encoded><![CDATA[السلطة المحلية بعدن: مقتل 4 أشخاص وإصابة 3 وفقدان اثنين في قصف استهدف مقر خفر السواحل بمديرية التواهي]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
