@@ -307,11 +307,11 @@
 
                   </div>
     <div class="para__country-region__main">
-            <form action method="get" id="country-search-1937" accept-charset="UTF-8">
+            <form action method="get" id="country-search-6290" accept-charset="UTF-8">
         <div class="form-search-header form-search-region flex justify-center flex-col">
           <div class="my-4">
-            <label for="select-country-search-1937" class="sr-only">Sélectionner un pays</label>
-            <select id="select-country-search-1937" name="country" class="fr-select">
+            <label for="select-country-search-6290" class="sr-only">Sélectionner un pays</label>
+            <select id="select-country-search-6290" name="country" class="fr-select">
                 <option value>Sélectionner un pays</option>
                                     <option value="/fr/page-region-pays/argentine">Argentine</option>
                                     <option value="/fr/pays-regions/perou">Pérou</option>
@@ -323,8 +323,8 @@
                                     <option value="/fr/pays-regions/uruguay">Uruguay</option>
                             </select>
                                   </div>
-          <button type="submit" id="submit-country-search-1937" class="submit-btn js-form-search-region" onclick="
-              var select = document.getElementById('select-country-search-1937');
+          <button type="submit" id="submit-country-search-6290" class="submit-btn js-form-search-region" onclick="
+              var select = document.getElementById('select-country-search-6290');
               if (select &amp;&amp; select.value) window.location.href = select.value;
               return false;
             ">
@@ -649,11 +649,11 @@
 
                   </div>
     <div class="para__country-region__main">
-            <form action method="get" id="country-search-1937" accept-charset="UTF-8">
+            <form action method="get" id="country-search-6290" accept-charset="UTF-8">
         <div class="form-search-header form-search-region flex justify-center flex-col">
           <div class="my-4">
-            <label for="select-country-search-1937" class="sr-only">Sélectionner un pays</label>
-            <select id="select-country-search-1937" name="country" class="fr-select">
+            <label for="select-country-search-6290" class="sr-only">Sélectionner un pays</label>
+            <select id="select-country-search-6290" name="country" class="fr-select">
                 <option value>Sélectionner un pays</option>
                                     <option value="/fr/page-region-pays/argentine">Argentine</option>
                                     <option value="/fr/pays-regions/perou">Pérou</option>
@@ -665,8 +665,8 @@
                                     <option value="/fr/pays-regions/uruguay">Uruguay</option>
                             </select>
                                   </div>
-          <button type="submit" id="submit-country-search-1937" class="submit-btn js-form-search-region" onclick="
-              var select = document.getElementById('select-country-search-1937');
+          <button type="submit" id="submit-country-search-6290" class="submit-btn js-form-search-region" onclick="
+              var select = document.getElementById('select-country-search-6290');
               if (select &amp;&amp; select.value) window.location.href = select.value;
               return false;
             ">
@@ -3035,7 +3035,7 @@
 <div class="my-8 print-para-space">
   
   <div class="editor-wysiwyg afd">
-    <p>Depuis dix ans, le partenariat entre l'AFD et la CDC a permis des avancées majeures&nbsp;: une <a href="https://www.afd.fr/fr/commmuniques-de-presse/avec-stoa-la-cdc-et-lafd-reaffirment-la-mobilisation-francaise-pour-le">filiale commune STOA pour les infrastructures durables</a>, l’action dans les <a href="https://www.afd.fr/fr/pays-regions/les-outre-mer">Outre-mer</a>, le partage de normes de finance durable, le rayonnement au sein de <a href="https://financeincommon.org/" target="_blank" rel=" noopener external" title="Finance en commun - nouvelle fenêtre">Finance en commun</a>…</p>
+    <p>Depuis dix ans, le partenariat entre l'AFD et la CDC a permis des avancées majeures&nbsp;: une <a href="https://www.afd.fr/fr/commmuniques-de-presse/avec-stoa-la-cdc-et-lafd-reaffirment-la-mobilisation-francaise-pour-le" target="_blank" rel=" noopener external" title="filiale commune STOA pour les infrastructures durables - nouvelle fenêtre">filiale commune STOA pour les infrastructures durables</a>, l’action dans les <a href="https://www.afd.fr/fr/pays-regions/les-outre-mer" target="_blank" rel=" noopener external" title="Outre-mer - nouvelle fenêtre">Outre-mer</a>, le partage de normes de finance durable, le rayonnement au sein de <a href="https://financeincommon.org/" target="_blank" rel=" noopener external" title="Finance en commun - nouvelle fenêtre">Finance en commun</a>…</p>
 <p>Pour répondre aux défis actuels et accompagner le repositionnement stratégique du groupe AFD, cette alliance évolue vers un «&nbsp;cadre de dialogue stratégique&nbsp;» plus agile, centré sur trois priorités&nbsp;:</p>
 <ul>
 <li>Les Outre-mer et l’adaptation climatique.</li>
@@ -3043,7 +3043,7 @@
 <li>La transformation interne (numérique et IA).</li>
 </ul>
 <p>Le temps fort du comité qui s'est tenu le 8 décembre a été la signature d’un cadre commun d’action entre l’AFD et la Banque des territoires pour renforcer l’articulation des offres de financement et d’ingénierie en matière d’adaptation climatique à destination des collectivités ultramarines.</p>
-<p>Cap sur 2027, avec des rendez-vous conjoints&nbsp;: un événement au <a href="https://www.banquedesterritoires.fr/hub-des-territoires" target="_blank" rel=" noopener external" title="Hub des territoires - nouvelle fenêtre">Hub des territoires</a> le 21 janvier, un Forum des affaires à <a href="https://www.afd.fr/fr/page-region-pays/la-reunion">La Réunion</a> au printemps, la formation d’un groupe de contact sur les terres rares et une offre de formation commune.</p>
+<p>Cap sur 2027, avec des rendez-vous conjoints&nbsp;: un événement au <a href="https://www.banquedesterritoires.fr/hub-des-territoires" target="_blank" rel=" noopener external" title="Hub des territoires - nouvelle fenêtre">Hub des territoires</a> le 21 janvier, un Forum des affaires à <a href="https://www.afd.fr/fr/page-region-pays/la-reunion" target="_blank" rel=" noopener external" title="La Réunion - nouvelle fenêtre">La Réunion</a> au printemps, la formation d’un groupe de contact sur les terres rares et une offre de formation commune.</p>
 
   </div>
 </div>]]></description>
@@ -3059,7 +3059,7 @@
 <div class="my-8 print-para-space">
   
   <div class="editor-wysiwyg afd">
-    <p>Depuis dix ans, le partenariat entre l'AFD et la CDC a permis des avancées majeures&nbsp;: une <a href="https://www.afd.fr/fr/commmuniques-de-presse/avec-stoa-la-cdc-et-lafd-reaffirment-la-mobilisation-francaise-pour-le">filiale commune STOA pour les infrastructures durables</a>, l’action dans les <a href="https://www.afd.fr/fr/pays-regions/les-outre-mer">Outre-mer</a>, le partage de normes de finance durable, le rayonnement au sein de <a href="https://financeincommon.org/" target="_blank" rel=" noopener external" title="Finance en commun - nouvelle fenêtre">Finance en commun</a>…</p>
+    <p>Depuis dix ans, le partenariat entre l'AFD et la CDC a permis des avancées majeures&nbsp;: une <a href="https://www.afd.fr/fr/commmuniques-de-presse/avec-stoa-la-cdc-et-lafd-reaffirment-la-mobilisation-francaise-pour-le" target="_blank" rel=" noopener external" title="filiale commune STOA pour les infrastructures durables - nouvelle fenêtre">filiale commune STOA pour les infrastructures durables</a>, l’action dans les <a href="https://www.afd.fr/fr/pays-regions/les-outre-mer" target="_blank" rel=" noopener external" title="Outre-mer - nouvelle fenêtre">Outre-mer</a>, le partage de normes de finance durable, le rayonnement au sein de <a href="https://financeincommon.org/" target="_blank" rel=" noopener external" title="Finance en commun - nouvelle fenêtre">Finance en commun</a>…</p>
 <p>Pour répondre aux défis actuels et accompagner le repositionnement stratégique du groupe AFD, cette alliance évolue vers un «&nbsp;cadre de dialogue stratégique&nbsp;» plus agile, centré sur trois priorités&nbsp;:</p>
 <ul>
 <li>Les Outre-mer et l’adaptation climatique.</li>
@@ -3067,7 +3067,7 @@
 <li>La transformation interne (numérique et IA).</li>
 </ul>
 <p>Le temps fort du comité qui s'est tenu le 8 décembre a été la signature d’un cadre commun d’action entre l’AFD et la Banque des territoires pour renforcer l’articulation des offres de financement et d’ingénierie en matière d’adaptation climatique à destination des collectivités ultramarines.</p>
-<p>Cap sur 2027, avec des rendez-vous conjoints&nbsp;: un événement au <a href="https://www.banquedesterritoires.fr/hub-des-territoires" target="_blank" rel=" noopener external" title="Hub des territoires - nouvelle fenêtre">Hub des territoires</a> le 21 janvier, un Forum des affaires à <a href="https://www.afd.fr/fr/page-region-pays/la-reunion">La Réunion</a> au printemps, la formation d’un groupe de contact sur les terres rares et une offre de formation commune.</p>
+<p>Cap sur 2027, avec des rendez-vous conjoints&nbsp;: un événement au <a href="https://www.banquedesterritoires.fr/hub-des-territoires" target="_blank" rel=" noopener external" title="Hub des territoires - nouvelle fenêtre">Hub des territoires</a> le 21 janvier, un Forum des affaires à <a href="https://www.afd.fr/fr/page-region-pays/la-reunion" target="_blank" rel=" noopener external" title="La Réunion - nouvelle fenêtre">La Réunion</a> au printemps, la formation d’un groupe de contact sur les terres rares et une offre de formation commune.</p>
 
   </div>
 </div>]]></content:encoded>
@@ -3100,17 +3100,17 @@
 <p><em>« Ce qui reste, ce sont les liens entre les femmes&nbsp;»</em>, souligne Eva Palmans, cheffe du projet <a href="https://cfi.fr/fr/projet/gouvernance-paix-et-stabilite" target="_blank" rel=" noopener external" title="Gouvernance, paix et stabilité - nouvelle fenêtre">Gouvernance, paix et stabilité</a> mis en œuvre par la <a href="https://commissionoceanindien.org/" target="_blank" rel=" noopener external" title="Commission de l’océan Indien - nouvelle fenêtre">Commission de l’océan Indien</a> avec le soutien de l’AFD. Conseils, transmission d’expérience, solidarité face aux difficultés : ces réseaux accompagnent les femmes dans leur engagement dans la vie publique.</p>
 <p><strong>Dès l’adolescence, donner aux filles les moyens d’agir</strong></p>
 <p>Cette dynamique de participation se prépare dès l’adolescence, en donnant aux jeunes femmes les moyens de prendre la parole, de connaître leurs droits et de participer aux décisions.</p>
-<p>À travers le programme <a href="https://programme-fortes.org/" target="_blank" rel=" noopener external" title="« Pour des adolescentes FORTES ! » - nouvelle fenêtre">« Pour des adolescentes FORTES ! »</a>, soutenu par l’AFD dans le cadre du <a href="https://www.afd.fr/fr/fonds-de-soutien-aux-organisations-feministes-reduire-les-inegalites-de-genre-en-renforcant-les">Fonds de soutien aux organisations féministes</a>, 22 organisations de la société civile réparties sur cinq territoires agissent en faveur des droits des jeunes filles. Pour Aline Rasoafara, coordinatrice du programme, il s’agit notamment «&nbsp;<em>de créer des espaces où les adolescentes peuvent s’exprimer, échanger et exercer pleinement leur citoyenneté&nbsp;»</em>.</p>
+<p>À travers le programme <a href="https://programme-fortes.org/" target="_blank" rel=" noopener external" title="« Pour des adolescentes FORTES ! » - nouvelle fenêtre">« Pour des adolescentes FORTES ! »</a>, soutenu par l’AFD dans le cadre du <a href="https://www.afd.fr/fr/fonds-de-soutien-aux-organisations-feministes-reduire-les-inegalites-de-genre-en-renforcant-les">Fonds de soutien aux organisations féministes</a>, 22&nbsp;organisations de la société civile réparties sur cinq territoires agissent en faveur des droits des jeunes filles. Pour Aline Rasoafara, coordinatrice du programme, il s’agit notamment «&nbsp;<em>de créer des espaces où les adolescentes peuvent s’exprimer, échanger et exercer pleinement leur citoyenneté&nbsp;»</em>.</p>
 <p>La participation des femmes à la vie citoyenne et politique ne peut être dissociée de leur autonomie économique. L'accès à l'emploi, à la formation et à l'entrepreneuriat constitue lui aussi un enjeu majeur pour leur permettre de choisir leur parcours et de prendre part à la vie économique de leur territoire.</p>
 <p><strong>Lever les obstacles à l’emploi et à l’entrepreneuriat</strong></p>
-<p>Aux <a href="https://www.afd.fr/fr/pays-regions/comores">Comores</a>, à <a href="https://www.afd.fr/fr/page-region-pays/madagascar">Madagascar</a> et à <a href="//www.afd.fr/fr/pays-regions/maurice" target="_blank" rel=" noopener external" title="Maurice - nouvelle fenêtre">Maurice</a>, l’accès à l’emploi ou à la formation se heurte pour de nombreuses femmes à une difficulté très concrète : trouver une solution de garde pour leurs jeunes enfants.</p>
+<p>Aux <a href="https://www.afd.fr/fr/pays-regions/comores">Comores</a>, à <a href="https://www.afd.fr/fr/page-region-pays/madagascar">Madagascar</a> et à <a href="//www.afd.fr/fr/pays-regions/maurice" target="_blank" rel=" noopener external" title="Maurice - nouvelle fenêtre">Maurice</a>, l’accès à l’emploi ou à la formation se heurte pour de nombreuses femmes à une difficulté très concrète&nbsp;: trouver une solution de garde pour leurs jeunes enfants.</p>
 <p>Mis en œuvre par <a href="https://www.expertisefrance.fr/fr" target="_blank" rel=" noopener external" title="Expertise France - nouvelle fenêtre">Expertise France</a> avec le soutien de l’AFD, le <a href="https://www.expertisefrance.fr/fr/projets/luminiles" target="_blank" rel=" noopener external" title="programme Lumin’îles - nouvelle fenêtre">programme Lumin’îles</a> accompagne le développement de services de garde et la professionnalisation des métiers de la petite enfance. Les bénéfices attendus concernent aussi les enfants, les entreprises et les professionnels du secteur.</p>
 <p>L’autonomie économique passe également par l’accès à des métiers encore largement masculins. Grâce à une bourse du <a href="https://commissionoceanindien.org/industries-culturelles-creatives-plus-que-de-lart/" target="_blank" rel=" noopener external" title="projet Industries culturelles et créatives de la Commission de l’océan Indien - nouvelle fenêtre">projet Industries culturelles et créatives de la Commission de l’océan Indien</a>, financé par l’AFD, Tessa Ratovonar, jeune entrepreneure culturelle malgache, a pu se spécialiser dans les métiers du son au cinéma à Tunis. Aujourd’hui preneuse de son à Madagascar, elle souhaite transmettre son expertise à d’autres jeunes femmes.</p>
-<p>En 2026, les femmes représentent 65 % des 435 bénéficiaires de ce projet, qui accompagne également des entrepreneures dans le tourisme culturel dans cinq pays, ouvrant des perspectives de collaborations commerciales entre les îles.</p>
-<p>« <em>Faire de l’égalité femmes-hommes un objectif principal, c’est aussi se donner les moyens d’être plus innovant, plus efficace et plus performant</em> », souligne Astrid Audibert, cheffe du projet.</p>
+<p>En 2026, les femmes représentent 65&nbsp;% des 435&nbsp;bénéficiaires de ce projet, qui accompagne également des entrepreneures dans le tourisme culturel dans cinq pays, ouvrant des perspectives de collaborations commerciales entre les îles.</p>
+<p><em>« Faire de l’égalité femmes-hommes un objectif principal, c’est aussi se donner les moyens d’être plus innovant, plus efficace et plus performant »</em>, souligne Astrid Audibert, cheffe du projet.</p>
 <p><strong>La coopération régionale pour élargir les perspectives</strong></p>
 <p>Dans des économies insulaires où les marchés et les réseaux professionnels sont souvent restreints, la coopération régionale permet d’accéder à de nouvelles expertises, de développer des partenariats et d’élargir les débouchés économiques.</p>
-<p>Le groupe AFD a été un partenaire de la Conférence. À travers les quatre projets régionaux représentés lors des ateliers de la CIFOI&nbsp;- Gouvernance, Paix et Stabilité (GPS), Lumin’îles, Pour des adolescentes FORTES ! et Industries culturelles et créatives (ICC) - le Groupe soutient des initiatives qui renforcent les droits, l'autonomie et les opportunités des femmes dans l'ensemble de l'océan Indien. Il contribue ainsi à inscrire l'égalité femmes-hommes dans les dynamiques de coopération régionale.</p>
+<p>Le groupe AFD a été un partenaire de la conférence. À travers les quatre projets régionaux représentés lors des ateliers de la CIFOI&nbsp;- Gouvernance, paix et stabilité (GPS), Lumin’îles, Pour des adolescentes FORTES&nbsp;! et Industries culturelles et créatives (ICC) - le Groupe soutient des initiatives qui renforcent les droits, l'autonomie et les opportunités des femmes dans l'ensemble de l'océan Indien. Il contribue ainsi à inscrire l'égalité femmes-hommes dans les dynamiques de coopération régionale.</p>
 
   </div>
 </div>    
@@ -3289,17 +3289,17 @@
 <p><em>« Ce qui reste, ce sont les liens entre les femmes&nbsp;»</em>, souligne Eva Palmans, cheffe du projet <a href="https://cfi.fr/fr/projet/gouvernance-paix-et-stabilite" target="_blank" rel=" noopener external" title="Gouvernance, paix et stabilité - nouvelle fenêtre">Gouvernance, paix et stabilité</a> mis en œuvre par la <a href="https://commissionoceanindien.org/" target="_blank" rel=" noopener external" title="Commission de l’océan Indien - nouvelle fenêtre">Commission de l’océan Indien</a> avec le soutien de l’AFD. Conseils, transmission d’expérience, solidarité face aux difficultés : ces réseaux accompagnent les femmes dans leur engagement dans la vie publique.</p>
 <p><strong>Dès l’adolescence, donner aux filles les moyens d’agir</strong></p>
 <p>Cette dynamique de participation se prépare dès l’adolescence, en donnant aux jeunes femmes les moyens de prendre la parole, de connaître leurs droits et de participer aux décisions.</p>
-<p>À travers le programme <a href="https://programme-fortes.org/" target="_blank" rel=" noopener external" title="« Pour des adolescentes FORTES ! » - nouvelle fenêtre">« Pour des adolescentes FORTES ! »</a>, soutenu par l’AFD dans le cadre du <a href="https://www.afd.fr/fr/fonds-de-soutien-aux-organisations-feministes-reduire-les-inegalites-de-genre-en-renforcant-les">Fonds de soutien aux organisations féministes</a>, 22 organisations de la société civile réparties sur cinq territoires agissent en faveur des droits des jeunes filles. Pour Aline Rasoafara, coordinatrice du programme, il s’agit notamment «&nbsp;<em>de créer des espaces où les adolescentes peuvent s’exprimer, échanger et exercer pleinement leur citoyenneté&nbsp;»</em>.</p>
+<p>À travers le programme <a href="https://programme-fortes.org/" target="_blank" rel=" noopener external" title="« Pour des adolescentes FORTES ! » - nouvelle fenêtre">« Pour des adolescentes FORTES ! »</a>, soutenu par l’AFD dans le cadre du <a href="https://www.afd.fr/fr/fonds-de-soutien-aux-organisations-feministes-reduire-les-inegalites-de-genre-en-renforcant-les">Fonds de soutien aux organisations féministes</a>, 22&nbsp;organisations de la société civile réparties sur cinq territoires agissent en faveur des droits des jeunes filles. Pour Aline Rasoafara, coordinatrice du programme, il s’agit notamment «&nbsp;<em>de créer des espaces où les adolescentes peuvent s’exprimer, échanger et exercer pleinement leur citoyenneté&nbsp;»</em>.</p>
 <p>La participation des femmes à la vie citoyenne et politique ne peut être dissociée de leur autonomie économique. L'accès à l'emploi, à la formation et à l'entrepreneuriat constitue lui aussi un enjeu majeur pour leur permettre de choisir leur parcours et de prendre part à la vie économique de leur territoire.</p>
 <p><strong>Lever les obstacles à l’emploi et à l’entrepreneuriat</strong></p>
-<p>Aux <a href="https://www.afd.fr/fr/pays-regions/comores">Comores</a>, à <a href="https://www.afd.fr/fr/page-region-pays/madagascar">Madagascar</a> et à <a href="//www.afd.fr/fr/pays-regions/maurice" target="_blank" rel=" noopener external" title="Maurice - nouvelle fenêtre">Maurice</a>, l’accès à l’emploi ou à la formation se heurte pour de nombreuses femmes à une difficulté très concrète : trouver une solution de garde pour leurs jeunes enfants.</p>
+<p>Aux <a href="https://www.afd.fr/fr/pays-regions/comores">Comores</a>, à <a href="https://www.afd.fr/fr/page-region-pays/madagascar">Madagascar</a> et à <a href="//www.afd.fr/fr/pays-regions/maurice" target="_blank" rel=" noopener external" title="Maurice - nouvelle fenêtre">Maurice</a>, l’accès à l’emploi ou à la formation se heurte pour de nombreuses femmes à une difficulté très concrète&nbsp;: trouver une solution de garde pour leurs jeunes enfants.</p>
 <p>Mis en œuvre par <a href="https://www.expertisefrance.fr/fr" target="_blank" rel=" noopener external" title="Expertise France - nouvelle fenêtre">Expertise France</a> avec le soutien de l’AFD, le <a href="https://www.expertisefrance.fr/fr/projets/luminiles" target="_blank" rel=" noopener external" title="programme Lumin’îles - nouvelle fenêtre">programme Lumin’îles</a> accompagne le développement de services de garde et la professionnalisation des métiers de la petite enfance. Les bénéfices attendus concernent aussi les enfants, les entreprises et les professionnels du secteur.</p>
 <p>L’autonomie économique passe également par l’accès à des métiers encore largement masculins. Grâce à une bourse du <a href="https://commissionoceanindien.org/industries-culturelles-creatives-plus-que-de-lart/" target="_blank" rel=" noopener external" title="projet Industries culturelles et créatives de la Commission de l’océan Indien - nouvelle fenêtre">projet Industries culturelles et créatives de la Commission de l’océan Indien</a>, financé par l’AFD, Tessa Ratovonar, jeune entrepreneure culturelle malgache, a pu se spécialiser dans les métiers du son au cinéma à Tunis. Aujourd’hui preneuse de son à Madagascar, elle souhaite transmettre son expertise à d’autres jeunes femmes.</p>
-<p>En 2026, les femmes représentent 65 % des 435 bénéficiaires de ce projet, qui accompagne également des entrepreneures dans le tourisme culturel dans cinq pays, ouvrant des perspectives de collaborations commerciales entre les îles.</p>
-<p>« <em>Faire de l’égalité femmes-hommes un objectif principal, c’est aussi se donner les moyens d’être plus innovant, plus efficace et plus performant</em> », souligne Astrid Audibert, cheffe du projet.</p>
+<p>En 2026, les femmes représentent 65&nbsp;% des 435&nbsp;bénéficiaires de ce projet, qui accompagne également des entrepreneures dans le tourisme culturel dans cinq pays, ouvrant des perspectives de collaborations commerciales entre les îles.</p>
+<p><em>« Faire de l’égalité femmes-hommes un objectif principal, c’est aussi se donner les moyens d’être plus innovant, plus efficace et plus performant »</em>, souligne Astrid Audibert, cheffe du projet.</p>
 <p><strong>La coopération régionale pour élargir les perspectives</strong></p>
 <p>Dans des économies insulaires où les marchés et les réseaux professionnels sont souvent restreints, la coopération régionale permet d’accéder à de nouvelles expertises, de développer des partenariats et d’élargir les débouchés économiques.</p>
-<p>Le groupe AFD a été un partenaire de la Conférence. À travers les quatre projets régionaux représentés lors des ateliers de la CIFOI&nbsp;- Gouvernance, Paix et Stabilité (GPS), Lumin’îles, Pour des adolescentes FORTES ! et Industries culturelles et créatives (ICC) - le Groupe soutient des initiatives qui renforcent les droits, l'autonomie et les opportunités des femmes dans l'ensemble de l'océan Indien. Il contribue ainsi à inscrire l'égalité femmes-hommes dans les dynamiques de coopération régionale.</p>
+<p>Le groupe AFD a été un partenaire de la conférence. À travers les quatre projets régionaux représentés lors des ateliers de la CIFOI&nbsp;- Gouvernance, paix et stabilité (GPS), Lumin’îles, Pour des adolescentes FORTES&nbsp;! et Industries culturelles et créatives (ICC) - le Groupe soutient des initiatives qui renforcent les droits, l'autonomie et les opportunités des femmes dans l'ensemble de l'océan Indien. Il contribue ainsi à inscrire l'égalité femmes-hommes dans les dynamiques de coopération régionale.</p>
 
   </div>
 </div>    
