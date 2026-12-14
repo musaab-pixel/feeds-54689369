@@ -14959,11 +14959,11 @@
 
                   </div>
     <div class="para__country-region__main">
-            <form action method="get" id="country-search-5354" accept-charset="UTF-8">
+            <form action method="get" id="country-search-2334" accept-charset="UTF-8">
         <div class="form-search-header form-search-region flex justify-center flex-col">
           <div class="my-4">
-            <label for="select-country-search-5354" class="sr-only">Sélectionner un pays</label>
-            <select id="select-country-search-5354" name="country" class="fr-select">
+            <label for="select-country-search-2334" class="sr-only">Sélectionner un pays</label>
+            <select id="select-country-search-2334" name="country" class="fr-select">
                 <option value>Sélectionner un pays</option>
                                     <option value="/fr/page-region-pays/argentine">Argentine</option>
                                     <option value="/fr/pays-regions/perou">Pérou</option>
@@ -14975,8 +14975,8 @@
                                     <option value="/fr/pays-regions/uruguay">Uruguay</option>
                             </select>
                                   </div>
-          <button type="submit" id="submit-country-search-5354" class="submit-btn js-form-search-region" onclick="
-              var select = document.getElementById('select-country-search-5354');
+          <button type="submit" id="submit-country-search-2334" class="submit-btn js-form-search-region" onclick="
+              var select = document.getElementById('select-country-search-2334');
               if (select &amp;&amp; select.value) window.location.href = select.value;
               return false;
             ">
@@ -15301,11 +15301,11 @@
 
                   </div>
     <div class="para__country-region__main">
-            <form action method="get" id="country-search-5354" accept-charset="UTF-8">
+            <form action method="get" id="country-search-2334" accept-charset="UTF-8">
         <div class="form-search-header form-search-region flex justify-center flex-col">
           <div class="my-4">
-            <label for="select-country-search-5354" class="sr-only">Sélectionner un pays</label>
-            <select id="select-country-search-5354" name="country" class="fr-select">
+            <label for="select-country-search-2334" class="sr-only">Sélectionner un pays</label>
+            <select id="select-country-search-2334" name="country" class="fr-select">
                 <option value>Sélectionner un pays</option>
                                     <option value="/fr/page-region-pays/argentine">Argentine</option>
                                     <option value="/fr/pays-regions/perou">Pérou</option>
@@ -15317,8 +15317,8 @@
                                     <option value="/fr/pays-regions/uruguay">Uruguay</option>
                             </select>
                                   </div>
-          <button type="submit" id="submit-country-search-5354" class="submit-btn js-form-search-region" onclick="
-              var select = document.getElementById('select-country-search-5354');
+          <button type="submit" id="submit-country-search-2334" class="submit-btn js-form-search-region" onclick="
+              var select = document.getElementById('select-country-search-2334');
               if (select &amp;&amp; select.value) window.location.href = select.value;
               return false;
             ">
