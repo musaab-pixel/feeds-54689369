@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 21:48:13 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 21:59:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[معاريف: الهجوم الإسرائيلي في البقاع جنوب لبنان هو الأول الذي تصدق عليه حكومة…]]></title>
+            <link>https://t.me/aljazeeraBrk/249399</link>
+            <guid isPermaLink="false">a5de5f3e871fab91dd564ddc99e8e6e97825717954304f95a9bafcd7773cc2ff</guid>
+            <pubDate>Mon, 14 Dec 2026 21:58:02 GMT</pubDate>
+            <description><![CDATA[معاريف: الهجوم الإسرائيلي في البقاع جنوب لبنان هو الأول الذي تصدق عليه حكومة آيزنكوت]]></description>
+            <content:encoded><![CDATA[معاريف: الهجوم الإسرائيلي في البقاع جنوب لبنان هو الأول الذي تصدق عليه حكومة آيزنكوت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجيش الإسرائيلي: الغارة في البقاع تهدف لمنع حزب_الله من إعادة بناء قدراته على…]]></title>
             <link>https://t.me/aljazeeraBrk/249398</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 14 Dec 2026 05:14:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون مداخل مصرف لبنان المركزي في العاصمة بيروت]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون مداخل مصرف لبنان المركزي في العاصمة بيروت]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون مداخل مصرف لبنان المركزي في بيروت]]></title>
-            <link>https://t.me/aljazeeraBrk/249200</link>
-            <guid isPermaLink="false">333ca1ad45c527dc3ab91b5ff6921a9d94d3452dd61c56500f156b70a9226c61</guid>
-            <pubDate>Mon, 14 Dec 2026 05:14:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون مداخل مصرف لبنان المركزي في بيروت]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون مداخل مصرف لبنان المركزي في بيروت]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
