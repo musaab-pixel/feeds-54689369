@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 05:25:15 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 05:36:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[حاكم مقاطعة روستوف الروسية: حريق في مستودع للحبوب ومرافق تخزين ومصنع في…]]></title>
+            <link>https://t.me/aljazeeraBrk/249204</link>
+            <guid isPermaLink="false">555ed9a3958b9552e46b2686065ffb50b2ade9acf2cf0ca5ecc82578f370570c</guid>
+            <pubDate>Mon, 14 Dec 2026 05:28:01 GMT</pubDate>
+            <description><![CDATA[حاكم مقاطعة روستوف الروسية: حريق في مستودع للحبوب ومرافق تخزين ومصنع في تاغانروغ إثر هجوم بمسيرات ولا إصابات]]></description>
+            <content:encoded><![CDATA[حاكم مقاطعة روستوف الروسية: حريق في مستودع للحبوب ومرافق تخزين ومصنع في تاغانروغ إثر هجوم بمسيرات ولا إصابات]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[حاكم زابوروجيا الأوكراني: 15 مصابا في هجمات معادية على المقاطعة]]></title>
             <link>https://t.me/aljazeeraBrk/249203</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 14:49:01 GMT</pubDate>
             <description><![CDATA[مستشفى شهداء الأقصى: شهيد ومصابون في غارة من مسيرة إسرائيلية على مخيم البريج وسط قطاع غزة]]></description>
             <content:encoded><![CDATA[مستشفى شهداء الأقصى: شهيد ومصابون في غارة من مسيرة إسرائيلية على مخيم البريج وسط قطاع غزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني بنيران قوات الاحتلال في بلدة بني سهيلا شرق خان…]]></title>
-            <link>https://t.me/aljazeeraBrk/249004</link>
-            <guid isPermaLink="false">d45e99c28cbb38b8bf94aef2ec70f1bb3d43ac9401cfe84eeda2b9a0868ac73c</guid>
-            <pubDate>Sat, 12 Dec 2026 14:42:02 GMT</pubDate>
-            <description><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني بنيران قوات الاحتلال في بلدة بني سهيلا شرق خان يونس جنوبي قطاع غزة]]></description>
-            <content:encoded><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني بنيران قوات الاحتلال في بلدة بني سهيلا شرق خان يونس جنوبي قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
