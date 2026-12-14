@@ -4,7 +4,7 @@
         <title>francophonie.org</title>
         <link>https://www.francophonie.org/rss.xml</link>
         <description>RSS Factory feed "francophonie.org" (type: native)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 11:44:54 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 12:30:45 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -35,6 +35,21 @@
             <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Gabon : l’OIF et TotalEnergies au service de l’autonomisation économique des femmes</span>
 <span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
 <span class="field field--name-created field--type-created field--label-hidden">ven 11/12/2026 - 11:51</span>
+]]></content:encoded>
+            <author>skanderh</author>
+        </item>
+        <item>
+            <title><![CDATA[La coopération francophone en matière d’intégrité de l’information au cœur d’un Forum à Chypre]]></title>
+            <link>https://www.francophonie.org/la-cooperation-francophone-en-matiere-d-integrite-de-l-information-au-coeur-d-un-forum-a-chypre-8844</link>
+            <guid isPermaLink="false">6dcc2a24eee65ebd125767e2e5b6ec2d6ef888653b5cbf50376339a62108c6c4</guid>
+            <pubDate>Fri, 11 Dec 2026 11:39:32 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">La coopération francophone en matière d’intégrité de l’information au cœur d’un Forum à Chypre</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">ven 11/12/2026 - 11:39</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">La coopération francophone en matière d’intégrité de l’information au cœur d’un Forum à Chypre</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">ven 11/12/2026 - 11:39</span>
 ]]></content:encoded>
             <author>skanderh</author>
         </item>
@@ -6524,21 +6539,6 @@
 <span property="schema:dateCreated" content="2026-08-12T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">mer 12/08/2026 - 15:43</span>
 ]]></content:encoded>
             <author>laetitia</author>
-        </item>
-        <item>
-            <title><![CDATA[#CAP Innovation 2026 : les 100 lauréats]]></title>
-            <link>https://www.francophonie.org/cap-innovation-2026-les-100-laureats-8632</link>
-            <guid isPermaLink="false">3bc2e9284ac20da178579732a31455b87c5d9f04f2d66097b9e2a7f31462909a</guid>
-            <pubDate>Wed, 12 Aug 2026 15:43:13 GMT</pubDate>
-            <description><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">#CAP Innovation 2026 : les 100 lauréats</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/index.php/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
-<span property="schema:dateCreated" content="2026-08-12T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">mer 12/08/2026 - 15:43</span>
-]]></description>
-            <content:encoded><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">#CAP Innovation 2026 : les 100 lauréats</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/index.php/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
-<span property="schema:dateCreated" content="2026-08-12T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">mer 12/08/2026 - 15:43</span>
-]]></content:encoded>
-            <author>skanderh</author>
         </item>
     </channel>
 </rss>
