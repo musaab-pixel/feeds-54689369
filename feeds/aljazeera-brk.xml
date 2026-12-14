@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 11:33:20 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 11:56:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[رئيس الوزراء اللبناني: حرية التعبير والتظاهر سلميا مكفول ولكن لن نقبل بأن يمارس…]]></title>
+            <link>https://t.me/aljazeeraBrk/249250</link>
+            <guid isPermaLink="false">8fb3657bf59e4d1272648a7fb92d52b7847c146aaa105efc7fae46f511af65a3</guid>
+            <pubDate>Mon, 14 Dec 2026 11:48:02 GMT</pubDate>
+            <description><![CDATA[رئيس الوزراء اللبناني: حرية التعبير والتظاهر سلميا مكفول ولكن لن نقبل بأن يمارس على حساب حقوق الآخرين وحرياتهم]]></description>
+            <content:encoded><![CDATA[رئيس الوزراء اللبناني: حرية التعبير والتظاهر سلميا مكفول ولكن لن نقبل بأن يمارس على حساب حقوق الآخرين وحرياتهم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[حاكم مصرف لبنان: نحذر من تأثير الاحتجاجات على استقرار الاقتصاد والعملة]]></title>
             <link>https://t.me/aljazeeraBrk/249248</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 20:52:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: مناصرو حزب الله يطلقون مفرقعات نارية باتجاه قوى الأمن بمحيط السراي الحكومي في بيروت]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: مناصرو حزب الله يطلقون مفرقعات نارية باتجاه قوى الأمن بمحيط السراي الحكومي في بيروت]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[القوات الحكومية اليمنية: استهدفنا بالمدفعية والمسيرات تحركات وإمدادات للحوثيين…]]></title>
-            <link>https://t.me/aljazeeraBrk/249050</link>
-            <guid isPermaLink="false">fa06ede30c877e7ef278e91f6aeddfbdd9a1a607c37685b14e67cee3301e44b8</guid>
-            <pubDate>Sat, 12 Dec 2026 20:49:02 GMT</pubDate>
-            <description><![CDATA[القوات الحكومية اليمنية: استهدفنا بالمدفعية والمسيرات تحركات وإمدادات للحوثيين جنوب شرقي مدينة الحزم بالجوف]]></description>
-            <content:encoded><![CDATA[القوات الحكومية اليمنية: استهدفنا بالمدفعية والمسيرات تحركات وإمدادات للحوثيين جنوب شرقي مدينة الحزم بالجوف]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
