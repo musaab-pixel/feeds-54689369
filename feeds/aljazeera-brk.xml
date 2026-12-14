@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 01:12:21 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 01:23:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[ترمب: نحقق انتصارا كبيرا في الحرب ضد إيران ولا يمكن السماح لها أبدا بامتلاك…]]></title>
+            <link>https://t.me/aljazeeraBrk/249175</link>
+            <guid isPermaLink="false">074c5664aec48c4b5ab4f7ee5ee3e40aac1ab0d3cb6b15f6dd05c7e031b74257</guid>
+            <pubDate>Mon, 14 Dec 2026 01:21:02 GMT</pubDate>
+            <description><![CDATA[ترمب: نحقق انتصارا كبيرا في الحرب ضد إيران ولا يمكن السماح لها أبدا بامتلاك سلاح نووي]]></description>
+            <content:encoded><![CDATA[ترمب: نحقق انتصارا كبيرا في الحرب ضد إيران ولا يمكن السماح لها أبدا بامتلاك سلاح نووي]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[ترمب: السبيل الوحيد لخسارتنا الحرب ضد إيران هو أن يمنعنا الديمقراطيون من إتمامها]]></title>
             <link>https://t.me/aljazeeraBrk/249174</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 09:58:02 GMT</pubDate>
             <description><![CDATA[الحرس الثوري الإيراني: انفجار وحريق في ناقلة نفط عملاقة جنوبي مضيق هرمز إثر اصطدامها بلغم بحري ليلة أمس]]></description>
             <content:encoded><![CDATA[الحرس الثوري الإيراني: انفجار وحريق في ناقلة نفط عملاقة جنوبي مضيق هرمز إثر اصطدامها بلغم بحري ليلة أمس]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الدفاع المدني السعودي: تحذير من خطر محتمل في محافظة فرسان]]></title>
-            <link>https://t.me/aljazeeraBrk/248975</link>
-            <guid isPermaLink="false">c5766c6b7b1dc7fdd6affddcdad6e76e8fe49f477af8dba0e7c6641bd3962c65</guid>
-            <pubDate>Sat, 12 Dec 2026 09:53:02 GMT</pubDate>
-            <description><![CDATA[الدفاع المدني السعودي: تحذير من خطر محتمل في محافظة فرسان]]></description>
-            <content:encoded><![CDATA[الدفاع المدني السعودي: تحذير من خطر محتمل في محافظة فرسان]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
