@@ -7841,11 +7841,11 @@
 
                   </div>
     <div class="para__country-region__main">
-            <form action method="get" id="country-search-787" accept-charset="UTF-8">
+            <form action method="get" id="country-search-4226" accept-charset="UTF-8">
         <div class="form-search-header form-search-region flex justify-center flex-col">
           <div class="my-4">
-            <label for="select-country-search-787" class="sr-only">Sélectionner un pays</label>
-            <select id="select-country-search-787" name="country" class="fr-select">
+            <label for="select-country-search-4226" class="sr-only">Sélectionner un pays</label>
+            <select id="select-country-search-4226" name="country" class="fr-select">
                 <option value>Sélectionner un pays</option>
                                     <option value="/fr/page-region-pays/argentine">Argentine</option>
                                     <option value="/fr/pays-regions/perou">Pérou</option>
@@ -7857,8 +7857,8 @@
                                     <option value="/fr/pays-regions/uruguay">Uruguay</option>
                             </select>
                                   </div>
-          <button type="submit" id="submit-country-search-787" class="submit-btn js-form-search-region" onclick="
-              var select = document.getElementById('select-country-search-787');
+          <button type="submit" id="submit-country-search-4226" class="submit-btn js-form-search-region" onclick="
+              var select = document.getElementById('select-country-search-4226');
               if (select &amp;&amp; select.value) window.location.href = select.value;
               return false;
             ">
@@ -8183,11 +8183,11 @@
 
                   </div>
     <div class="para__country-region__main">
-            <form action method="get" id="country-search-787" accept-charset="UTF-8">
+            <form action method="get" id="country-search-4226" accept-charset="UTF-8">
         <div class="form-search-header form-search-region flex justify-center flex-col">
           <div class="my-4">
-            <label for="select-country-search-787" class="sr-only">Sélectionner un pays</label>
-            <select id="select-country-search-787" name="country" class="fr-select">
+            <label for="select-country-search-4226" class="sr-only">Sélectionner un pays</label>
+            <select id="select-country-search-4226" name="country" class="fr-select">
                 <option value>Sélectionner un pays</option>
                                     <option value="/fr/page-region-pays/argentine">Argentine</option>
                                     <option value="/fr/pays-regions/perou">Pérou</option>
@@ -8199,8 +8199,8 @@
                                     <option value="/fr/pays-regions/uruguay">Uruguay</option>
                             </select>
                                   </div>
-          <button type="submit" id="submit-country-search-787" class="submit-btn js-form-search-region" onclick="
-              var select = document.getElementById('select-country-search-787');
+          <button type="submit" id="submit-country-search-4226" class="submit-btn js-form-search-region" onclick="
+              var select = document.getElementById('select-country-search-4226');
               if (select &amp;&amp; select.value) window.location.href = select.value;
               return false;
             ">
@@ -10045,6 +10045,92 @@
   <div class="fr-card__body ">
     <div class="fr-card__content">
       <h3 class="fr-card__title">
+                  <a href="https://www.afd.fr/fr/projets/politiques-locales-pour-la-conservation-de-amazonie-bolivienne" class="fr-card__link">Politiques locales pour la conservation de l’Amazonie bolivienne</a>
+              </h3>
+      
+              <div class="fr-card__start">
+                      
+  <div data-component-id="dsfr4drupal:tag-group" class="fr-tags-group">
+          
+
+
+  
+  
+  <p data-component-id="dsfr4drupal:tag" class="fr-tag">
+    Biodiversité
+  </p>
+
+      </div>
+
+                            </div>
+                    <div class="fr-card__start fr-card__start--badge">
+                      <div class=" mb-2">
+              
+
+
+<p data-component-id="dsfr4drupal:badge" class="fr-badge">
+      En cours
+</p>
+
+            </div>
+                            </div>
+                    <div class="fr-card__start">
+          <p class="fr-card__detail">2025 - 2028</p>
+        </div>
+                    <div class="fr-card__details order-3 mt-3 pr-8">
+                        <div class="mb-2">
+                <p class="fr-card__detail fr-icon-map-pin-2-fill">Bolivie</p>
+              </div>
+                                  <div class="mb-2">
+                <p class="fr-card__detail fr-icon-money-euro-circle-fill">Montant du financement : 1 000 000 €</p>
+              </div>
+                  </div>
+                      </div>
+      </div>
+
+      <div class="fr-card__header" aria-hidden="true">
+      <div class="fr-card__img ">
+                      <img loading="lazy" src="https://www.afd.fr/sites/default/files/styles/715_x_402/public/2026-12/politiques-locales-pour-la-conservation-de-lamazonie-bolivienne.jpg.webp?itok=bN85wA0H" width="715" height="402" alt>
+
+
+
+      </div>
+      
+    </div>
+  
+  </div>
+
+  </div>
+
+                </div>
+                              <div class="fr-col-12 fr-col-md-4">
+                  
+
+
+
+
+      
+
+          
+
+
+                       
+
+  
+
+  <div class="card-project__node h-full">
+    
+
+
+
+  
+
+
+
+<div data-component-id="afd_default_theme:card" class="fr-enlarge-link fr-card img-card-responsive">
+  <div class="fr-card__body ">
+    <div class="fr-card__content">
+      <h3 class="fr-card__title">
                   <a href="https://www.afd.fr/fr/projets/appui-hopital-general-de-reference-de-panzi" class="fr-card__link">Appui a l’hopital général de référence de Panzi </a>
               </h3>
       
@@ -10177,105 +10263,6 @@
       <div class="fr-card__header" aria-hidden="true">
       <div class="fr-card__img ">
                       <img loading="lazy" src="https://www.afd.fr/sites/default/files/styles/715_x_402/public/2026-12/appui-aux-femmes-et-aux-filles-comme-vecteur-de-resilience-des-territoires.jpg.webp?itok=dH41v0U7" width="715" height="402" alt>
-
-
-
-      </div>
-      
-    </div>
-  
-  </div>
-
-  </div>
-
-                </div>
-                              <div class="fr-col-12 fr-col-md-4">
-                  
-
-
-
-
-      
-
-          
-
-
-                       
-
-  
-
-  <div class="card-project__node h-full">
-    
-
-
-
-  
-
-
-
-<div data-component-id="afd_default_theme:card" class="fr-enlarge-link fr-card img-card-responsive">
-  <div class="fr-card__body ">
-    <div class="fr-card__content">
-      <h3 class="fr-card__title">
-                  <a href="https://www.afd.fr/fr/projets/appui-aux-filieres-agricoles-la-biodiversite-et-aux-forets-de-sao-tome-et-principe-bioflor" class="fr-card__link">Appui aux filières agricoles, à la biodiversité et aux forêts</a>
-              </h3>
-      
-              <div class="fr-card__start">
-                      
-  <ul data-component-id="dsfr4drupal:tag-group" class="fr-tags-group">
-          <li>
-        
-
-
-  
-  
-  <p data-component-id="dsfr4drupal:tag" class="fr-tag">
-    Agriculture et développement rural
-  </p>
-
-      </li>
-          <li>
-        
-
-
-  
-  
-  <p data-component-id="dsfr4drupal:tag" class="fr-tag">
-    Biodiversité
-  </p>
-
-      </li>
-      </ul>
-
-                            </div>
-                    <div class="fr-card__start fr-card__start--badge">
-                      <div class=" mb-2">
-              
-
-
-<p data-component-id="dsfr4drupal:badge" class="fr-badge">
-      En cours
-</p>
-
-            </div>
-                            </div>
-                    <div class="fr-card__start">
-          <p class="fr-card__detail">2026 - 2031</p>
-        </div>
-                    <div class="fr-card__details order-3 mt-3 pr-8">
-                        <div class="mb-2">
-                <p class="fr-card__detail fr-icon-map-pin-2-fill">Sao Tomé-et-Principe</p>
-              </div>
-                                  <div class="mb-2">
-                <p class="fr-card__detail fr-icon-money-euro-circle-fill">Montant du financement : 2 000 000 €</p>
-              </div>
-                  </div>
-                      </div>
-      </div>
-
-      <div class="fr-card__header" aria-hidden="true">
-      <div class="fr-card__img ">
-                      <img loading="lazy" src="https://www.afd.fr/sites/default/files/styles/715_x_402/public/2025-06/projets_fallback.png.webp?itok=5Y0Qsnbg" width="715" height="402" alt="Image Projets Fallback">
 
 
 
@@ -10987,6 +10974,92 @@
   <div class="fr-card__body ">
     <div class="fr-card__content">
       <h3 class="fr-card__title">
+                  <a href="https://www.afd.fr/fr/projets/politiques-locales-pour-la-conservation-de-amazonie-bolivienne" class="fr-card__link">Politiques locales pour la conservation de l’Amazonie bolivienne</a>
+              </h3>
+      
+              <div class="fr-card__start">
+                      
+  <div data-component-id="dsfr4drupal:tag-group" class="fr-tags-group">
+          
+
+
+  
+  
+  <p data-component-id="dsfr4drupal:tag" class="fr-tag">
+    Biodiversité
+  </p>
+
+      </div>
+
+                            </div>
+                    <div class="fr-card__start fr-card__start--badge">
+                      <div class=" mb-2">
+              
+
+
+<p data-component-id="dsfr4drupal:badge" class="fr-badge">
+      En cours
+</p>
+
+            </div>
+                            </div>
+                    <div class="fr-card__start">
+          <p class="fr-card__detail">2025 - 2028</p>
+        </div>
+                    <div class="fr-card__details order-3 mt-3 pr-8">
+                        <div class="mb-2">
+                <p class="fr-card__detail fr-icon-map-pin-2-fill">Bolivie</p>
+              </div>
+                                  <div class="mb-2">
+                <p class="fr-card__detail fr-icon-money-euro-circle-fill">Montant du financement : 1 000 000 €</p>
+              </div>
+                  </div>
+                      </div>
+      </div>
+
+      <div class="fr-card__header" aria-hidden="true">
+      <div class="fr-card__img ">
+                      <img loading="lazy" src="https://www.afd.fr/sites/default/files/styles/715_x_402/public/2026-12/politiques-locales-pour-la-conservation-de-lamazonie-bolivienne.jpg.webp?itok=bN85wA0H" width="715" height="402" alt>
+
+
+
+      </div>
+      
+    </div>
+  
+  </div>
+
+  </div>
+
+                </div>
+                              <div class="fr-col-12 fr-col-md-4">
+                  
+
+
+
+
+      
+
+          
+
+
+                       
+
+  
+
+  <div class="card-project__node h-full">
+    
+
+
+
+  
+
+
+
+<div data-component-id="afd_default_theme:card" class="fr-enlarge-link fr-card img-card-responsive">
+  <div class="fr-card__body ">
+    <div class="fr-card__content">
+      <h3 class="fr-card__title">
                   <a href="https://www.afd.fr/fr/projets/appui-hopital-general-de-reference-de-panzi" class="fr-card__link">Appui a l’hopital général de référence de Panzi </a>
               </h3>
       
@@ -11119,105 +11192,6 @@
       <div class="fr-card__header" aria-hidden="true">
       <div class="fr-card__img ">
                       <img loading="lazy" src="https://www.afd.fr/sites/default/files/styles/715_x_402/public/2026-12/appui-aux-femmes-et-aux-filles-comme-vecteur-de-resilience-des-territoires.jpg.webp?itok=dH41v0U7" width="715" height="402" alt>
-
-
-
-      </div>
-      
-    </div>
-  
-  </div>
-
-  </div>
-
-                </div>
-                              <div class="fr-col-12 fr-col-md-4">
-                  
-
-
-
-
-      
-
-          
-
-
-                       
-
-  
-
-  <div class="card-project__node h-full">
-    
-
-
-
-  
-
-
-
-<div data-component-id="afd_default_theme:card" class="fr-enlarge-link fr-card img-card-responsive">
-  <div class="fr-card__body ">
-    <div class="fr-card__content">
-      <h3 class="fr-card__title">
-                  <a href="https://www.afd.fr/fr/projets/appui-aux-filieres-agricoles-la-biodiversite-et-aux-forets-de-sao-tome-et-principe-bioflor" class="fr-card__link">Appui aux filières agricoles, à la biodiversité et aux forêts</a>
-              </h3>
-      
-              <div class="fr-card__start">
-                      
-  <ul data-component-id="dsfr4drupal:tag-group" class="fr-tags-group">
-          <li>
-        
-
-
-  
-  
-  <p data-component-id="dsfr4drupal:tag" class="fr-tag">
-    Agriculture et développement rural
-  </p>
-
-      </li>
-          <li>
-        
-
-
-  
-  
-  <p data-component-id="dsfr4drupal:tag" class="fr-tag">
-    Biodiversité
-  </p>
-
-      </li>
-      </ul>
-
-                            </div>
-                    <div class="fr-card__start fr-card__start--badge">
-                      <div class=" mb-2">
-              
-
-
-<p data-component-id="dsfr4drupal:badge" class="fr-badge">
-      En cours
-</p>
-
-            </div>
-                            </div>
-                    <div class="fr-card__start">
-          <p class="fr-card__detail">2026 - 2031</p>
-        </div>
-                    <div class="fr-card__details order-3 mt-3 pr-8">
-                        <div class="mb-2">
-                <p class="fr-card__detail fr-icon-map-pin-2-fill">Sao Tomé-et-Principe</p>
-              </div>
-                                  <div class="mb-2">
-                <p class="fr-card__detail fr-icon-money-euro-circle-fill">Montant du financement : 2 000 000 €</p>
-              </div>
-                  </div>
-                      </div>
-      </div>
-
-      <div class="fr-card__header" aria-hidden="true">
-      <div class="fr-card__img ">
-                      <img loading="lazy" src="https://www.afd.fr/sites/default/files/styles/715_x_402/public/2025-06/projets_fallback.png.webp?itok=5Y0Qsnbg" width="715" height="402" alt="Image Projets Fallback">
 
 
 
