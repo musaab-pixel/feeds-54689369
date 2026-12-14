@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 15:26:20 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 15:38:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الإسعاف والطوارئ: مصابان في قصف من مسيرة إسرائيلية على مواصي رفح جنوبي…]]></title>
+            <link>https://t.me/aljazeeraBrk/249292</link>
+            <guid isPermaLink="false">924f7d40e862ebe607dd10b019e29b40e88c6908721d13e991c3a89ee2efdb71</guid>
+            <pubDate>Mon, 14 Dec 2026 15:28:02 GMT</pubDate>
+            <description><![CDATA[مصدر في الإسعاف والطوارئ: مصابان في قصف من مسيرة إسرائيلية على مواصي رفح جنوبي قطاع غزة]]></description>
+            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ: مصابان في قصف من مسيرة إسرائيلية على مواصي رفح جنوبي قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[التحالف: إحباط محاولة اعتداء على أحد الأعيان المدنية في الرياض بمسيرة أطلقتها…]]></title>
             <link>https://t.me/aljazeeraBrk/249291</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 13 Dec 2026 11:23:02 GMT</pubDate>
             <description><![CDATA[مسؤول حكومي عراقي رفيع للجزيرة: الجانب الكردي متمسك بموقفه الرافض لدخول الجيش إلى إقليم كردستان]]></description>
             <content:encoded><![CDATA[مسؤول حكومي عراقي رفيع للجزيرة: الجانب الكردي متمسك بموقفه الرافض لدخول الجيش إلى إقليم كردستان]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مسؤول حكومي عراقي رفيع للجزيرة: دخول الجيش إقليم كردستان وضبط الحدود أبرز نقاط…]]></title>
-            <link>https://t.me/aljazeeraBrk/249092</link>
-            <guid isPermaLink="false">62085a43f2f41aacee3d68c093a5db750e4a07122225e31d13a2230f4172f2ac</guid>
-            <pubDate>Sun, 13 Dec 2026 11:22:02 GMT</pubDate>
-            <description><![CDATA[مسؤول حكومي عراقي رفيع للجزيرة: دخول الجيش إقليم كردستان وضبط الحدود أبرز نقاط الخلاف في جلسة الحوار الثانية]]></description>
-            <content:encoded><![CDATA[مسؤول حكومي عراقي رفيع للجزيرة: دخول الجيش إقليم كردستان وضبط الحدود أبرز نقاط الخلاف في جلسة الحوار الثانية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
