@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 02:10:03 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 02:21:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[هيئة التجارة البحرية البريطانية: إصابة ناقلة بمقذوف مجهول أثناء خروجها من هرمز…]]></title>
+            <link>https://t.me/aljazeeraBrk/249185</link>
+            <guid isPermaLink="false">bb338c5f86148657736a77a90406d76ef3790b0906834ce206f23d3b094ef8d3</guid>
+            <pubDate>Mon, 14 Dec 2026 02:15:02 GMT</pubDate>
+            <description><![CDATA[هيئة التجارة البحرية البريطانية: إصابة ناقلة بمقذوف مجهول أثناء خروجها من هرمز مما أدى لاندلاع حريق على متنها]]></description>
+            <content:encoded><![CDATA[هيئة التجارة البحرية البريطانية: إصابة ناقلة بمقذوف مجهول أثناء خروجها من هرمز مما أدى لاندلاع حريق على متنها]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجيش الكويتي: الدفاعات الجوية الكويتية تتصدى حاليا لهجمات طائرات مسيرة معادية]]></title>
             <link>https://t.me/aljazeeraBrk/249184</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 12 Dec 2026 12:22:03 GMT</pubDate>
             <description><![CDATA[الدفاع المدني السعوي: زوال الخطر عن محافظة فرسان]]></description>
             <content:encoded><![CDATA[الدفاع المدني السعوي: زوال الخطر عن محافظة فرسان]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وزير الإعلام اليمني: مصابون في استهداف مليشيا الحوثي الإرهابية مقر قوات خفر…]]></title>
-            <link>https://t.me/aljazeeraBrk/248985</link>
-            <guid isPermaLink="false">64c94323217d0b18c59271e997da61567643acbcde0b3e515600db66fbbc3414</guid>
-            <pubDate>Sat, 12 Dec 2026 12:22:02 GMT</pubDate>
-            <description><![CDATA[وزير الإعلام اليمني: مصابون في استهداف مليشيا الحوثي الإرهابية مقر قوات خفر السواحل بمديرية التواهي في عدن]]></description>
-            <content:encoded><![CDATA[وزير الإعلام اليمني: مصابون في استهداف مليشيا الحوثي الإرهابية مقر قوات خفر السواحل بمديرية التواهي في عدن]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
