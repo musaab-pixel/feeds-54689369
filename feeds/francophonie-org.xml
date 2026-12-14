@@ -4,10 +4,25 @@
         <title>francophonie.org</title>
         <link>https://www.francophonie.org/rss.xml</link>
         <description>RSS Factory feed "francophonie.org" (type: native)</description>
-        <lastBuildDate>Fri, 11 Dec 2026 12:15:35 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 11:44:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Intelligence artificielle, éthique et sécurité internationale : quels principes d'encadrement des nouvelles technologies militaires ?]]></title>
+            <link>https://www.francophonie.org/ia-ethique-quels-principes-d-encadrement-des-nouvelles-technologies-militaires-8846</link>
+            <guid isPermaLink="false">bca1401735061e6abe0ee35160d6b11b0e0ef3423cc08694de0ef040f89ce2f7</guid>
+            <pubDate>Mon, 14 Dec 2026 11:21:17 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Intelligence artificielle, éthique et sécurité internationale : quels principes d'encadrement des nouvelles technologies militaires ?</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">lun 14/12/2026 - 11:21</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Intelligence artificielle, éthique et sécurité internationale : quels principes d'encadrement des nouvelles technologies militaires ?</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">lun 14/12/2026 - 11:21</span>
+]]></content:encoded>
+            <author>skanderh</author>
+        </item>
         <item>
             <title><![CDATA[Gabon : l’OIF et TotalEnergies au service de l’autonomisation économique des femmes]]></title>
             <link>https://www.francophonie.org/gabon-l-oif-et-totalenergies-au-service-de-l-autonomisation-economique-des-femmes-8845</link>
@@ -6522,21 +6537,6 @@
             <content:encoded><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">#CAP Innovation 2026 : les 100 lauréats</span>
 <span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/index.php/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
 <span property="schema:dateCreated" content="2026-08-12T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">mer 12/08/2026 - 15:43</span>
-]]></content:encoded>
-            <author>skanderh</author>
-        </item>
-        <item>
-            <title><![CDATA[Vietnam : la première promotion des enseignant(e) volontaires]]></title>
-            <link>https://www.francophonie.org/vietnam-la-premiere-promotion-des-enseignante-volontaires-8625</link>
-            <guid isPermaLink="false">c179c532407dfa235fe4d1f6096e50806f072539e7e6c2425b90316c06c51077</guid>
-            <pubDate>Fri, 07 Aug 2026 15:43:13 GMT</pubDate>
-            <description><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Vietnam : la première promotion des enseignant(e) volontaires</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
-<span property="schema:dateCreated" content="2026-08-07T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">ven 07/08/2026 - 15:43</span>
-]]></description>
-            <content:encoded><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Vietnam : la première promotion des enseignant(e) volontaires</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/40" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">skanderh</span></span>
-<span property="schema:dateCreated" content="2026-08-07T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">ven 07/08/2026 - 15:43</span>
 ]]></content:encoded>
             <author>skanderh</author>
         </item>
