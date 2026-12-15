@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 15 Dec 2026 11:25:46 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 11:37:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسلة الجزيرة: اعتصام لأنصار حزب_الله أمام قصر العدل ببيروت احتجاجا على إحالة…]]></title>
+            <link>https://t.me/aljazeeraBrk/249461</link>
+            <guid isPermaLink="false">9e9de2cfdf942ad3e3d353dfd7e31a8c6db0ba84217848d82bc2b29d230de237</guid>
+            <pubDate>Tue, 15 Dec 2026 11:30:05 GMT</pubDate>
+            <description><![CDATA[مراسلة الجزيرة: اعتصام لأنصار حزب_الله أمام قصر العدل ببيروت احتجاجا على إحالة قضية ضهر البيدر للمجلس العدلي]]></description>
+            <content:encoded><![CDATA[مراسلة الجزيرة: اعتصام لأنصار حزب_الله أمام قصر العدل ببيروت احتجاجا على إحالة قضية ضهر البيدر للمجلس العدلي]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[حركة النهضة: نطالب بالإفراج فورا عن الغنوشي والمعتقلين السياسيين ووضع حد…]]></title>
             <link>https://t.me/aljazeeraBrk/249460</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 14 Dec 2026 12:37:02 GMT</pubDate>
             <description><![CDATA[بيان حكومي عراقي: لجنة مشتركة بين العراق والكويت ستبدأ أعمالها خلال أيام وترفع توصياتها لقيادتي البلدين]]></description>
             <content:encoded><![CDATA[بيان حكومي عراقي: لجنة مشتركة بين العراق والكويت ستبدأ أعمالها خلال أيام وترفع توصياتها لقيادتي البلدين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس الوزراء العراقي: حريصون على معالجة القضايا العالقة مع الكويت وندعو إلى…]]></title>
-            <link>https://t.me/aljazeeraBrk/249261</link>
-            <guid isPermaLink="false">7ac79a59d7335b15d0faf262e6d2325a8f2cd35f3b5d760d9e3e8fdc0cdc46d9</guid>
-            <pubDate>Mon, 14 Dec 2026 12:36:02 GMT</pubDate>
-            <description><![CDATA[رئيس الوزراء العراقي: حريصون على معالجة القضايا العالقة مع الكويت وندعو إلى حلول توافقية تضمن مصالح البلدين]]></description>
-            <content:encoded><![CDATA[رئيس الوزراء العراقي: حريصون على معالجة القضايا العالقة مع الكويت وندعو إلى حلول توافقية تضمن مصالح البلدين]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
