@@ -4,7 +4,7 @@
         <title>emhrf.org</title>
         <link>https://emhrf.org/feed/</link>
         <description>RSS Factory feed "emhrf.org" (type: native)</description>
-        <lastBuildDate>Fri, 24 Jul 2026 07:28:09 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 14:13:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -34,7 +34,7 @@
             <link>https://emhrf.org/secretariat-2/</link>
             <guid isPermaLink="false">f893ba2d0d0883cee33726403f4edb981f6a024da130bc32ed29f0d6e7e77226</guid>
             <pubDate>Fri, 20 Apr 2018 13:09:03 GMT</pubDate>
-            <description><![CDATA[<h4><img fetchpriority="high" decoding="async" class=" wp-image-1276 aligncenter" src="http://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1-300x245.jpg" alt="" width="370" height="302" srcset="https://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1-300x245.jpg 300w, https://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1.jpg 573w" sizes="(max-width: 370px) 100vw, 370px" /></h4>
+            <description><![CDATA[<h4><img decoding="async" class=" wp-image-1276 aligncenter" src="http://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1-300x245.jpg" alt="" width="370" height="302" srcset="https://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1-300x245.jpg 300w, https://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1.jpg 573w" sizes="(max-width: 370px) 100vw, 370px" /></h4>
 <h4>Programme staff</h4>
 <hr />
 <p><a style="color: #4b637b;" href="mailto:asc@emhrf.org">Programme Director</a></p>
@@ -55,7 +55,7 @@
 <p><a style="color: #4b637b;" href="mailto:sk@emhrf.org">Grants Administrator</a></p>
 <p>&nbsp;</p>
 ]]></description>
-            <content:encoded><![CDATA[<h4><img fetchpriority="high" decoding="async" class=" wp-image-1276 aligncenter" src="http://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1-300x245.jpg" alt="" width="370" height="302" srcset="https://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1-300x245.jpg 300w, https://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1.jpg 573w" sizes="(max-width: 370px) 100vw, 370px" /></h4>
+            <content:encoded><![CDATA[<h4><img decoding="async" class=" wp-image-1276 aligncenter" src="http://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1-300x245.jpg" alt="" width="370" height="302" srcset="https://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1-300x245.jpg 300w, https://emhrf.org/wp-content/uploads/2018/04/ico-secre-300x245-1.jpg 573w" sizes="(max-width: 370px) 100vw, 370px" /></h4>
 <h4>Programme staff</h4>
 <hr />
 <p><a style="color: #4b637b;" href="mailto:asc@emhrf.org">Programme Director</a></p>
@@ -83,7 +83,8 @@
             <link>https://emhrf.org/board-2/</link>
             <guid isPermaLink="false">f1e553c837cd9a2bde905517ff04fad576f234f353d6932ebdb17c0416a9937e</guid>
             <pubDate>Fri, 20 Apr 2018 12:18:25 GMT</pubDate>
-            <description><![CDATA[<p><strong>The Board is the highest authority of the Foundation and is in charge of</strong>:</p>
+            <description><![CDATA[<p><img fetchpriority="high" decoding="async" class="aligncenter wp-image-3615 size-medium" src="https://emhrf.org/wp-content/uploads/2018/04/Board-icon-300x300.png" alt="" width="300" height="300" /></p>
+<p><strong>The Board is the highest authority of the Foundation and is in charge of</strong>:</p>
 <ul>
 <li>All decisions on grants</li>
 <li>The implementation of the objectives and statutes of the Foundation.</li>
@@ -110,8 +111,8 @@
 </td>
 </tr>
 <tr class="hide_vp">
-<td width="379"><strong>Name</strong></p>
-<p><span style="font-weight: 400;">Description</span></td>
+<td width="379"><strong>Sara Guillet</strong></p>
+<p>Consultant in human rights project design, monitoring and evaluation, former Representative of the International Federation for Human Rights (FIDH) to the United Nations in Geneva, France.</td>
 <td width="93"></td>
 </tr>
 <tr>
@@ -136,17 +137,12 @@
 </tr>
 <tr>
 <td><strong>Mariah Al Abdeh</strong></p>
-<p>Former Executive Director of Women Now for Development, Recipient of the Award of Feminine Success in France in 2016, Syria.</td>
+<p>Chief Programme Officer of the Resilio Fund, Former Executive Director of Women Now for Development, Recipient of the Award of Feminine Success in France in 2016, Syria.</td>
 <td></td>
 </tr>
 <tr>
-<td><strong>Saïd Benarbia</strong></p>
-<p>Jurist and Director of the Middle East and North Africa Programme of the International Commission of Jurists (ICJ), Morocco.</td>
-<td></td>
-</tr>
-<tr>
-<td><strong>Sara Guillet</strong></p>
-<p>Consultant in human rights project design, monitoring and evaluation, former Representative of the International Federation for Human Rights (FIDH) to the United Nations in Geneva, France.</td>
+<td><strong>Ghita El Khyari</strong></p>
+<p>Writer, Independent Consultant and Former Head of the United Nations Women’s Peace and Humanitarian Fund (WPHF), Morocco.</td>
 <td></td>
 </tr>
 <tr>
@@ -157,6 +153,11 @@
 <tr>
 <td><strong>Malek Kefif</strong></p>
 <p>Member of the National Commission for the Fight against Human Trafficking in Tunisia, former Member of the High Council for Human Rights and Fundamental Freedoms 2012-2014, former Member of the Executive Committee of the Tunisian Forum for Economic and Social Rights (FTDES) 2015-2018 and founding member of the association Amal for the family and the child, Tunisia.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Catherine Marchi-Uhel</strong></p>
+<p>Former Head of the International, Impartial and Independent Mechanism for Syria (IIIM), former Ombudsperson to the ISIL (Da’esh) and Al-Qaida Sanctions Committee of the UN Security Council, former Head of Chambers of the International Criminal Tribunal for the former Yugoslavia (ICTY), former judge, France.</td>
 <td></td>
 </tr>
 </tbody>
@@ -174,7 +175,7 @@
 <tbody>
 <tr>
 <td width="379"><strong>Habib Nassar</strong></p>
-<p>Lawyer and Senior Human Rights Officer at the Independent Institution for Missing Persons in the Syrian Arab Republic, former Director of Policy and Research at Impunity Watch, Lebanon.</td>
+<p>Lawyer, International Justice Expert and Independent Consultant, former Senior Human Rights Officer at the Independent Institution for Missing Persons in the Syrian Arab Republic (IIMP), former Director of Policy and Research at Impunity Watch, Lebanon.</td>
 <td width="93">
 <div align="left"></div>
 </td>
@@ -186,17 +187,6 @@
 <tr>
 <td width="379"><strong>Leila Rhiwi</strong></p>
 <p>Former Representative UN Women Multi-Country Office for the Maghreb, former President of the Democratic Association of Moroccan Women (ADFM), Morocco.</td>
-<td width="94">
-<div align="left"></div>
-</td>
-</tr>
-</tbody>
-</table>
-<table border="0" width="482">
-<tbody>
-<tr>
-<td width="379"><strong>Lynn Welchman</strong></p>
-<p>Professor of Law at the School of Oriental and African Studies (SOAS, University of London), Member of the Commission of Inquiry on the Syrian Arab Republic, member of the Board at the International Centre for the Legal Protection of Human Rights, United Kingdom.</td>
 <td width="94">
 <div align="left"></div>
 </td>
@@ -204,7 +194,8 @@
 </tbody>
 </table>
 ]]></description>
-            <content:encoded><![CDATA[<p><strong>The Board is the highest authority of the Foundation and is in charge of</strong>:</p>
+            <content:encoded><![CDATA[<p><img fetchpriority="high" decoding="async" class="aligncenter wp-image-3615 size-medium" src="https://emhrf.org/wp-content/uploads/2018/04/Board-icon-300x300.png" alt="" width="300" height="300" /></p>
+<p><strong>The Board is the highest authority of the Foundation and is in charge of</strong>:</p>
 <ul>
 <li>All decisions on grants</li>
 <li>The implementation of the objectives and statutes of the Foundation.</li>
@@ -231,8 +222,8 @@
 </td>
 </tr>
 <tr class="hide_vp">
-<td width="379"><strong>Name</strong></p>
-<p><span style="font-weight: 400;">Description</span></td>
+<td width="379"><strong>Sara Guillet</strong></p>
+<p>Consultant in human rights project design, monitoring and evaluation, former Representative of the International Federation for Human Rights (FIDH) to the United Nations in Geneva, France.</td>
 <td width="93"></td>
 </tr>
 <tr>
@@ -257,17 +248,12 @@
 </tr>
 <tr>
 <td><strong>Mariah Al Abdeh</strong></p>
-<p>Former Executive Director of Women Now for Development, Recipient of the Award of Feminine Success in France in 2016, Syria.</td>
+<p>Chief Programme Officer of the Resilio Fund, Former Executive Director of Women Now for Development, Recipient of the Award of Feminine Success in France in 2016, Syria.</td>
 <td></td>
 </tr>
 <tr>
-<td><strong>Saïd Benarbia</strong></p>
-<p>Jurist and Director of the Middle East and North Africa Programme of the International Commission of Jurists (ICJ), Morocco.</td>
-<td></td>
-</tr>
-<tr>
-<td><strong>Sara Guillet</strong></p>
-<p>Consultant in human rights project design, monitoring and evaluation, former Representative of the International Federation for Human Rights (FIDH) to the United Nations in Geneva, France.</td>
+<td><strong>Ghita El Khyari</strong></p>
+<p>Writer, Independent Consultant and Former Head of the United Nations Women’s Peace and Humanitarian Fund (WPHF), Morocco.</td>
 <td></td>
 </tr>
 <tr>
@@ -278,6 +264,11 @@
 <tr>
 <td><strong>Malek Kefif</strong></p>
 <p>Member of the National Commission for the Fight against Human Trafficking in Tunisia, former Member of the High Council for Human Rights and Fundamental Freedoms 2012-2014, former Member of the Executive Committee of the Tunisian Forum for Economic and Social Rights (FTDES) 2015-2018 and founding member of the association Amal for the family and the child, Tunisia.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Catherine Marchi-Uhel</strong></p>
+<p>Former Head of the International, Impartial and Independent Mechanism for Syria (IIIM), former Ombudsperson to the ISIL (Da’esh) and Al-Qaida Sanctions Committee of the UN Security Council, former Head of Chambers of the International Criminal Tribunal for the former Yugoslavia (ICTY), former judge, France.</td>
 <td></td>
 </tr>
 </tbody>
@@ -295,7 +286,7 @@
 <tbody>
 <tr>
 <td width="379"><strong>Habib Nassar</strong></p>
-<p>Lawyer and Senior Human Rights Officer at the Independent Institution for Missing Persons in the Syrian Arab Republic, former Director of Policy and Research at Impunity Watch, Lebanon.</td>
+<p>Lawyer, International Justice Expert and Independent Consultant, former Senior Human Rights Officer at the Independent Institution for Missing Persons in the Syrian Arab Republic (IIMP), former Director of Policy and Research at Impunity Watch, Lebanon.</td>
 <td width="93">
 <div align="left"></div>
 </td>
@@ -307,17 +298,6 @@
 <tr>
 <td width="379"><strong>Leila Rhiwi</strong></p>
 <p>Former Representative UN Women Multi-Country Office for the Maghreb, former President of the Democratic Association of Moroccan Women (ADFM), Morocco.</td>
-<td width="94">
-<div align="left"></div>
-</td>
-</tr>
-</tbody>
-</table>
-<table border="0" width="482">
-<tbody>
-<tr>
-<td width="379"><strong>Lynn Welchman</strong></p>
-<p>Professor of Law at the School of Oriental and African Studies (SOAS, University of London), Member of the Commission of Inquiry on the Syrian Arab Republic, member of the Board at the International Centre for the Legal Protection of Human Rights, United Kingdom.</td>
 <td width="94">
 <div align="left"></div>
 </td>
@@ -416,13 +396,13 @@
             <link>https://emhrf.org/ariadne/</link>
             <guid isPermaLink="false">7e907e0b6ea4bf60a33353e3bc5920fc58c61db48830c66a96b992cf2b2bd7f0</guid>
             <pubDate>Sun, 15 Apr 2018 02:07:24 GMT</pubDate>
-            <description><![CDATA[<p style="text-align: center;"><img decoding="async" class="alignnone size-full wp-image-428" src="http://emhrf.org/wp-content/uploads/2018/04/207x42xclip_image001.jpg.pagespeed.ic_.1ukU8WXD8t.jpg" alt="" width="207" height="42" /></p>
+            <description><![CDATA[<p style="text-align: center;"><img loading="lazy" decoding="async" class="alignnone size-full wp-image-428" src="http://emhrf.org/wp-content/uploads/2018/04/207x42xclip_image001.jpg.pagespeed.ic_.1ukU8WXD8t.jpg" alt="" width="207" height="42" /></p>
 <p>The Foundation has been a member of the <strong>European Human Rights Funders (Ariadne) </strong>since 2011.</p>
 <p>Ariadne was created by a number of European foundations in 2010 in an effort to facilitate coordination among decision-makers, donors and foundations with both a general and a specific interest in human rights issues and, more broadly, social justice issues.</p>
 <p>The network currently has more than 150 members in Europe, main bases in the United Kingdom and in the Netherlands.</p>
 <p>More information on: <a href="http://ariadne-network.eu/" target="_blank" rel="noopener">http://ariadne-network.eu</a></p>
 ]]></description>
-            <content:encoded><![CDATA[<p style="text-align: center;"><img decoding="async" class="alignnone size-full wp-image-428" src="http://emhrf.org/wp-content/uploads/2018/04/207x42xclip_image001.jpg.pagespeed.ic_.1ukU8WXD8t.jpg" alt="" width="207" height="42" /></p>
+            <content:encoded><![CDATA[<p style="text-align: center;"><img loading="lazy" decoding="async" class="alignnone size-full wp-image-428" src="http://emhrf.org/wp-content/uploads/2018/04/207x42xclip_image001.jpg.pagespeed.ic_.1ukU8WXD8t.jpg" alt="" width="207" height="42" /></p>
 <p>The Foundation has been a member of the <strong>European Human Rights Funders (Ariadne) </strong>since 2011.</p>
 <p>Ariadne was created by a number of European foundations in 2010 in an effort to facilitate coordination among decision-makers, donors and foundations with both a general and a specific interest in human rights issues and, more broadly, social justice issues.</p>
 <p>The network currently has more than 150 members in Europe, main bases in the United Kingdom and in the Netherlands.</p>
@@ -478,6 +458,25 @@
 </li>
 </ul>
 <p>In 2015 the working group re-edited its <a href="http://emhrf.org/wp-content/uploads/2018/04/Directory-Emergency-Response-Grants-2015_eng.pdf"><strong>directory of emergency response mech</strong><strong>anisms</strong></a> to assist human rights defenders and NGOs in need of urgent support in the Arab world and elsewhere.</p>
+]]></content:encoded>
+            <author>EMHRF Admin</author>
+        </item>
+        <item>
+            <title><![CDATA[Statutes]]></title>
+            <link>https://emhrf.org/statutes/</link>
+            <guid isPermaLink="false">30cc0e6784d3d3383203d168be33d40c0fb842a176d83a1ddbb2e13dcbe7755f</guid>
+            <pubDate>Sun, 15 Apr 2018 01:55:44 GMT</pubDate>
+            <description><![CDATA[<p><strong>The statutes of the Foundation have been adopted and signed at its founding meeting on 26 November 2004, and amended in 2006, 2009, 2016 and 2026.</strong></p>
+<p>The Danish civil authorities (<em>Civilstyrelsen</em>) approved these amendments.</p>
+<p>&nbsp;</p>
+<p style="text-align: center;">To read the <strong>statutes</strong>, please open this <strong><a href="https://emhrf.org/wp-content/uploads/2026/11/EMHRF-Statutes_March-2026.pdf">link</a></strong>.</p>
+<p>&nbsp;</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>The statutes of the Foundation have been adopted and signed at its founding meeting on 26 November 2004, and amended in 2006, 2009, 2016 and 2026.</strong></p>
+<p>The Danish civil authorities (<em>Civilstyrelsen</em>) approved these amendments.</p>
+<p>&nbsp;</p>
+<p style="text-align: center;">To read the <strong>statutes</strong>, please open this <strong><a href="https://emhrf.org/wp-content/uploads/2026/11/EMHRF-Statutes_March-2026.pdf">link</a></strong>.</p>
+<p>&nbsp;</p>
 ]]></content:encoded>
             <author>EMHRF Admin</author>
         </item>
