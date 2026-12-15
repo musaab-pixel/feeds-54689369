@@ -4,10 +4,28 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 15 Dec 2026 06:38:38 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 06:50:01 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الهلال الأحمر الفلسطيني: استشهاد فلسطيني عقب اعتقاله من قبل جيش الاحتلال في…]]></title>
+            <link>https://t.me/aljazeeraBrk/249422</link>
+            <guid isPermaLink="false">b03c256a684017eb287c06945f002a44239c291f253aa9a4db20cda2332d8fc0</guid>
+            <pubDate>Tue, 15 Dec 2026 06:43:02 GMT</pubDate>
+            <description><![CDATA[الهلال الأحمر الفلسطيني: استشهاد فلسطيني عقب اعتقاله من قبل جيش الاحتلال في مخيم بلاطة بمدينة نابلس شمال الضفة]]></description>
+            <content:encoded><![CDATA[الهلال الأحمر الفلسطيني: استشهاد فلسطيني عقب اعتقاله من قبل جيش الاحتلال في مخيم بلاطة بمدينة نابلس شمال الضفة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
+        <item>
+            <title><![CDATA[الهلال الأحمر الفلسطيني: طواقمنا في نابلس تسلمت من قوات الاحتلال فلسطينيا كان…]]></title>
+            <link>https://t.me/aljazeeraBrk/249421</link>
+            <guid isPermaLink="false">8a0865f4ec15f784fa2a01b08a2c2bf79d638e330a75d3fdffbac300fa5bac64</guid>
+            <pubDate>Tue, 15 Dec 2026 06:40:01 GMT</pubDate>
+            <description><![CDATA[الهلال الأحمر الفلسطيني: طواقمنا في نابلس تسلمت من قوات الاحتلال فلسطينيا كان معتقلا لديها بحالة خطرة]]></description>
+            <content:encoded><![CDATA[الهلال الأحمر الفلسطيني: طواقمنا في نابلس تسلمت من قوات الاحتلال فلسطينيا كان معتقلا لديها بحالة خطرة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الحكومية اليمنية: الطائرات الحربية تشن 4 غارات وتستهدف تجمعات لجماعة…]]></title>
             <link>https://t.me/aljazeeraBrk/249420</link>
@@ -1788,24 +1806,6 @@
             <pubDate>Mon, 14 Dec 2026 09:04:01 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: الاحتلال يهدم بناية سكنية في مدينة نابلس شمالي الضفة الغربية]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: الاحتلال يهدم بناية سكنية في مدينة نابلس شمالي الضفة الغربية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[نادي الأسير الفلسطيني: الاحتلال الإسرائيلي نفذ 120 اعتقالا وتحقيقا ميدانيا في…]]></title>
-            <link>https://t.me/aljazeeraBrk/249222</link>
-            <guid isPermaLink="false">807b0e56a43b6a66c9eec9d6cd0e722f8d14697464373d4f3fa697e45210770a</guid>
-            <pubDate>Mon, 14 Dec 2026 09:03:02 GMT</pubDate>
-            <description><![CDATA[نادي الأسير الفلسطيني: الاحتلال الإسرائيلي نفذ 120 اعتقالا وتحقيقا ميدانيا في الضفة الغربية اليوم]]></description>
-            <content:encoded><![CDATA[نادي الأسير الفلسطيني: الاحتلال الإسرائيلي نفذ 120 اعتقالا وتحقيقا ميدانيا في الضفة الغربية اليوم]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الإذاعة الإسرائيلية: مؤيدون لنتنياهو يتجمعون قبالة ديوان رئاسة الوزراء تزامنا…]]></title>
-            <link>https://t.me/aljazeeraBrk/249221</link>
-            <guid isPermaLink="false">30458d499d76c21fb631e25039c2dac3e483a748ef9195d8250ea5490d054876</guid>
-            <pubDate>Mon, 14 Dec 2026 08:01:02 GMT</pubDate>
-            <description><![CDATA[الإذاعة الإسرائيلية: مؤيدون لنتنياهو يتجمعون قبالة ديوان رئاسة الوزراء تزامنا مع الجلسة الأولى لحكومة آيزنكوت]]></description>
-            <content:encoded><![CDATA[الإذاعة الإسرائيلية: مؤيدون لنتنياهو يتجمعون قبالة ديوان رئاسة الوزراء تزامنا مع الجلسة الأولى لحكومة آيزنكوت]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
