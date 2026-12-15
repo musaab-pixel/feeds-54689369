@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Tue, 15 Dec 2026 10:28:10 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 10:51:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: انفجارات تهز مدينة عدن]]></title>
+            <link>https://t.me/aljazeeraBrk/249457</link>
+            <guid isPermaLink="false">38a11955e399bcb88ab0754b4c0358a181056363231e058404c6cd980cbb1bcc</guid>
+            <pubDate>Tue, 15 Dec 2026 10:44:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: انفجارات تهز مدينة عدن]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: انفجارات تهز مدينة عدن]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الشركة السورية للكهرباء: 📌بدء أعمال إنشاء محطة جسر الحج الجديدة لتغذية مناطق…]]></title>
             <link>https://t.me/HalabTodayTV/143982</link>
@@ -1967,15 +1976,6 @@
             <pubDate>Mon, 14 Dec 2026 18:01:01 GMT</pubDate>
             <description><![CDATA[رئيسة الوزراء الإيطالية: نعرب عن تضامننا الكامل مع دول الخليج التي تعرضت لهجمات خلال الأشهر الأخيرة]]></description>
             <content:encoded><![CDATA[رئيسة الوزراء الإيطالية: نعرب عن تضامننا الكامل مع دول الخليج التي تعرضت لهجمات خلال الأشهر الأخيرة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيسة الوزراء الإيطالية: الغزو الروسي لأوكرانيا عرض إمدادات الحبوب لنصف سكان…]]></title>
-            <link>https://t.me/aljazeeraBrk/249345</link>
-            <guid isPermaLink="false">dbb31ab05f1c87cf19c55c147f8497c19aea12654ab47b8cdb9386b5130a13eb</guid>
-            <pubDate>Mon, 14 Dec 2026 18:00:02 GMT</pubDate>
-            <description><![CDATA[رئيسة الوزراء الإيطالية: الغزو الروسي لأوكرانيا عرض إمدادات الحبوب لنصف سكان العالم للخطر]]></description>
-            <content:encoded><![CDATA[رئيسة الوزراء الإيطالية: الغزو الروسي لأوكرانيا عرض إمدادات الحبوب لنصف سكان العالم للخطر]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

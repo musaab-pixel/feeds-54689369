@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 15 Dec 2026 10:05:19 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 10:51:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: انفجارات تهز مدينة عدن]]></title>
+            <link>https://t.me/aljazeeraBrk/249457</link>
+            <guid isPermaLink="false">38a11955e399bcb88ab0754b4c0358a181056363231e058404c6cd980cbb1bcc</guid>
+            <pubDate>Tue, 15 Dec 2026 10:44:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: انفجارات تهز مدينة عدن]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: انفجارات تهز مدينة عدن]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[التحالف: الدفاعات الجوية اعترضت 3 مسيرات أطلقتها المليشيا الحوثية الإرهابية…]]></title>
             <link>https://t.me/aljazeeraBrk/249456</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 14 Dec 2026 12:27:02 GMT</pubDate>
             <description><![CDATA[وزير الأمن القومي الإسرائيلي: لجنة التحقيق في أحداث 7 أكتوبر ستوفر إجابات للإسرائيليين]]></description>
             <content:encoded><![CDATA[وزير الأمن القومي الإسرائيلي: لجنة التحقيق في أحداث 7 أكتوبر ستوفر إجابات للإسرائيليين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[يديعوت أحرونوت عن آيزنكوت خلال لقائه عائلات قتلى 7 أكتوبر: تشكيل لجنة التحقيق…]]></title>
-            <link>https://t.me/aljazeeraBrk/249257</link>
-            <guid isPermaLink="false">9c6c431cd7a161538fc6a92c4142e7044269a191c0121187616a49dfd32ab243</guid>
-            <pubDate>Mon, 14 Dec 2026 12:26:02 GMT</pubDate>
-            <description><![CDATA[يديعوت أحرونوت عن آيزنكوت خلال لقائه عائلات قتلى 7 أكتوبر: تشكيل لجنة التحقيق نابع من المسؤولية عن فهم ما جرى]]></description>
-            <content:encoded><![CDATA[يديعوت أحرونوت عن آيزنكوت خلال لقائه عائلات قتلى 7 أكتوبر: تشكيل لجنة التحقيق نابع من المسؤولية عن فهم ما جرى]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
