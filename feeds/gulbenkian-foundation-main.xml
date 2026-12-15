@@ -4,10 +4,189 @@
         <title>gulbenkian.pt</title>
         <link>https://gulbenkian.pt/en/</link>
         <description>RSS Factory feed "gulbenkian.pt" (type: website)</description>
-        <lastBuildDate>Sat, 12 Dec 2026 12:11:08 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 00:08:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Ma_Jara 31 Mar 2027 / 20:00]]></title>
+            <link>https://gulbenkian.pt/en/agenda/ma_jara/</link>
+            <guid isPermaLink="false">7e07f7eec2316d96848ed44e5a7eaf3d04a5a22c367279d390f2abb77e12d894</guid>
+            <pubDate>Wed, 31 Mar 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[<h2 class="assist">Event Slider</h2>
+<h4 class="assist">Date</h4>
+<ul class="fcg-event-schedule">
+					<li class="fcg-event-schedule__item">
+						<span x-cloak="" x-show="isCancelled()">
+							<span x-bind="sessionStartTime">
+								20:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Cancelled							</span>
+						</span>
+						<span x-cloak="" x-show="isSoldOut()">
+							<span x-bind="sessionStartTime">
+								20:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Sold out							</span>
+						</span>
+						<span x-show="!isSoldOut()">
+															<span x-bind="sessionDuration">
+									Wednesday, 20:00								</span>
+													</span>
+					</li>
+				</ul>
+<h4 class="assist">Location</h4>
+<h4 class="assist">Pricing</h4>
+<p>10% – Cartão Gulbenkian</p>
+<ul class="fcg-list-unstyled">
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Quatuor Béla									</span>
+										</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Constance Ronzatti									</span>
+											<span class="tw-ml-xs tw-text-sm">Violin</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Frédéric Aurier									</span>
+											<span class="tw-ml-xs tw-text-sm">Violin</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Paul-Julian Quillier									</span>
+											<span class="tw-ml-xs tw-text-sm">Viola</span>
+							</li>
+					<li class="tw-mb-md">
+							<span class="tw-mb-0 tw-text-lg">
+											Alexa Ciciretti									</span>
+											<span class="tw-ml-xs tw-text-sm">Cello</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Duo Sabîl									</span>
+										</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Ahmad Al Khatib									</span>
+											<span class="tw-ml-xs tw-text-sm">Oud</span>
+							</li>
+					<li class="tw-mb-md">
+							<span class="tw-mb-0 tw-text-lg">
+											Youssef Hbeisch									</span>
+											<span class="tw-ml-xs tw-text-sm">Percussion</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Laila Mahmoud									</span>
+											<span class="tw-ml-xs tw-text-sm">Kanun</span>
+							</li>
+					<li class="tw-mb-md">
+							<span class="tw-mb-0 tw-text-lg">
+											Moslem Rahal									</span>
+											<span class="tw-ml-xs tw-text-sm">Ney</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Max Bruckert									</span>
+											<span class="tw-ml-xs tw-text-sm">Sound Engineer</span>
+							</li>
+			</ul>
+<p>Ma_Jara, the name given to this encounter between European and Eastern music, derives from the Arabic word majarah (galaxy). Following an earlier project entitled Jadayel, in which Quatuor Béla joined Palestinian musicians Ahmad Al Khatib (oud) and Youssef Hbeisch (percussion), the experience is now expanded with the addition of two further Middle Eastern instruments – the nay and the qanun. As before, Ma_Jara is a space for discovery between cultures, strengthening artistic and human connections and opening a path towards harmony among peoples.</p>
+<h3 class="fcg-sponsors__title">Sponsor Gulbenkian Music</h3>
+<p class="tw-text-xs tw-mb-0">
+		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>]]></description>
+            <content:encoded><![CDATA[<h2 class="assist">Event Slider</h2>
+<h4 class="assist">Date</h4>
+<ul class="fcg-event-schedule">
+					<li class="fcg-event-schedule__item">
+						<span x-cloak="" x-show="isCancelled()">
+							<span x-bind="sessionStartTime">
+								20:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Cancelled							</span>
+						</span>
+						<span x-cloak="" x-show="isSoldOut()">
+							<span x-bind="sessionStartTime">
+								20:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Sold out							</span>
+						</span>
+						<span x-show="!isSoldOut()">
+															<span x-bind="sessionDuration">
+									Wednesday, 20:00								</span>
+													</span>
+					</li>
+				</ul>
+<h4 class="assist">Location</h4>
+<h4 class="assist">Pricing</h4>
+<p>10% – Cartão Gulbenkian</p>
+<ul class="fcg-list-unstyled">
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Quatuor Béla									</span>
+										</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Constance Ronzatti									</span>
+											<span class="tw-ml-xs tw-text-sm">Violin</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Frédéric Aurier									</span>
+											<span class="tw-ml-xs tw-text-sm">Violin</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Paul-Julian Quillier									</span>
+											<span class="tw-ml-xs tw-text-sm">Viola</span>
+							</li>
+					<li class="tw-mb-md">
+							<span class="tw-mb-0 tw-text-lg">
+											Alexa Ciciretti									</span>
+											<span class="tw-ml-xs tw-text-sm">Cello</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Duo Sabîl									</span>
+										</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Ahmad Al Khatib									</span>
+											<span class="tw-ml-xs tw-text-sm">Oud</span>
+							</li>
+					<li class="tw-mb-md">
+							<span class="tw-mb-0 tw-text-lg">
+											Youssef Hbeisch									</span>
+											<span class="tw-ml-xs tw-text-sm">Percussion</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Laila Mahmoud									</span>
+											<span class="tw-ml-xs tw-text-sm">Kanun</span>
+							</li>
+					<li class="tw-mb-md">
+							<span class="tw-mb-0 tw-text-lg">
+											Moslem Rahal									</span>
+											<span class="tw-ml-xs tw-text-sm">Ney</span>
+							</li>
+					<li class="tw-mb-xs">
+							<span class="tw-mb-0 tw-text-lg">
+											Max Bruckert									</span>
+											<span class="tw-ml-xs tw-text-sm">Sound Engineer</span>
+							</li>
+			</ul>
+<p>Ma_Jara, the name given to this encounter between European and Eastern music, derives from the Arabic word majarah (galaxy). Following an earlier project entitled Jadayel, in which Quatuor Béla joined Palestinian musicians Ahmad Al Khatib (oud) and Youssef Hbeisch (percussion), the experience is now expanded with the addition of two further Middle Eastern instruments – the nay and the qanun. As before, Ma_Jara is a space for discovery between cultures, strengthening artistic and human connections and opening a path towards harmony among peoples.</p>
+<h3 class="fcg-sponsors__title">Sponsor Gulbenkian Music</h3>
+<p class="tw-text-xs tw-mb-0">
+		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>]]></content:encoded>
+            <enclosure url="https://gulbenkian.pt/wp-content/uploads/sites/3/2026/05/59_jadayel_SebastienMoritz_SD_4x3-1-576x432.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[St Matthew Passion 24 Mar 2027 / 19:00]]></title>
             <link>https://gulbenkian.pt/en/agenda/st-matthew-passion-4/</link>
