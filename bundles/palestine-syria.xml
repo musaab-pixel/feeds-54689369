@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Wed, 16 Dec 2026 22:18:49 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 22:30:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف مفرق المخا بمديرية موزع في…]]></title>
+            <link>https://t.me/aljazeeraBrk/249827</link>
+            <guid isPermaLink="false">c5593bd2288bb6c054b041214641c147fdd5db2f6b97217c0f6c30df80ce7a76</guid>
+            <pubDate>Wed, 16 Dec 2026 22:26:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف مفرق المخا بمديرية موزع في تعز]]></description>
+            <content:encoded><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف مفرق المخا بمديرية موزع في تعز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الخارجية البرتغالية: 📌البرتغال تعرب عن أسفها لوفاة جنود نيباليين من قوات حفظ…]]></title>
             <link>https://t.me/HalabTodayTV/144048</link>
@@ -2264,15 +2273,6 @@ function init(){q(document,'.mfg').forEach(function(c){
             <pubDate>Wed, 16 Dec 2026 13:50:02 GMT</pubDate>
             <description><![CDATA[بيان حكومي عراقي: الاعتداءات طالت ناقلات متعاقدة مع شركة تسويق النفط العراقية]]></description>
             <content:encoded><![CDATA[بيان حكومي عراقي: الاعتداءات طالت ناقلات متعاقدة مع شركة تسويق النفط العراقية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[بيان حكومي عراقي: استهداف ناقلات النفط تجاوز خطير على السيادة وتهديد مباشر…]]></title>
-            <link>https://t.me/aljazeeraBrk/249713</link>
-            <guid isPermaLink="false">977382ada7f4383d5af5aed6f9a500cae11ff4f75bd3ab14fca839f7c919a073</guid>
-            <pubDate>Wed, 16 Dec 2026 13:50:02 GMT</pubDate>
-            <description><![CDATA[بيان حكومي عراقي: استهداف ناقلات النفط تجاوز خطير على السيادة  وتهديد مباشر للأمن الاقتصادي وللملاحة البحرية]]></description>
-            <content:encoded><![CDATA[بيان حكومي عراقي: استهداف ناقلات النفط تجاوز خطير على السيادة  وتهديد مباشر للأمن الاقتصادي وللملاحة البحرية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

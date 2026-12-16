@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 16 Dec 2026 21:32:21 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 22:30:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف مفرق المخا بمديرية موزع في…]]></title>
+            <link>https://t.me/aljazeeraBrk/249827</link>
+            <guid isPermaLink="false">c5593bd2288bb6c054b041214641c147fdd5db2f6b97217c0f6c30df80ce7a76</guid>
+            <pubDate>Wed, 16 Dec 2026 22:26:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف مفرق المخا بمديرية موزع في تعز]]></description>
+            <content:encoded><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف مفرق المخا بمديرية موزع في تعز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزير الدفاع الإسرائيلي: ناقشت مع هيغسيث جهودنا للتصدي لتهديد إيران ومنعها من…]]></title>
             <link>https://t.me/aljazeeraBrk/249826</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 15 Dec 2026 13:39:02 GMT</pubDate>
             <description><![CDATA[الرئيس اللبناني: الحوار والدبلوماسية هما أفضل وسيلة والشارع لا يقود إلى أي نتيجة]]></description>
             <content:encoded><![CDATA[الرئيس اللبناني: الحوار والدبلوماسية هما أفضل وسيلة والشارع لا يقود إلى أي نتيجة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الرئيس اللبناني: لبنان على مفترق طرق أساسي إما بناء الدولة أو زوالها]]></title>
-            <link>https://t.me/aljazeeraBrk/249475</link>
-            <guid isPermaLink="false">5f57de6921c21f85c51a6f81e249acb5a056aa4fc434297082153c0d063c9749</guid>
-            <pubDate>Tue, 15 Dec 2026 13:39:02 GMT</pubDate>
-            <description><![CDATA[الرئيس اللبناني: لبنان على مفترق طرق أساسي إما بناء الدولة أو زوالها]]></description>
-            <content:encoded><![CDATA[الرئيس اللبناني: لبنان على مفترق طرق أساسي إما بناء الدولة أو زوالها]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
