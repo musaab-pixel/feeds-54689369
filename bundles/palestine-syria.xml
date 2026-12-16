@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Wed, 16 Dec 2026 20:58:07 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 21:20:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[ترمب في مقابلة مع رويترز: الرئيس الصيني يرغب في رؤية نهاية للحرب مع إيران ولا…]]></title>
+            <link>https://t.me/aljazeeraBrk/249825</link>
+            <guid isPermaLink="false">f666a41951a09cb581223bf057d0b2cda187fcbd9b5ceb92ca225209d3d1780c</guid>
+            <pubDate>Wed, 16 Dec 2026 21:18:02 GMT</pubDate>
+            <description><![CDATA[ترمب في مقابلة مع رويترز: الرئيس الصيني يرغب في رؤية نهاية للحرب مع إيران ولا يريد أن تمتلك طهران سلاحا نوويا]]></description>
+            <content:encoded><![CDATA[ترمب في مقابلة مع رويترز: الرئيس الصيني يرغب في رؤية نهاية للحرب مع إيران ولا يريد أن تمتلك طهران سلاحا نوويا]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مكتب شؤون الحصار بتعز :مقتل مدني وإصابة 3 جراء قصف لجماعة الحوثي على قرى في…]]></title>
             <link>https://t.me/aljazeeraBrk/249824</link>
@@ -2264,15 +2273,6 @@ function init(){q(document,'.mfg').forEach(function(c){
             <pubDate>Wed, 16 Dec 2026 12:51:02 GMT</pubDate>
             <description><![CDATA[مفتي لبنان: محاولة إلغاء الدولة وتعطيل عمل مؤسساتها لحساب المنتفعين من تغييب دورها وسيادتها غير مقبولة]]></description>
             <content:encoded><![CDATA[مفتي لبنان: محاولة إلغاء الدولة وتعطيل عمل مؤسساتها لحساب المنتفعين من تغييب دورها وسيادتها غير مقبولة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[القناة 14 الإسرائيلية: المجلس الأعلى للتخطيط والاستيطان يصدق على بناء 2864 وحدة…]]></title>
-            <link>https://t.me/aljazeeraBrk/249708</link>
-            <guid isPermaLink="false">985d97ef217ec651dc1cb573231c6c995faf0a5d0d8f5005d94efd1ab893028d</guid>
-            <pubDate>Wed, 16 Dec 2026 12:50:02 GMT</pubDate>
-            <description><![CDATA[القناة 14 الإسرائيلية: المجلس الأعلى للتخطيط والاستيطان يصدق على بناء 2864 وحدة استيطانية في الضفة الغربية]]></description>
-            <content:encoded><![CDATA[القناة 14 الإسرائيلية: المجلس الأعلى للتخطيط والاستيطان يصدق على بناء 2864 وحدة استيطانية في الضفة الغربية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

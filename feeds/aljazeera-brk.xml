@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 16 Dec 2026 20:58:07 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 21:20:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[ترمب في مقابلة مع رويترز: الرئيس الصيني يرغب في رؤية نهاية للحرب مع إيران ولا…]]></title>
+            <link>https://t.me/aljazeeraBrk/249825</link>
+            <guid isPermaLink="false">f666a41951a09cb581223bf057d0b2cda187fcbd9b5ceb92ca225209d3d1780c</guid>
+            <pubDate>Wed, 16 Dec 2026 21:18:02 GMT</pubDate>
+            <description><![CDATA[ترمب في مقابلة مع رويترز: الرئيس الصيني يرغب في رؤية نهاية للحرب مع إيران ولا يريد أن تمتلك طهران سلاحا نوويا]]></description>
+            <content:encoded><![CDATA[ترمب في مقابلة مع رويترز: الرئيس الصيني يرغب في رؤية نهاية للحرب مع إيران ولا يريد أن تمتلك طهران سلاحا نوويا]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مكتب شؤون الحصار بتعز :مقتل مدني وإصابة 3 جراء قصف لجماعة الحوثي على قرى في…]]></title>
             <link>https://t.me/aljazeeraBrk/249824</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 15 Dec 2026 13:38:02 GMT</pubDate>
             <description><![CDATA[الرئيس اللبناني: حق الاختلاف مقدس لكن لا للخلاف وليكن ذلك في الأطر الدستورية والسياسية والقانونية]]></description>
             <content:encoded><![CDATA[الرئيس اللبناني: حق الاختلاف مقدس لكن لا للخلاف وليكن ذلك في الأطر الدستورية والسياسية والقانونية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الرئيس اللبناني: لبنان يستوعب الجميع والدولة هي التي تحمي الجميع وتحتضن الجميع…]]></title>
-            <link>https://t.me/aljazeeraBrk/249472</link>
-            <guid isPermaLink="false">d0e02fee37feba4d340078c7f2550caed2c08ed257e68f57dc42ee7e1493c078</guid>
-            <pubDate>Tue, 15 Dec 2026 13:37:02 GMT</pubDate>
-            <description><![CDATA[الرئيس اللبناني: لبنان يستوعب الجميع والدولة هي التي تحمي الجميع وتحتضن الجميع لا الطوائف ولا الأحزاب]]></description>
-            <content:encoded><![CDATA[الرئيس اللبناني: لبنان يستوعب الجميع والدولة هي التي تحمي الجميع وتحتضن الجميع لا الطوائف ولا الأحزاب]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
