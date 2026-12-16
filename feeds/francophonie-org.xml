@@ -4,10 +4,25 @@
         <title>francophonie.org</title>
         <link>https://www.francophonie.org/rss.xml</link>
         <description>RSS Factory feed "francophonie.org" (type: native)</description>
-        <lastBuildDate>Mon, 14 Dec 2026 12:30:45 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 07:53:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Gabon : 300 jeunes formés aux métiers du numérique à Libreville et Port-Gentil]]></title>
+            <link>https://www.francophonie.org/gabon-300-jeunes-formes-aux-metiers-du-numerique-a-libreville-et-port-gentil-8849</link>
+            <guid isPermaLink="false">56b6f2b81c5ee16e390e7c54e681f7d8d0f6a5311d2d91cb6e351d3a1e8e12af</guid>
+            <pubDate>Tue, 15 Dec 2026 16:01:28 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Gabon : 300 jeunes formés aux métiers du numérique à Libreville et Port-Gentil</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">mar 15/12/2026 - 16:01</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Gabon : 300 jeunes formés aux métiers du numérique à Libreville et Port-Gentil</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>skanderh</span></span>
+<span class="field field--name-created field--type-created field--label-hidden">mar 15/12/2026 - 16:01</span>
+]]></content:encoded>
+            <author>skanderh</author>
+        </item>
         <item>
             <title><![CDATA[Intelligence artificielle, éthique et sécurité internationale : quels principes d'encadrement des nouvelles technologies militaires ?]]></title>
             <link>https://www.francophonie.org/ia-ethique-quels-principes-d-encadrement-des-nouvelles-technologies-militaires-8846</link>
@@ -6524,21 +6539,6 @@
 <span property="schema:dateCreated" content="2026-08-24T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">lun 24/08/2026 - 15:43</span>
 ]]></content:encoded>
             <author>skanderh</author>
-        </item>
-        <item>
-            <title><![CDATA[Peine de mort : l’OIF salue l’abolition votée par le Liban]]></title>
-            <link>https://www.francophonie.org/peine-de-mort-loif-salue-labolition-votee-par-le-liban-8627</link>
-            <guid isPermaLink="false">b1e85202b88a8253bdd9eb4702848c2b19b32e0e4a767c371c90fec8bd24594b</guid>
-            <pubDate>Wed, 12 Aug 2026 15:43:13 GMT</pubDate>
-            <description><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Peine de mort : l’OIF salue l’abolition votée par le Liban</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/89" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">laetitia</span></span>
-<span property="schema:dateCreated" content="2026-08-12T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">mer 12/08/2026 - 15:43</span>
-]]></description>
-            <content:encoded><![CDATA[<span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Peine de mort : l’OIF salue l’abolition votée par le Liban</span>
-<span rel="schema:author" class="field field--name-uid field--type-entity-reference field--label-hidden"><span lang="" about="https://www.francophonie.org/user/89" typeof="schema:Person" property="schema:name" datatype="" xml:lang="">laetitia</span></span>
-<span property="schema:dateCreated" content="2026-08-12T15:43:13+00:00" class="field field--name-created field--type-created field--label-hidden">mer 12/08/2026 - 15:43</span>
-]]></content:encoded>
-            <author>laetitia</author>
         </item>
     </channel>
 </rss>
