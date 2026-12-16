@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Wed, 16 Dec 2026 20:46:42 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 20:58:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مكتب شؤون الحصار بتعز :مقتل مدني وإصابة 3 جراء قصف لجماعة الحوثي على قرى في…]]></title>
+            <link>https://t.me/aljazeeraBrk/249824</link>
+            <guid isPermaLink="false">bf8da55287a1852e9b8e3e80c9bddc9b53ae59643d1b7d44de6aa437f823dd41</guid>
+            <pubDate>Wed, 16 Dec 2026 20:50:02 GMT</pubDate>
+            <description><![CDATA[مكتب شؤون الحصار بتعز :مقتل مدني وإصابة 3 جراء قصف لجماعة الحوثي على قرى في مديرية صبر الموادم جنوب شرقي تعز]]></description>
+            <content:encoded><![CDATA[مكتب شؤون الحصار بتعز :مقتل مدني وإصابة 3 جراء قصف لجماعة الحوثي على قرى في مديرية صبر الموادم جنوب شرقي تعز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[غرفة تجارة حلب: 📌رئيس الغرفة محمد سعيد شيخ الكار يستقبل وفدًا من رجال الأعمال…]]></title>
             <link>https://t.me/HalabTodayTV/144045</link>
@@ -2264,15 +2273,6 @@ function init(){q(document,'.mfg').forEach(function(c){
             <pubDate>Wed, 16 Dec 2026 12:50:02 GMT</pubDate>
             <description><![CDATA[القناة 14 الإسرائيلية: المجلس الأعلى للتخطيط والاستيطان يصدق على بناء 2864 وحدة استيطانية في الضفة الغربية]]></description>
             <content:encoded><![CDATA[القناة 14 الإسرائيلية: المجلس الأعلى للتخطيط والاستيطان يصدق على بناء 2864 وحدة استيطانية في الضفة الغربية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[بيان حكومي عراقي: تعرض ناقلتين أجنبيتين لاستهداف بطائرات مسيرة داخل المياه…]]></title>
-            <link>https://t.me/aljazeeraBrk/249707</link>
-            <guid isPermaLink="false">39b1649a8fa627c333999da774b92b3839e3ebd748b07ee6ca84846ea4001006</guid>
-            <pubDate>Wed, 16 Dec 2026 12:48:03 GMT</pubDate>
-            <description><![CDATA[بيان حكومي عراقي: تعرض ناقلتين أجنبيتين لاستهداف بطائرات مسيرة داخل المياه الإقليمية العراقية]]></description>
-            <content:encoded><![CDATA[بيان حكومي عراقي: تعرض ناقلتين أجنبيتين لاستهداف بطائرات مسيرة داخل المياه الإقليمية العراقية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
