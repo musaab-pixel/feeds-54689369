@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 16 Dec 2026 10:32:33 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 10:55:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مستشفى العودة: استشهاد فلسطيني في غارة من مسيرة إسرائيلية على مخيم النصيرات وسط…]]></title>
+            <link>https://t.me/aljazeeraBrk/249696</link>
+            <guid isPermaLink="false">bf0e7ff8331341fe677c9f7ac65f2257cfc585e533955a0f1768dee581c96948</guid>
+            <pubDate>Wed, 16 Dec 2026 10:46:02 GMT</pubDate>
+            <description><![CDATA[مستشفى العودة: استشهاد فلسطيني في غارة من مسيرة إسرائيلية على مخيم النصيرات وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مستشفى العودة: استشهاد فلسطيني في غارة من مسيرة إسرائيلية على مخيم النصيرات وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزير العدل اللبناني: بناء الدولة ليس موجها ضد أي طرف بل هو لجميع اللبنانيين]]></title>
             <link>https://t.me/aljazeeraBrk/249695</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 14 Dec 2026 17:32:02 GMT</pubDate>
             <description><![CDATA[رئيس الوزراء الهولندي: ندعو روسيا إلى المشاركة في مفاوضات جادة لوقف الدمار والقتل في أوكرانيا]]></description>
             <content:encoded><![CDATA[رئيس الوزراء الهولندي: ندعو روسيا إلى المشاركة في مفاوضات جادة لوقف الدمار والقتل في أوكرانيا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس الوزراء الهولندي: روسيا قادرة على إنهاء الحرب اليوم وسنواصل تقديم الدعم…]]></title>
-            <link>https://t.me/aljazeeraBrk/249341</link>
-            <guid isPermaLink="false">14506641ce44ea0985e6bac40cfb0d332d9034f72fe0dd057e0eb0f3b06146a6</guid>
-            <pubDate>Mon, 14 Dec 2026 17:31:03 GMT</pubDate>
-            <description><![CDATA[رئيس الوزراء الهولندي: روسيا قادرة على إنهاء الحرب اليوم وسنواصل تقديم الدعم لأوكرانيا]]></description>
-            <content:encoded><![CDATA[رئيس الوزراء الهولندي: روسيا قادرة على إنهاء الحرب اليوم وسنواصل تقديم الدعم لأوكرانيا]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
