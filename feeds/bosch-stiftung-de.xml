@@ -4,10 +4,27 @@
         <title>bosch-stiftung.de</title>
         <link>https://www.bosch-stiftung.de/rss.xml</link>
         <description>RSS Factory feed "bosch-stiftung.de" (type: native)</description>
-        <lastBuildDate>Fri, 04 Dec 2026 14:24:54 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 10:45:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Wappnen für El Niño]]></title>
+            <link>https://bosch-stiftung.de/wappnen-fuer-el-nino</link>
+            <guid isPermaLink="false">44351eaf43aef84706d88fef7de5ff108c5ba868dbc259b15ee2c1f94ac7be2d</guid>
+            <pubDate>Wed, 16 Dec 2026 10:25:51 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Wappnen für El Niño</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>ebolta</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-16T11:25:51+01:00" title="Mittwoch, 16 Dezember 2026 - 11:25" class="datetime">Mi. 16 Dez 2026 - 11:25</time>
+</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Wappnen für El Niño</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>ebolta</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-16T11:25:51+01:00" title="Mittwoch, 16 Dezember 2026 - 11:25" class="datetime">Mi. 16 Dez 2026 - 11:25</time>
+</span>
+]]></content:encoded>
+            <author>ebolta</author>
+        </item>
         <item>
             <title><![CDATA[Vom Faxgerät ins KI-Zeitalter]]></title>
             <link>https://bosch-stiftung.de/story/vom-faxgeraet-ins-ki-zeitalter</link>

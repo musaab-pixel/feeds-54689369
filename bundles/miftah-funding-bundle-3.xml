@@ -4,7 +4,7 @@
         <title>Miftah Funding Bundle 3</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "Miftah Funding Bundle 3" (type: bundle)</description>
-        <lastBuildDate>Wed, 16 Dec 2026 09:13:03 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 10:45:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -1181,6 +1181,23 @@
 <p><strong>Lot 1</strong>: Central and Eastern Africa (Uganda, Zambia)<br><strong>Lot 2</strong>: Central Asia (Kazakhstan, Kyrgyzstan)</p>
 <p>Profile: expertise in media or social research (qualitative interviews, content analysis), good knowledge of local media landscapes, strong written English. Local or regional teams preferred.</p>
 <p>Deadline: <strong>8 January 2027</strong>, 9:00 a.m. (Paris time, GMT+1)<br>Location: remote, with data collection in the countries covered<br>Application language: English</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Wappnen für El Niño]]></title>
+            <link>https://bosch-stiftung.de/wappnen-fuer-el-nino</link>
+            <guid isPermaLink="false">44351eaf43aef84706d88fef7de5ff108c5ba868dbc259b15ee2c1f94ac7be2d</guid>
+            <pubDate>Wed, 16 Dec 2026 10:25:51 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Wappnen für El Niño</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>ebolta</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-16T11:25:51+01:00" title="Mittwoch, 16 Dezember 2026 - 11:25" class="datetime">Mi. 16 Dez 2026 - 11:25</time>
+</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Wappnen für El Niño</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>ebolta</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-16T11:25:51+01:00" title="Mittwoch, 16 Dezember 2026 - 11:25" class="datetime">Mi. 16 Dez 2026 - 11:25</time>
+</span>
+]]></content:encoded>
+            <author>ebolta</author>
         </item>
         <item>
             <title><![CDATA[“There was definitely a feeling of an ‘end of times’ – if not the end of history.” A BIG Europe interview with Serhii Plokhy]]></title>
@@ -5158,23 +5175,6 @@ Ketil Raknes, leder for Institutt for kommunikasjon ved Høyskolen Kristiania om
 <p>Der Eintritt ist kostenlos, wenn nicht anders angegeben. Alle Veranstaltungsräume öffnen eine halbe Stunde vor Beginn. Bitte beachten Sie den jeweiligen Veranstaltungsort.</p>
 <h3>Teilen &amp; Herunterladen</h3>]]></content:encoded>
             <enclosure url="https://koerber-stiftung.de/site/assets/files/57528/wolfganz_benz_picture_alliance_sz_photo_anna_weise.530x371-hidpi.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Zukunftsperspektiven und Netzwerke]]></title>
-            <link>https://bosch-stiftung.de/karriere/freiwilliges-praktikum-fuer-absolventen-wmdiv-fuer-den-bereich-zukunftsperspektiven-und-0</link>
-            <guid isPermaLink="false">fd437edd0a593493788671d3d944ab6ab22d66ddca8b2cca508c598bdeea0c12</guid>
-            <pubDate>Wed, 11 Nov 2026 15:30:02 GMT</pubDate>
-            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Zukunftsperspektiven und Netzwerke</span>
-<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>palasthotel</span></span>
-<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-11-11T16:30:02+01:00" title="Mittwoch, 11 November 2026 - 16:30" class="datetime">Mi. 11 Nov 2026 - 16:30</time>
-</span>
-]]></description>
-            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Zukunftsperspektiven und Netzwerke</span>
-<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>palasthotel</span></span>
-<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-11-11T16:30:02+01:00" title="Mittwoch, 11 November 2026 - 16:30" class="datetime">Mi. 11 Nov 2026 - 16:30</time>
-</span>
-]]></content:encoded>
-            <author>palasthotel</author>
         </item>
     </channel>
 </rss>

@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"bosch-stiftung.de\" (type: native)",
     "items": [
         {
+            "id": "44351eaf43aef84706d88fef7de5ff108c5ba868dbc259b15ee2c1f94ac7be2d",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Wappnen für El Niño</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>ebolta</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-16T11:25:51+01:00\" title=\"Mittwoch, 16 Dezember 2026 - 11:25\" class=\"datetime\">Mi. 16 Dez 2026 - 11:25</time>\n</span>\n",
+            "url": "https://bosch-stiftung.de/wappnen-fuer-el-nino",
+            "title": "Wappnen für El Niño",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Wappnen für El Niño</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>ebolta</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-16T11:25:51+01:00\" title=\"Mittwoch, 16 Dezember 2026 - 11:25\" class=\"datetime\">Mi. 16 Dez 2026 - 11:25</time>\n</span>\n",
+            "date_modified": "2026-12-16T10:25:51.000Z",
+            "author": {
+                "name": "ebolta"
+            }
+        },
+        {
             "id": "6d47830203a55e0b0fa2dd89939dd9bff047d73f3ecf51927710114b086f9b32",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Vom Faxgerät ins KI-Zeitalter</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>ebolta</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-04T09:12:18+01:00\" title=\"Freitag, 4 Dezember 2026 - 09:12\" class=\"datetime\">Fr. 4 Dez 2026 - 09:12</time>\n</span>\n",
             "url": "https://bosch-stiftung.de/story/vom-faxgeraet-ins-ki-zeitalter",
