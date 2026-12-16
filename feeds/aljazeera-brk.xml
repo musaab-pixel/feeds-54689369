@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 16 Dec 2026 20:23:59 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 20:35:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر دبلوماسي للجزيرة: استمرار الجمود بمجلس الأمن بشأن اختيار أمين عام للأمم…]]></title>
+            <link>https://t.me/aljazeeraBrk/249823</link>
+            <guid isPermaLink="false">bab70599cb8908a3c69bc8e032237245d3476e8fc70a1c7828f75f469a559e86</guid>
+            <pubDate>Wed, 16 Dec 2026 20:25:02 GMT</pubDate>
+            <description><![CDATA[مصدر دبلوماسي للجزيرة: استمرار الجمود بمجلس الأمن بشأن اختيار أمين عام للأمم المتحدة بعد الجولة 11 من الاقتراع]]></description>
+            <content:encoded><![CDATA[مصدر دبلوماسي للجزيرة: استمرار الجمود بمجلس الأمن بشأن اختيار أمين عام للأمم المتحدة بعد الجولة 11 من الاقتراع]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[نائبة مدير برنامج الأغذية العالمي في اليمن للجزيرة: لدينا إمدادات في المناطق…]]></title>
             <link>https://t.me/aljazeeraBrk/249822</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 15 Dec 2026 12:53:02 GMT</pubDate>
             <description><![CDATA[وسائل إعلام بيلاروسية: روسيا وأوكرانيا تنفذان أكبر عملية لتبادل الأسرى منذ اندلاع الحرب بين الجانبين]]></description>
             <content:encoded><![CDATA[وسائل إعلام بيلاروسية: روسيا وأوكرانيا تنفذان أكبر عملية لتبادل الأسرى منذ اندلاع الحرب بين الجانبين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[برنامج مكافحة السرطان بتعز: نطلب تدخل الصليب الأحمر لتأمين نقل 45 دواء لمركز…]]></title>
-            <link>https://t.me/aljazeeraBrk/249470</link>
-            <guid isPermaLink="false">2f10b3b7be3aa14a1e179b0c74f8030c06cc5eb97860114ba778570bee5a968f</guid>
-            <pubDate>Tue, 15 Dec 2026 12:37:01 GMT</pubDate>
-            <description><![CDATA[برنامج مكافحة السرطان بتعز: نطلب تدخل الصليب الأحمر لتأمين نقل 45 دواء لمركز الأمل لعلاج الأورام بالمدينة]]></description>
-            <content:encoded><![CDATA[برنامج مكافحة السرطان بتعز: نطلب تدخل الصليب الأحمر لتأمين نقل 45 دواء لمركز الأمل لعلاج الأورام بالمدينة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
