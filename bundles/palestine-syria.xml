@@ -4,10 +4,28 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Wed, 16 Dec 2026 15:24:17 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 15:36:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القناة 15 الإسرائيلية: إبلاغ مكتبي وزيري الخارجية والدفاع بالحدث في سوريا وهما…]]></title>
+            <link>https://t.me/aljazeeraBrk/249747</link>
+            <guid isPermaLink="false">181f0c8a4cf48c97a24f6b1b6ce85946cbbd50b148eb12f7c87fa681e3e861a3</guid>
+            <pubDate>Wed, 16 Dec 2026 15:28:02 GMT</pubDate>
+            <description><![CDATA[القناة 15 الإسرائيلية: إبلاغ مكتبي وزيري الخارجية والدفاع بالحدث في سوريا وهما يجريان تقييما للوضع]]></description>
+            <content:encoded><![CDATA[القناة 15 الإسرائيلية: إبلاغ مكتبي وزيري الخارجية والدفاع بالحدث في سوريا وهما يجريان تقييما للوضع]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
+        <item>
+            <title><![CDATA[نائب المتحدث باسم الأمين العام للأمم المتحدة: نجمع معلومات عن الحادث في الجولان…]]></title>
+            <link>https://t.me/aljazeeraBrk/249746</link>
+            <guid isPermaLink="false">faeff77ebcd5d84dc5cc6e0e1877273f0824f1dcc5a2e72f8448d1c0da63164a</guid>
+            <pubDate>Wed, 16 Dec 2026 15:25:02 GMT</pubDate>
+            <description><![CDATA[نائب المتحدث باسم الأمين العام للأمم المتحدة: نجمع معلومات عن الحادث في الجولان وسننشر التفاصيل لاحقا]]></description>
+            <content:encoded><![CDATA[نائب المتحدث باسم الأمين العام للأمم المتحدة: نجمع معلومات عن الحادث في الجولان وسننشر التفاصيل لاحقا]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[عشر سنوات على تهجير أهالي حلب.. صور من نقطة انطلاق الباصات الخضر في حي العامرية…]]></title>
             <link>https://t.me/HalabTodayTV/144028</link>
@@ -2399,24 +2417,6 @@ function init(){q(document,'.mfg').forEach(function(c){
             <pubDate>Tue, 15 Dec 2026 14:52:03 GMT</pubDate>
             <description><![CDATA[ترمب: أرمينيا وأذربيجان تدشنان حقبة جديدة من الوئام والشراكة الاقتصادية المزدهرة في آسيا الوسطى]]></description>
             <content:encoded><![CDATA[ترمب: أرمينيا وأذربيجان تدشنان حقبة جديدة من الوئام والشراكة الاقتصادية المزدهرة في آسيا الوسطى]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[ترمب: الصراع بين أرمينيا وأذربيجان تسبب على مدى أكثر من 35 عاما في معاناة هائلة…]]></title>
-            <link>https://t.me/aljazeeraBrk/249492</link>
-            <guid isPermaLink="false">1c624024f8a87e079a7d07f0cb1792f5d83fb63672f888997414ae6227fcce48</guid>
-            <pubDate>Tue, 15 Dec 2026 14:52:02 GMT</pubDate>
-            <description><![CDATA[ترمب: الصراع بين أرمينيا وأذربيجان تسبب على مدى أكثر من 35 عاما في معاناة هائلة وأودى بحياة الآلاف]]></description>
-            <content:encoded><![CDATA[ترمب: الصراع بين أرمينيا وأذربيجان تسبب على مدى أكثر من 35 عاما في معاناة هائلة وأودى بحياة الآلاف]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[ترمب: عملنا بشكل دؤوب على حل الصراع بين أرمينيا وأذربيجان]]></title>
-            <link>https://t.me/aljazeeraBrk/249491</link>
-            <guid isPermaLink="false">861116101e2026aa2de0ecad04331705a20f23cf0d82dcfb8e9e38c4ba07f16d</guid>
-            <pubDate>Tue, 15 Dec 2026 14:51:02 GMT</pubDate>
-            <description><![CDATA[ترمب: عملنا بشكل دؤوب على حل الصراع بين أرمينيا وأذربيجان]]></description>
-            <content:encoded><![CDATA[ترمب: عملنا بشكل دؤوب على حل الصراع بين أرمينيا وأذربيجان]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
