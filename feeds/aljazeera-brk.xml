@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 09:40:59 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 09:52:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[المكتب الإعلامي الحكومي بغزة: عدد النازحين المتأثرين بتداعيات المنخفضات الجوية…]]></title>
+            <link>https://t.me/aljazeeraBrk/249874</link>
+            <guid isPermaLink="false">4dc8c459608d3bbcf250a4467fc17594fca856ffdd8b4db61ed53fddce0014a6</guid>
+            <pubDate>Thu, 17 Dec 2026 09:41:02 GMT</pubDate>
+            <description><![CDATA[المكتب الإعلامي الحكومي بغزة: عدد النازحين المتأثرين بتداعيات المنخفضات الجوية تجاوز نصف مليون]]></description>
+            <content:encoded><![CDATA[المكتب الإعلامي الحكومي بغزة: عدد النازحين المتأثرين بتداعيات المنخفضات الجوية تجاوز نصف مليون]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[المكتب الإعلامي الحكومي بغزة: تضرر أكثر من 120,000 أسرة وغرق وتضرر أكثر من…]]></title>
             <link>https://t.me/aljazeeraBrk/249873</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 16 Dec 2026 07:05:02 GMT</pubDate>
             <description><![CDATA[التحالف: الدفاعات الجوية اعترضت ودمرت صاروخ كروز أطلقته المليشيا الحوثية الإرهابية باتجاه منطقة الرياض]]></description>
             <content:encoded><![CDATA[التحالف: الدفاعات الجوية اعترضت ودمرت صاروخ كروز أطلقته المليشيا الحوثية الإرهابية باتجاه منطقة الرياض]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[بحرية الجيش الإيراني: حريق في ناقلة نفط مخالفة دخلت المنطقة المحظورة شرقي مضيق…]]></title>
-            <link>https://t.me/aljazeeraBrk/249674</link>
-            <guid isPermaLink="false">3e12c6ae2299f6029847e662efad25d2efc071189a6624648a00ff63855fd367</guid>
-            <pubDate>Wed, 16 Dec 2026 06:57:02 GMT</pubDate>
-            <description><![CDATA[بحرية الجيش الإيراني: حريق في ناقلة نفط مخالفة دخلت المنطقة المحظورة شرقي مضيق هرمز واصطدمت بلغم بحري]]></description>
-            <content:encoded><![CDATA[بحرية الجيش الإيراني: حريق في ناقلة نفط مخالفة دخلت المنطقة المحظورة شرقي مضيق هرمز واصطدمت بلغم بحري]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
