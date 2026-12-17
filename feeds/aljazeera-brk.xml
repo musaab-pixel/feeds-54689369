@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 10:50:42 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 11:13:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجزيرة ترصد عمليات انسحاب مقاتلي الألوية من منطقة الجرف في محافظة بابل وسط…]]></title>
+            <link>https://t.me/aljazeeraBrk/249889</link>
+            <guid isPermaLink="false">d293f217e15bb955eab8e29d4c71fdb5d0f5e6a85c69eaf9b8e508c27ff581d8</guid>
+            <pubDate>Thu, 17 Dec 2026 11:11:02 GMT</pubDate>
+            <description><![CDATA[الجزيرة ترصد عمليات انسحاب مقاتلي الألوية من منطقة الجرف في محافظة بابل وسط العراق]]></description>
+            <content:encoded><![CDATA[الجزيرة ترصد عمليات انسحاب مقاتلي الألوية من منطقة الجرف في محافظة بابل وسط العراق]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الحشد الشعبي في العراق: مراكز الاستقبال المحددة هي المعتمدة رسميا وحصرا من قبل…]]></title>
             <link>https://t.me/aljazeeraBrk/249888</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 16 Dec 2026 10:18:02 GMT</pubDate>
             <description><![CDATA[وزير العدل اللبناني: حزب الله يقول ألا استقلالية للقضاء بمجرد وجود مسار قضائي لمساءلته]]></description>
             <content:encoded><![CDATA[وزير العدل اللبناني: حزب الله يقول ألا استقلالية للقضاء بمجرد وجود مسار قضائي لمساءلته]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وزير العدل اللبناني: نتمسك باستقلالية القضاء مهما كانت الجهات السياسية]]></title>
-            <link>https://t.me/aljazeeraBrk/249689</link>
-            <guid isPermaLink="false">a85ad2554bd3d4fe391cf6250864c389fd8b87ef22391d61d30b4616b0218414</guid>
-            <pubDate>Wed, 16 Dec 2026 10:16:01 GMT</pubDate>
-            <description><![CDATA[وزير العدل اللبناني: نتمسك باستقلالية القضاء مهما كانت الجهات السياسية]]></description>
-            <content:encoded><![CDATA[وزير العدل اللبناني: نتمسك باستقلالية القضاء مهما كانت الجهات السياسية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
