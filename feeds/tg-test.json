@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"حلب اليوم — Halab Today TV (Telegram)\" (type: telegram)",
     "items": [
         {
+            "id": "f7cf1e30e1c95baf146e781f25baff39d8a77aa1c0f55570b150f18858643ddb",
+            "content_html": "أهلي حلب يخسر أمام الوحدة بنتيجة \"72-68\" في إطار مباريات الدوري السوري لكرة السلة<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "url": "https://t.me/HalabTodayTV/144089",
+            "title": "أهلي حلب يخسر أمام الوحدة بنتيجة \"72-68\" في إطار مباريات الدوري السوري لكرة…",
+            "summary": "أهلي حلب يخسر أمام الوحدة بنتيجة \"72-68\" في إطار مباريات الدوري السوري لكرة السلة<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "date_modified": "2026-12-17T19:01:05.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
             "id": "cf7d211855b230e0f7b5386ebdd9d41651bd45bb50696609265103f38108ab77",
             "content_html": "الحرية يفوز على ضيفه القامشلي بنتيجة 5/1 ضمن منافسات الجولة العاشرة من دوري برايم للمحترفين لكرة القدم<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
             "url": "https://t.me/HalabTodayTV/144088",
@@ -2292,17 +2303,6 @@
             "summary": "وزارة التربية:<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>الفريق السوري من طلاب الصف السابع يحقق المركز الأول على مستوى الدول العربية العشرة المشاركة في بطولة ألعاب الرياضيات والمنطق<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>الفريق أحرز 4 ميداليات ذهبية وميداليتين برونزيتين في حصيلة عكست تميزه وقدرته على المنافسة على المستوى العربي<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>حصد الميداليات الذهبية كل من يحيى بسيم سلوم وعلي علاء الدين غانم وتيم مصطفى عبدو وسيلينا رأفت محفوض في حين حصد الميداليتين البرونزيتين محمد وليد حمدان وجاد عميد المنصور<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
             "image": "https://cdn4.telesco.pe/file/alkYIIcZgxh-Luq7BKk3u9LeQ8VwBTQji2FMCbCzHy2HgYqysAyEd_Kze9wKXWcu6qpvAJZARReEsl7v2gA2UWKbj5_mMcnwRn7V6WD8A6nZPpOE9ahAGRF1siXwDq6YT5G7dZpJTBWvTkeCCcqqlzIXqeFJ3ofG5F-vPUtf0VeG1ABjhdak4xmOLh8cvAOUXjLW_w8uWNDlNTREilyP_Hpxs5BJ9smwX-yT_t2TrwMcAiq6Tl7XKiGujqLVXQ-z0077NB7xJZ9B6rWz3fBjNQJBWbNiGr6ZXGbB1IQYXispSYym4XLXd4PxWn9hv7xEEYoYuvUT20H6d1e6uJpLPQ.jpg",
             "date_modified": "2026-12-11T17:51:00.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "afe3d383ea39b2b615fd56cb2320c3d39ddbc1e46e4fc2ac8204a13a17977b2b",
-            "content_html": "وزارة التعليم العالي:<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>يسمح للطلاب من ذوي الإعاقة المقبولين بموجب المفاضلة الخاصة بهم بالتحويل المماثل إلى الجامعة التي يرغبون فيها خلال عام قبولهم مباشرة<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>الطلاب يسجلون مباشرة في الجامعة التي يرغبون في الانتقال إليها دون الحاجة إلى مراجعة الجامعة التي قُبلوا فيها<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>يسمح للطلاب الانتقال في أي سنة يرغبون فيها بغض النظر عن قواعد التحويل المماثل نظرًا إلى حالتهم الصحية<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/143843",
-            "title": "وزارة التعليم العالي: 📌يسمح للطلاب من ذوي الإعاقة المقبولين بموجب المفاضلة…",
-            "summary": "وزارة التعليم العالي:<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>يسمح للطلاب من ذوي الإعاقة المقبولين بموجب المفاضلة الخاصة بهم بالتحويل المماثل إلى الجامعة التي يرغبون فيها خلال عام قبولهم مباشرة<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>الطلاب يسجلون مباشرة في الجامعة التي يرغبون في الانتقال إليها دون الحاجة إلى مراجعة الجامعة التي قُبلوا فيها<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>يسمح للطلاب الانتقال في أي سنة يرغبون فيها بغض النظر عن قواعد التحويل المماثل نظرًا إلى حالتهم الصحية<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "date_modified": "2026-12-11T16:11:42.000Z",
             "author": {
                 "name": "Halab Today TV قناة حلب اليوم"
             }
