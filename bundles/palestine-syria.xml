@@ -4,10 +4,28 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 02:42:55 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 04:26:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مجلس النواب الأمريكي يرفض للمرة الـ3 مشروع قانون لإنفاق 1.15…]]></title>
+            <link>https://t.me/aljazeeraBrk/249834</link>
+            <guid isPermaLink="false">0f2bf980a697f272659d828e35bad053fc488a114744dc6940691dfa02a59655</guid>
+            <pubDate>Thu, 17 Dec 2026 04:20:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مجلس النواب الأمريكي يرفض للمرة الـ3 مشروع قانون لإنفاق 1.15 تريليون دولار على الدفاع الوطني]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مجلس النواب الأمريكي يرفض للمرة الـ3 مشروع قانون لإنفاق 1.15 تريليون دولار على الدفاع الوطني]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
+        <item>
+            <title><![CDATA[رويترز: العقود الآجلة للنفط الخام الأمريكي ترتفع بأكثر من 2% إلى 79.92 دولارا…]]></title>
+            <link>https://t.me/aljazeeraBrk/249833</link>
+            <guid isPermaLink="false">41d534025d506b6b0b0519bf833eea4dda1372ef6b34dae6f5c6b6211e81e0c1</guid>
+            <pubDate>Thu, 17 Dec 2026 04:15:03 GMT</pubDate>
+            <description><![CDATA[رويترز: العقود الآجلة للنفط الخام الأمريكي ترتفع بأكثر من 2% إلى 79.92 دولارا للبرميل]]></description>
+            <content:encoded><![CDATA[رويترز: العقود الآجلة للنفط الخام الأمريكي ترتفع بأكثر من 2% إلى 79.92 دولارا للبرميل]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما المليشيا الحوثية…]]></title>
             <link>https://t.me/aljazeeraBrk/249832</link>
@@ -2281,24 +2299,6 @@ function init(){q(document,'.mfg').forEach(function(c){
             <pubDate>Wed, 16 Dec 2026 14:40:02 GMT</pubDate>
             <description><![CDATA[وسائل إعلام إسرائيلية: الحدث في جبل الشيخ أسفر عن وقوع عدد من القتلى والجرحى بين أفراد الأمم المتحدة]]></description>
             <content:encoded><![CDATA[وسائل إعلام إسرائيلية: الحدث في جبل الشيخ أسفر عن وقوع عدد من القتلى والجرحى بين أفراد الأمم المتحدة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[هيئة البث الإسرائيلية: إصابة أفراد من الأمم المتحدة بسوريا إثر إطلاق الجيش…]]></title>
-            <link>https://t.me/aljazeeraBrk/249721</link>
-            <guid isPermaLink="false">a2d76ecbc0add72518bdd734df0c7ae3c8cc12df2d93246cd7cb36e7676c9c7c</guid>
-            <pubDate>Wed, 16 Dec 2026 14:39:02 GMT</pubDate>
-            <description><![CDATA[هيئة البث الإسرائيلية: إصابة أفراد من الأمم المتحدة بسوريا إثر إطلاق الجيش الإسرائيلي النار خطأ في جبل الشيخ]]></description>
-            <content:encoded><![CDATA[هيئة البث الإسرائيلية: إصابة أفراد من الأمم المتحدة بسوريا إثر إطلاق الجيش الإسرائيلي النار خطأ في جبل الشيخ]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[القوات الحكومية اليمنية: نفذنا 672 عملية استهداف ضد مليشيا الحوثي في مختلف…]]></title>
-            <link>https://t.me/aljazeeraBrk/249719</link>
-            <guid isPermaLink="false">3aaabeb9d7fda8dc6ad8dc48f822fce4f44b354f9bac613ce49cc2b8ff8d33c4</guid>
-            <pubDate>Wed, 16 Dec 2026 14:15:02 GMT</pubDate>
-            <description><![CDATA[القوات الحكومية اليمنية: نفذنا 672 عملية استهداف ضد مليشيا الحوثي في مختلف جبهات القتال خلال الساعات الماضية]]></description>
-            <content:encoded><![CDATA[القوات الحكومية اليمنية: نفذنا 672 عملية استهداف ضد مليشيا الحوثي في مختلف جبهات القتال خلال الساعات الماضية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
