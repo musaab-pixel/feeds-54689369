@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 07:45:30 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 07:56:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وكالة الأنباء العراقية عن مصدر أمني: التزام واضح من منتسبي الألوية 45 و46 و47…]]></title>
+            <link>https://t.me/aljazeeraBrk/249862</link>
+            <guid isPermaLink="false">52291e34450075be841bab56eef1aa28d373812d9e5a25ab0997580d3ec8a592</guid>
+            <pubDate>Thu, 17 Dec 2026 07:48:02 GMT</pubDate>
+            <description><![CDATA[وكالة الأنباء العراقية عن مصدر أمني: التزام واضح من منتسبي الألوية 45 و46 و47 بالالتحاق بالمراكز المحددة]]></description>
+            <content:encoded><![CDATA[وكالة الأنباء العراقية عن مصدر أمني: التزام واضح من منتسبي الألوية 45 و46 و47 بالالتحاق بالمراكز المحددة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وكالة الأنباء العراقية عن مصدر أمني: مغادرة أعداد من منتسبي كتائب حزب_الله…]]></title>
             <link>https://t.me/aljazeeraBrk/249861</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 16 Dec 2026 02:51:02 GMT</pubDate>
             <description><![CDATA[وزير الطاقة الأمريكي: تدفقات النفط الحالية من الخليج تقارب مستويات ما قبل الأزمة مع إيران]]></description>
             <content:encoded><![CDATA[وزير الطاقة الأمريكي: تدفقات النفط الحالية من الخليج تقارب مستويات ما قبل الأزمة مع إيران]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وسائل إعلام أمريكية: العواصف التي احتاجت العاصمة واشنطن أدت إلى تعليق العمليات…]]></title>
-            <link>https://t.me/aljazeeraBrk/249662</link>
-            <guid isPermaLink="false">925040f041888c4cf0ec8208cc914bc434df0f9bf4335597dd76db26b9aab60d</guid>
-            <pubDate>Wed, 16 Dec 2026 02:50:02 GMT</pubDate>
-            <description><![CDATA[وسائل إعلام أمريكية: العواصف التي احتاجت العاصمة واشنطن أدت إلى تعليق العمليات بمطاري دالاس وريغان]]></description>
-            <content:encoded><![CDATA[وسائل إعلام أمريكية: العواصف التي احتاجت العاصمة واشنطن أدت إلى تعليق العمليات بمطاري دالاس وريغان]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
