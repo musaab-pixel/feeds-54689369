@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 11:13:59 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 11:25:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش الإيراني: إسقاط مسيرة أمريكية من طراز إم كيو إم ١٧٠ جنوب جزيرة قشم]]></title>
+            <link>https://t.me/aljazeeraBrk/249890</link>
+            <guid isPermaLink="false">677e84ee0ca6cb7af514491791a6ad53501ad9762c4a3c2cc639279af7d5a4e3</guid>
+            <pubDate>Thu, 17 Dec 2026 11:25:02 GMT</pubDate>
+            <description><![CDATA[الجيش الإيراني: إسقاط مسيرة أمريكية من طراز إم كيو إم ١٧٠ جنوب جزيرة قشم]]></description>
+            <content:encoded><![CDATA[الجيش الإيراني: إسقاط مسيرة أمريكية من طراز إم كيو إم ١٧٠ جنوب جزيرة قشم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجزيرة ترصد عمليات انسحاب مقاتلي الألوية من منطقة الجرف في محافظة بابل وسط…]]></title>
             <link>https://t.me/aljazeeraBrk/249889</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 16 Dec 2026 10:20:02 GMT</pubDate>
             <description><![CDATA[وزير العدل اللبناني: حزب الله يرفض المساواة مع باقي اللبنانيين]]></description>
             <content:encoded><![CDATA[وزير العدل اللبناني: حزب الله يرفض المساواة مع باقي اللبنانيين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وزير العدل اللبناني: حزب الله يقول ألا استقلالية للقضاء بمجرد وجود مسار قضائي…]]></title>
-            <link>https://t.me/aljazeeraBrk/249690</link>
-            <guid isPermaLink="false">19bddd64054849994cf6c77d44cfac24bfaea43be9aa419577a8701d32c04239</guid>
-            <pubDate>Wed, 16 Dec 2026 10:18:02 GMT</pubDate>
-            <description><![CDATA[وزير العدل اللبناني: حزب الله يقول ألا استقلالية للقضاء بمجرد وجود مسار قضائي لمساءلته]]></description>
-            <content:encoded><![CDATA[وزير العدل اللبناني: حزب الله يقول ألا استقلالية للقضاء بمجرد وجود مسار قضائي لمساءلته]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
