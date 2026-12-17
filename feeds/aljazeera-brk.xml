@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 00:26:33 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 01:34:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون يحظر استيراد السيارات…]]></title>
+            <link>https://t.me/aljazeeraBrk/249830</link>
+            <guid isPermaLink="false">887d9edf19b93f8ef640552e1302bb166d86366b1dd98bba9fc14adad3453383</guid>
+            <pubDate>Thu, 17 Dec 2026 01:24:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون يحظر استيراد السيارات الصينية والروسية والإيرانية]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون يحظر استيراد السيارات الصينية والروسية والإيرانية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام أمريكية: بلاغ عن تهديد بوجود قنبلة في مركز طبي شمال شرق العاصمة…]]></title>
             <link>https://t.me/aljazeeraBrk/249829</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 15 Dec 2026 13:43:02 GMT</pubDate>
             <description><![CDATA[الرئيس اللبناني: ممنوع أن تنكسر الدولة أو أن تتراجع والجيش والأجهزة الأمنية أكثر من خط أحمر]]></description>
             <content:encoded><![CDATA[الرئيس اللبناني: ممنوع أن تنكسر الدولة أو أن تتراجع والجيش والأجهزة الأمنية أكثر من خط أحمر]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الرئيس اللبناني: ما يجري ليس صراعا بين طائفة وأخرى بل بين مفهوم الدولة ومفهوم…]]></title>
-            <link>https://t.me/aljazeeraBrk/249477</link>
-            <guid isPermaLink="false">c30050a9942e2057ae862fe10cfbd3a577827e2376f5138df1f9bbe30efa46ca</guid>
-            <pubDate>Tue, 15 Dec 2026 13:42:02 GMT</pubDate>
-            <description><![CDATA[الرئيس اللبناني: ما يجري ليس صراعا بين طائفة وأخرى بل بين مفهوم الدولة ومفهوم اللادولة]]></description>
-            <content:encoded><![CDATA[الرئيس اللبناني: ما يجري ليس صراعا بين طائفة وأخرى بل بين مفهوم الدولة ومفهوم اللادولة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

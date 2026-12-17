@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 00:26:33 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 01:34:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون يحظر استيراد السيارات…]]></title>
+            <link>https://t.me/aljazeeraBrk/249830</link>
+            <guid isPermaLink="false">887d9edf19b93f8ef640552e1302bb166d86366b1dd98bba9fc14adad3453383</guid>
+            <pubDate>Thu, 17 Dec 2026 01:24:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون يحظر استيراد السيارات الصينية والروسية والإيرانية]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون يحظر استيراد السيارات الصينية والروسية والإيرانية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام أمريكية: بلاغ عن تهديد بوجود قنبلة في مركز طبي شمال شرق العاصمة…]]></title>
             <link>https://t.me/aljazeeraBrk/249829</link>
@@ -2290,15 +2299,6 @@ function init(){q(document,'.mfg').forEach(function(c){
             <pubDate>Wed, 16 Dec 2026 14:06:04 GMT</pubDate>
             <description><![CDATA[الرئيس الإيراني: أنشأنا مجلسا للحرب الاقتصادية ولن نسمح للعدو بأن يشل حركة البلاد]]></description>
             <content:encoded><![CDATA[الرئيس الإيراني: أنشأنا مجلسا للحرب الاقتصادية ولن نسمح للعدو بأن يشل حركة البلاد]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الرئيس الإيراني: لم نهرب من المفاوضات وسعينا دوما لحل الأزمة مع واشنطن بالحوار…]]></title>
-            <link>https://t.me/aljazeeraBrk/249718</link>
-            <guid isPermaLink="false">d7c464b193bdb311412e4e5c528d4fb1d508edca83a424a24ac085f8d2c794f9</guid>
-            <pubDate>Wed, 16 Dec 2026 14:06:04 GMT</pubDate>
-            <description><![CDATA[الرئيس الإيراني: لم نهرب من المفاوضات وسعينا دوما لحل الأزمة مع واشنطن بالحوار لكننا لن نقبل الإملاءات]]></description>
-            <content:encoded><![CDATA[الرئيس الإيراني: لم نهرب من المفاوضات وسعينا دوما لحل الأزمة مع واشنطن بالحوار لكننا لن نقبل الإملاءات]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
