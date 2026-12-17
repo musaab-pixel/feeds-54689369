@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 01:34:50 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 02:31:20 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف منطقة دارس بمديرية بني…]]></title>
+            <link>https://t.me/aljazeeraBrk/249831</link>
+            <guid isPermaLink="false">8b455686ab75fd313fca7443ed50a20f880ab3eb79ae4b5d63c3de2af119dbfd</guid>
+            <pubDate>Thu, 17 Dec 2026 02:26:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف منطقة دارس بمديرية بني الحارث بالعاصمة اليمنية صنعاء]]></description>
+            <content:encoded><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف منطقة دارس بمديرية بني الحارث بالعاصمة اليمنية صنعاء]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: مجلس الشيوخ الأمريكي يقر مشروع قانون يحظر استيراد السيارات…]]></title>
             <link>https://t.me/aljazeeraBrk/249830</link>
@@ -2290,15 +2299,6 @@ function init(){q(document,'.mfg').forEach(function(c){
             <pubDate>Wed, 16 Dec 2026 14:15:02 GMT</pubDate>
             <description><![CDATA[مصدر في الإسعاف والطوارئ بغزة: 3 مصابين بينهم امرأة بنيران قوات الاحتلال شمالي مدينة خان يونس]]></description>
             <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ بغزة: 3 مصابين بينهم امرأة بنيران قوات الاحتلال شمالي مدينة خان يونس]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الرئيس الإيراني: أنشأنا مجلسا للحرب الاقتصادية ولن نسمح للعدو بأن يشل حركة…]]></title>
-            <link>https://t.me/aljazeeraBrk/249717</link>
-            <guid isPermaLink="false">ff767e26b329fdefcdbf5d76691f02dcdc908f6d646e6d2df06cfe3ea90b9f6b</guid>
-            <pubDate>Wed, 16 Dec 2026 14:06:04 GMT</pubDate>
-            <description><![CDATA[الرئيس الإيراني: أنشأنا مجلسا للحرب الاقتصادية ولن نسمح للعدو بأن يشل حركة البلاد]]></description>
-            <content:encoded><![CDATA[الرئيس الإيراني: أنشأنا مجلسا للحرب الاقتصادية ولن نسمح للعدو بأن يشل حركة البلاد]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
