@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 13:44:32 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 13:57:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[هيئة الحشد الشعبي في العراق: رئيس أركان الهيئة يتوجه للجرف للإشراف على استبدال…]]></title>
+            <link>https://t.me/aljazeeraBrk/249912</link>
+            <guid isPermaLink="false">e5fd7d249d2889268f4be25da32adbf5c4a917ce9ea756cc23a955a002ee2069</guid>
+            <pubDate>Thu, 17 Dec 2026 13:49:03 GMT</pubDate>
+            <description><![CDATA[هيئة الحشد الشعبي في العراق: رئيس أركان الهيئة يتوجه للجرف للإشراف على استبدال القوات والتحضير لزيارة الزيدي]]></description>
+            <content:encoded><![CDATA[هيئة الحشد الشعبي في العراق: رئيس أركان الهيئة يتوجه للجرف للإشراف على استبدال القوات والتحضير لزيارة الزيدي]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارات تستهدف شبكات اتصالات في…]]></title>
             <link>https://t.me/aljazeeraBrk/249911</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 16 Dec 2026 13:50:02 GMT</pubDate>
             <description><![CDATA[بيان حكومي عراقي: الاعتداءات طالت ناقلات متعاقدة مع شركة تسويق النفط العراقية]]></description>
             <content:encoded><![CDATA[بيان حكومي عراقي: الاعتداءات طالت ناقلات متعاقدة مع شركة تسويق النفط العراقية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[بيان حكومي عراقي: استهداف ناقلات النفط تجاوز خطير على السيادة وتهديد مباشر…]]></title>
-            <link>https://t.me/aljazeeraBrk/249713</link>
-            <guid isPermaLink="false">977382ada7f4383d5af5aed6f9a500cae11ff4f75bd3ab14fca839f7c919a073</guid>
-            <pubDate>Wed, 16 Dec 2026 13:50:02 GMT</pubDate>
-            <description><![CDATA[بيان حكومي عراقي: استهداف ناقلات النفط تجاوز خطير على السيادة  وتهديد مباشر للأمن الاقتصادي وللملاحة البحرية]]></description>
-            <content:encoded><![CDATA[بيان حكومي عراقي: استهداف ناقلات النفط تجاوز خطير على السيادة  وتهديد مباشر للأمن الاقتصادي وللملاحة البحرية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
