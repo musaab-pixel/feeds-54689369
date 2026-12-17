@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 05:45:33 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 06:10:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسلة الجزيرة: مياه الأمطار تغرق خيام النازحين ومواقع الإيواء في مناطق عدة…]]></title>
+            <link>https://t.me/aljazeeraBrk/249838</link>
+            <guid isPermaLink="false">27cb2bcc8368f29b283f2fb07bc6efad853cae5593f043388ba1097272fa7cb5</guid>
+            <pubDate>Thu, 17 Dec 2026 06:04:02 GMT</pubDate>
+            <description><![CDATA[مراسلة الجزيرة: مياه الأمطار تغرق خيام النازحين ومواقع الإيواء في مناطق عدة بقطاع غزة]]></description>
+            <content:encoded><![CDATA[مراسلة الجزيرة: مياه الأمطار تغرق خيام النازحين ومواقع الإيواء في مناطق عدة بقطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[هيئة التجارة البحرية البريطانية: ربان ناقلة أفاد باصطدام مقذوف مجهول بها أثناء…]]></title>
             <link>https://t.me/aljazeeraBrk/249837</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 15 Dec 2026 14:16:02 GMT</pubDate>
             <description><![CDATA[رئيس مجلس القيادة الرئاسي اليمني: ندعو واشنطن لدعم جهود إنهاء الحصار عن تعز واستعادة الخدمات الأساسية]]></description>
             <content:encoded><![CDATA[رئيس مجلس القيادة الرئاسي اليمني: ندعو واشنطن لدعم جهود إنهاء الحصار عن تعز واستعادة الخدمات الأساسية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس مجلس القيادة الرئاسي اليمني: نواصل إجراءات تنفيذ قانون تصنيف الحوثيين…]]></title>
-            <link>https://t.me/aljazeeraBrk/249486</link>
-            <guid isPermaLink="false">5a420324888d7665508e7d3db3bb7465bd244d1ae9cbf3d8fd21c52d4842810b</guid>
-            <pubDate>Tue, 15 Dec 2026 14:16:02 GMT</pubDate>
-            <description><![CDATA[رئيس مجلس القيادة الرئاسي اليمني: نواصل إجراءات تنفيذ قانون تصنيف الحوثيين منظمة إرهابية]]></description>
-            <content:encoded><![CDATA[رئيس مجلس القيادة الرئاسي اليمني: نواصل إجراءات تنفيذ قانون تصنيف الحوثيين منظمة إرهابية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
