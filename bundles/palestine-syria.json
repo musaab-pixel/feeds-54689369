@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "664902b265ac090c7f1b2769e2e463b0cb47fa0c9038b504bbfa8b39dbbb86b5",
+            "content_html": "وسائل إعلام إسرائيلية: متظاهرون مقنعون ضد حكومة آيزنكوت يشتبكون مع الشرطة عند مدخل القدس الغربي",
+            "url": "https://t.me/aljazeeraBrk/250006",
+            "title": "وسائل إعلام إسرائيلية: متظاهرون مقنعون ضد حكومة آيزنكوت يشتبكون مع الشرطة عند…",
+            "summary": "وسائل إعلام إسرائيلية: متظاهرون مقنعون ضد حكومة آيزنكوت يشتبكون مع الشرطة عند مدخل القدس الغربي",
+            "date_modified": "2026-12-17T20:09:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "b5711598d3b289e06188b6b86d0eb16a1314fa089f1d517407b58b6aeb343e90",
             "content_html": "وسائل إعلام إسرائيلية: الشرطة تستخدم قنابل الصوت لتفريق متظاهرين ضد حكومة آيزنكوت في القدس",
             "url": "https://t.me/aljazeeraBrk/250005",
@@ -1497,10 +1508,10 @@
         },
         {
             "id": "d55e40db1f4287c4b54c42c3e5ce0133b9538fc0528031aebb80507c85a9620c",
-            "content_html": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+            "content_html": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
             "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
             "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-            "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+            "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
             "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg",
             "date_modified": "2026-12-17T12:00:00.000Z"
         },
@@ -1633,17 +1644,6 @@
             "url": "https://t.me/aljazeeraBrk/249885",
             "title": "الحشد الشعبي في العراق: مركز استقبال منتسبي اللواء 45 وقيادة عمليات الجزيرة…",
             "summary": "الحشد الشعبي في العراق: مركز استقبال منتسبي اللواء 45 وقيادة عمليات الجزيرة سيكون في محافظة صلاح الدين",
-            "date_modified": "2026-12-17T10:49:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "fd8bd49371e6e33c5919e85e4624c69a7a7481d3ea89178f3d38d554db0529b9",
-            "content_html": "الحشد الشعبي في العراق: مركز استقبال منتسبي اللواء 46 سيكون في محافظة ديالى",
-            "url": "https://t.me/aljazeeraBrk/249886",
-            "title": "الحشد الشعبي في العراق: مركز استقبال منتسبي اللواء 46 سيكون في محافظة ديالى",
-            "summary": "الحشد الشعبي في العراق: مركز استقبال منتسبي اللواء 46 سيكون في محافظة ديالى",
             "date_modified": "2026-12-17T10:49:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"

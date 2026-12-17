@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 20:02:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 20:13:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام إسرائيلية: متظاهرون مقنعون ضد حكومة آيزنكوت يشتبكون مع الشرطة عند…]]></title>
+            <link>https://t.me/aljazeeraBrk/250006</link>
+            <guid isPermaLink="false">664902b265ac090c7f1b2769e2e463b0cb47fa0c9038b504bbfa8b39dbbb86b5</guid>
+            <pubDate>Thu, 17 Dec 2026 20:09:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام إسرائيلية: متظاهرون مقنعون ضد حكومة آيزنكوت يشتبكون مع الشرطة عند مدخل القدس الغربي]]></description>
+            <content:encoded><![CDATA[وسائل إعلام إسرائيلية: متظاهرون مقنعون ضد حكومة آيزنكوت يشتبكون مع الشرطة عند مدخل القدس الغربي]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام إسرائيلية: الشرطة تستخدم قنابل الصوت لتفريق متظاهرين ضد حكومة…]]></title>
             <link>https://t.me/aljazeeraBrk/250005</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 16 Dec 2026 19:43:01 GMT</pubDate>
             <description><![CDATA[التحالف: تعرض محطة لتوليد الكهرباء في جازان لاعتداء بمقذوف أطلقته المليشيا الحوثية الإرهابية]]></description>
             <content:encoded><![CDATA[التحالف: تعرض محطة لتوليد الكهرباء في جازان لاعتداء بمقذوف أطلقته المليشيا الحوثية الإرهابية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الخارجية الأمريكية: إيران تسعى لاستهداف مسؤولين ومنشآت أمريكية في الشرق الأوسط]]></title>
-            <link>https://t.me/aljazeeraBrk/249806</link>
-            <guid isPermaLink="false">85933f45f139da44aca1eae862719208e81f5b55cf18f6737b6bc8977f705169</guid>
-            <pubDate>Wed, 16 Dec 2026 19:40:02 GMT</pubDate>
-            <description><![CDATA[الخارجية الأمريكية: إيران تسعى لاستهداف مسؤولين ومنشآت أمريكية في الشرق الأوسط]]></description>
-            <content:encoded><![CDATA[الخارجية الأمريكية: إيران تسعى لاستهداف مسؤولين ومنشآت أمريكية في الشرق الأوسط]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
