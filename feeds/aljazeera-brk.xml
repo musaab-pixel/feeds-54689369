@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 17:40:37 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 17:52:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام إسرائيلية: وزير الدفاع التقى قائد القيادة المركزية الأمريكية في أول…]]></title>
+            <link>https://t.me/aljazeeraBrk/249978</link>
+            <guid isPermaLink="false">8ab277fe703768698d393773a16b9641104552c7cb1c59816c18a9d43b3dd53c</guid>
+            <pubDate>Thu, 17 Dec 2026 17:45:05 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام إسرائيلية: وزير الدفاع التقى قائد القيادة المركزية الأمريكية في أول اجتماع عمل بينهما]]></description>
+            <content:encoded><![CDATA[وسائل إعلام إسرائيلية: وزير الدفاع التقى قائد القيادة المركزية الأمريكية في أول اجتماع عمل بينهما]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الأمن الوطني العراقي: ضبط محركات دافعة ولوحات تحكم ومنصات إطلاق صواريخ]]></title>
             <link>https://t.me/aljazeeraBrk/249976</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 16 Dec 2026 17:01:02 GMT</pubDate>
             <description><![CDATA[الخارجية الإيرانية: لا يمكننا أن نضمن الأمن في مضيق هرمز مع استمرار الحصار البحري علينا]]></description>
             <content:encoded><![CDATA[الخارجية الإيرانية: لا يمكننا أن نضمن الأمن في مضيق هرمز مع استمرار الحصار البحري علينا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الخارجية الإيرانية: سنتصدى لأي دولة تشارك في الحصار الأمريكي المفروض على موانئنا]]></title>
-            <link>https://t.me/aljazeeraBrk/249778</link>
-            <guid isPermaLink="false">1e4f1f8a6d5673dd7929b9cd5156a56bf649758488d66e3b2585d41ec9fd8b30</guid>
-            <pubDate>Wed, 16 Dec 2026 17:00:02 GMT</pubDate>
-            <description><![CDATA[الخارجية الإيرانية: سنتصدى لأي دولة تشارك في الحصار الأمريكي المفروض على موانئنا]]></description>
-            <content:encoded><![CDATA[الخارجية الإيرانية: سنتصدى لأي دولة تشارك في الحصار الأمريكي المفروض على موانئنا]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
