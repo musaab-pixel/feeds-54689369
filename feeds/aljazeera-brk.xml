@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 06:21:36 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 06:34:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مستوطنون هاجموا مسجد قرية كور جنوب طولكرم وأحرقوا شاحنة في محيطه…]]></title>
+            <link>https://t.me/aljazeeraBrk/249845</link>
+            <guid isPermaLink="false">c5e17263b92b94164ad4e458bb55699452d378cbe8af95a8955953055abba138</guid>
+            <pubDate>Thu, 17 Dec 2026 06:26:01 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مستوطنون هاجموا مسجد قرية كور جنوب طولكرم وأحرقوا شاحنة في محيطه بعد أن فشلوا في إحراقه]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مستوطنون هاجموا مسجد قرية كور جنوب طولكرم وأحرقوا شاحنة في محيطه بعد أن فشلوا في إحراقه]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[المتحدث باسم بلدية غزة للجزيرة: الاحتلال لا يزال يحاصر المعابر ويرفض إدخال…]]></title>
             <link>https://t.me/aljazeeraBrk/249844</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 15 Dec 2026 14:52:03 GMT</pubDate>
             <description><![CDATA[ترمب: أرمينيا وأذربيجان تدشنان حقبة جديدة من الوئام والشراكة الاقتصادية المزدهرة في آسيا الوسطى]]></description>
             <content:encoded><![CDATA[ترمب: أرمينيا وأذربيجان تدشنان حقبة جديدة من الوئام والشراكة الاقتصادية المزدهرة في آسيا الوسطى]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[ترمب: الصراع بين أرمينيا وأذربيجان تسبب على مدى أكثر من 35 عاما في معاناة هائلة…]]></title>
-            <link>https://t.me/aljazeeraBrk/249492</link>
-            <guid isPermaLink="false">1c624024f8a87e079a7d07f0cb1792f5d83fb63672f888997414ae6227fcce48</guid>
-            <pubDate>Tue, 15 Dec 2026 14:52:02 GMT</pubDate>
-            <description><![CDATA[ترمب: الصراع بين أرمينيا وأذربيجان تسبب على مدى أكثر من 35 عاما في معاناة هائلة وأودى بحياة الآلاف]]></description>
-            <content:encoded><![CDATA[ترمب: الصراع بين أرمينيا وأذربيجان تسبب على مدى أكثر من 35 عاما في معاناة هائلة وأودى بحياة الآلاف]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
