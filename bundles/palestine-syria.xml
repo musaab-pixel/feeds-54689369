@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 02:31:20 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 02:42:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما المليشيا الحوثية…]]></title>
+            <link>https://t.me/aljazeeraBrk/249832</link>
+            <guid isPermaLink="false">08ca98a047e4b94683b4e16f8aa53ceba32cdbbb0e246399bf9c036b41e11ad2</guid>
+            <pubDate>Thu, 17 Dec 2026 02:33:02 GMT</pubDate>
+            <description><![CDATA[التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما المليشيا الحوثية الإرهابية باتجاه شرق السعودية]]></description>
+            <content:encoded><![CDATA[التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما المليشيا الحوثية الإرهابية باتجاه شرق السعودية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف منطقة دارس بمديرية بني…]]></title>
             <link>https://t.me/aljazeeraBrk/249831</link>
@@ -2290,15 +2299,6 @@ function init(){q(document,'.mfg').forEach(function(c){
             <pubDate>Wed, 16 Dec 2026 14:15:02 GMT</pubDate>
             <description><![CDATA[القوات الحكومية اليمنية: نفذنا 672 عملية استهداف ضد مليشيا الحوثي في مختلف جبهات القتال خلال الساعات الماضية]]></description>
             <content:encoded><![CDATA[القوات الحكومية اليمنية: نفذنا 672 عملية استهداف ضد مليشيا الحوثي في مختلف جبهات القتال خلال الساعات الماضية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر في الإسعاف والطوارئ بغزة: 3 مصابين بينهم امرأة بنيران قوات الاحتلال شمالي…]]></title>
-            <link>https://t.me/aljazeeraBrk/249720</link>
-            <guid isPermaLink="false">086d2695b7a97df6ec69cd7ea043a5434d7c9cc5a90e38357ac7cefe4731b1cb</guid>
-            <pubDate>Wed, 16 Dec 2026 14:15:02 GMT</pubDate>
-            <description><![CDATA[مصدر في الإسعاف والطوارئ بغزة: 3 مصابين بينهم امرأة بنيران قوات الاحتلال شمالي مدينة خان يونس]]></description>
-            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ بغزة: 3 مصابين بينهم امرأة بنيران قوات الاحتلال شمالي مدينة خان يونس]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

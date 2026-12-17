@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 02:31:20 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 02:42:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما المليشيا الحوثية…]]></title>
+            <link>https://t.me/aljazeeraBrk/249832</link>
+            <guid isPermaLink="false">08ca98a047e4b94683b4e16f8aa53ceba32cdbbb0e246399bf9c036b41e11ad2</guid>
+            <pubDate>Thu, 17 Dec 2026 02:33:02 GMT</pubDate>
+            <description><![CDATA[التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما المليشيا الحوثية الإرهابية باتجاه شرق السعودية]]></description>
+            <content:encoded><![CDATA[التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما المليشيا الحوثية الإرهابية باتجاه شرق السعودية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف منطقة دارس بمديرية بني…]]></title>
             <link>https://t.me/aljazeeraBrk/249831</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 15 Dec 2026 14:07:02 GMT</pubDate>
             <description><![CDATA[حزب الله: العدوان الإسرائيلي على البقاع أمس لن تردعه التنازلات ولا المفاوضات المباشرة]]></description>
             <content:encoded><![CDATA[حزب الله: العدوان الإسرائيلي على البقاع أمس لن تردعه التنازلات ولا المفاوضات المباشرة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مستشفى شهداء الأقصى: شهيد ومصابون في غارة من مسيرة إسرائيلية على شارع صلاح…]]></title>
-            <link>https://t.me/aljazeeraBrk/249479</link>
-            <guid isPermaLink="false">84534c0de0c6d7446450b3060ffd3c1701b33f8d1a2a3fd91b821cd96f11e2fe</guid>
-            <pubDate>Tue, 15 Dec 2026 13:52:02 GMT</pubDate>
-            <description><![CDATA[مستشفى شهداء الأقصى: شهيد ومصابون في غارة من مسيرة إسرائيلية على شارع صلاح الدين وسط قطاع غزة]]></description>
-            <content:encoded><![CDATA[مستشفى شهداء الأقصى: شهيد ومصابون في غارة من مسيرة إسرائيلية على شارع صلاح الدين وسط قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
