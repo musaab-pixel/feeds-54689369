@@ -5,6 +5,28 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "2011578a6d1f349cc19aab367d4a4e0b46c3ae77512352d86a7e8e7f7eb7baf6",
+            "content_html": "التحالف: الدفاعات الجوية اعترضت ودمرت مسيرتين أطلقتهما المليشيا الحوثية الإرهابية باتجاه منطقة الرياض",
+            "url": "https://t.me/aljazeeraBrk/249951",
+            "title": "التحالف: الدفاعات الجوية اعترضت ودمرت مسيرتين أطلقتهما المليشيا الحوثية…",
+            "summary": "التحالف: الدفاعات الجوية اعترضت ودمرت مسيرتين أطلقتهما المليشيا الحوثية الإرهابية باتجاه منطقة الرياض",
+            "date_modified": "2026-12-17T16:39:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
+            "id": "6fd79d840497621e0aabe83c03139aa6e49e6695b36233349b54aa4c9ccf3dec",
+            "content_html": "هيئة بحرية بريطانية: سقوط حطام ناتج عن مقذوفات على أسطح سفن في الفجيرة بالإمارات ما تسبب بأضرار طفيفة",
+            "url": "https://t.me/aljazeeraBrk/249950",
+            "title": "هيئة بحرية بريطانية: سقوط حطام ناتج عن مقذوفات على أسطح سفن في الفجيرة…",
+            "summary": "هيئة بحرية بريطانية: سقوط حطام ناتج عن مقذوفات على أسطح سفن في الفجيرة بالإمارات ما تسبب بأضرار طفيفة",
+            "date_modified": "2026-12-17T16:37:05.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "fbd84bccfcf2a88067f2619eae0b49d41894e57641169403a8e2947077b1f15c",
             "content_html": "وزارة الداخلية العراقية: إتمام عملية دخول الوحدات وتمركزها في الجرف دون تسجيل أي خروق",
             "url": "https://t.me/aljazeeraBrk/249949",
@@ -802,6 +824,24 @@
             }
         },
         {
+            "id": "d55e40db1f4287c4b54c42c3e5ce0133b9538fc0528031aebb80507c85a9620c",
+            "content_html": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+            "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+            "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+            "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg",
+            "date_modified": "2026-12-17T12:00:00.000Z"
+        },
+        {
+            "id": "2f71deafdbee7b14c56d049cb5dba498ee4570bed715abcbd7a752633e98d5c1",
+            "content_html": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+            "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+            "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+            "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-UNOCHA-Yemen-01.jpg/image560x340cropped.jpg",
+            "date_modified": "2026-12-17T12:00:00.000Z"
+        },
+        {
             "id": "5288fa8354a0d9b4d661a44e14d18f8ecde0971f0172463c3937fd59fc9180b1",
             "content_html": "<b>الدفاع المدني: </b>إصابة أربعة مدنيين جراء حادث سير متسلسل ناجم عن تصادم خمس سيارات مع شاحنة كبيرة في منطقة قارة على طريق دمشق – حمص<br><br>|لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
             "url": "https://t.me/HalabTodayTV/144069",
@@ -1587,48 +1627,6 @@
             "summary": "<p data-path-to-node=\"12\" dir=\"rtl\" style=\"text-align: justify;\">شنّت قوات الاحتلال، فجر اليوم الخميس 17 كانون الأول/ ديسمبر 2026، حملة اقتحامات ومداهمات واسعة في عدة محافظات بالضفة الغربية المحتلة لليوم الرابع على التوالي، أسفرت عن اعتقال 78 فلسطينياً على الأقل، بينهم نائب في المجلس التشريعي ورئيس بلدية سابق وأسرى محررون وشاب من ذوي الاحتياجات الخاصة، وسط تحويل منازل إلى مراكز للتحقيق الميداني وممارسة التنكيل بحق الأهالي.</p>\n<p data-path-to-node=\"13\" dir=\"rtl\" style=\"text-align: justify;\">وأفاد مكتب إعلام الأسرى بأن قوات الاحتلال اقتحمت مدينة البيرة وداهمت عشرات المنازل، واعتقلت 20 فلسطينياً، هم: رئيس بلدية البيرة السابق إسلام الطويل، والنائب الدكتور محمود الرمحي، والدكتور محمد متولي، والمهندس محمد صقر، إلى جانب عباس قرعان، وأحمد عماد عوض الله، وحمدي حسنين رمانة، ومحمد حسنين رمانة، وصهيب ماهر رمانة، ومحمود رمضان الحلبي، وقسام موسى عابد، ومعاذ موسى عابد، وموسى أبو قبيطة، وحسام عطيوي، وماجد أبو خديجة، ومحمد القاضي، ومصطفى القاضي، وصديق العوري، وعبد الفتاح العوري، وعبد الرحمن حمدان.</p>\n<p data-path-to-node=\"15\" dir=\"rtl\" style=\"text-align: justify;\">كما اعتقلت قوات الاحتلال خمسة فلسطينيين خلال اقتحام بلدة سنجل شمال رام الله، هم: الشيخ نور رضوان كراكرة، ونجيب مسالمة، والشقيقان موسى ومصعب أسامة طوافشة، وحسن حسين عصفور، في حين ذكرت مصادر محلية أن قوات الاحتلال داهمت منزلاً خلال اقتحامها بلدة بيتونيا غرب المدينة.</p>\n<p data-path-to-node=\"16\" dir=\"rtl\" style=\"text-align: justify;\"><span style=\"color:#2980b9;\"><b data-index-in-node=\"0\" data-path-to-node=\"16\">جنين: تحويل منزل إلى مركز تحقيق في ميثلون واعتقال 24 فلسطينياً</b></span></p>\n<p data-path-to-node=\"17\" dir=\"rtl\" style=\"text-align: justify;\">وفي محافظة جنين، أوضح مكتب إعلام الأسرى أن قوات الاحتلال اقتحمت بلدة ميثلون جنوب المحافظة، وحوّلت أحد المنازل إلى مركز للتحقيق، وأخضعت عشرات الأهالي للاعتقال والاستجواب، عُرف منهم 24 معتقلاً، هم: طارق عايد نعيرات، وحسن حسام ربايعة، وأمير غسان ربايعة، ومحمد علي ربايعة، ومحمود جمال نعيرات، ويزن رائد ربايعة، ورفعت يوسف ربايعة، ويحيى حسام ربايعة، ومجد كمال نعيرات (من ذوي الاحتياجات الخاصة)، وحمزة ذياب الشيب، وعبد الحي رائد الشيب، وعلي رائد الشيب، وسعيد مصطفى ربايعة، وعبد سعيد ربايعة، وحسني مراد ربايعة، ومراد العنبر ربايعة، وخالد ماجد ربايعة، وسعيد جمال نعيرات، ويوسف محمد جرار، وأيهم عميد ربايعة، وعميد نمر ربايعة، وأيمن ذيب جرار، وإياس أكرم نعيرات، وأحمد جمال نعيرات.</p>\n<p data-path-to-node=\"18\" dir=\"rtl\" style=\"text-align: justify;\">وبالتوازي، أفادت وسائل إعلام ومصادر محلية باقتحام قوات الاحتلال قرية دير غزالة شمال شرق جنين ومداهمة أحد المنازل فيها.</p>\n<p data-path-to-node=\"19\" dir=\"rtl\" style=\"text-align: justify;\"><span style=\"color:#2980b9;\"><b data-index-in-node=\"0\" data-path-to-node=\"19\">نابلس والخليل: اعتقال أسرى محررين وتنكيل بشاب في البلدة القديمة</b></span></p>\n<p data-path-to-node=\"20\" dir=\"rtl\" style=\"text-align: justify;\">أما في محافظة نابلس، فشنّت قوات الاحتلال حملة اعتقالات في المدينة طالت عشرة فلسطينيين، هم: الأسير المحرر مهند الأغبر، الذي أمضى 14 عاماً في الأسر سابقاً، ورائد عليوي، وشرحبيل جبريني، ومجاهد الحمامي، وحسام قطناني، ومجدي قطب، وعبد الله الكوسا، وإيهاب المدبوح، وإبراهيم شواهنة، وعلاء الدبعي.</p>\n<p data-path-to-node=\"21\" dir=\"rtl\" style=\"text-align: justify;\">كما اعتقلت أربعة فلسطينيين خلال اقتحام قرية سالم شرق المدينة، هم: عمرو حسني جبارة، ومحمد فرسان اشتية، والأسير المحرر صهيب عاكف اشتية، وهارون عمران عواد.</p>\n<p data-path-to-node=\"22\" dir=\"rtl\" style=\"text-align: justify;\">وفي مدينة الخليل، اعتقلت قوات الاحتلال ثمانية فلسطينيين، هم: سعد القواسمة، وتامر راجح الرجبي، ومحمد أيوب الرجبي، وإياد شبانة، وجبرين الأطرش، والأسير المحرر معاذ أبو رموز، وعطاء أبو رموز، ومحمد نعيم أبو اسنينة، فيما أفادت مصادر محلية بأن قوات الاحتلال نكّلت بأحد الشبان ونزعت ملابسه خلال اقتحامها البلدة القديمة بالمدينة.</p>\n<p data-path-to-node=\"23\" dir=\"rtl\" style=\"text-align: justify;\"><span style=\"color:#2980b9;\"><b data-index-in-node=\"0\" data-path-to-node=\"23\">سلفيت وطوباس: اعتقالات وتعزيزات عسكرية ومصادرة مركبة</b></span></p>\n<p data-path-to-node=\"24\" dir=\"rtl\" style=\"text-align: justify;\">وفي محافظة سلفيت، اعتقلت قوات الاحتلال أربعة فلسطينيين خلال اقتحام المدينة، هم: حسام شاهين، وأبو العبد فاتوني، والشيخ عزيز الفتاش، وعبد الرحمن شاهين.</p>\n<p data-path-to-node=\"25\" dir=\"rtl\" style=\"text-align: justify;\">وفي محافظة طوباس، اعتقلت قوات الاحتلال ثلاثة شبان خلال اقتحام بلدة عقابا شمال المحافظة، هم: حمزة عماد حسن أبو عرة، ومحمد هاشم أبو عرة، ويامن ناجح الياسين، في وقتٍ أفادت فيه مصادر محلية باقتحام مدينة طوباس ومصادرة مركبة فيها، واقتحام بلدة طمون جنوباً ومداهمة أحد المنازل وسط الدفع بتعزيزات عسكرية نحو البلدة.</p>\n<p data-path-to-node=\"26\" dir=\"rtl\" style=\"text-align: justify;\">وأكّد مكتب إعلام الأسرى أن تواصل حملات الاعتقال الجماعية واقتحام البلدات والقرى ومداهمة المنازل، إلى جانب تحويل بعضها إلى مراكز للتحقيق واستهداف الأسرى المحررين والشخصيات العامة، يعكس اتساع سياسة الملاحقة التي ينتهجها الاحتلال بحق الفلسطينيين، ويضاعف معاناة العائلات في ظل استمرار الاقتحامات والاعتقالات.</p>",
             "image": "https://refugeesps.net/thumb/265x160/uploads/images/2026/12/Hmtl7.jpeg",
             "date_modified": "2026-12-17T07:10:49.641Z"
-        },
-        {
-            "id": "2db66a5ee635a0baec95ef7c05d304c8e368323eebb731c5e8994288350dde93",
-            "content_html": "<p data-path-to-node=\"2\" dir=\"rtl\" style=\"text-align: justify;\">اقتحمت قوات الاحتلال، فجر اليوم الخميس 17 كانون الأول/ ديسمبر 2026، خمسة مخيمات للاجئين الفلسطينيين في الضفة الغربية المحتلة، شملت مخيمَي عسكر القديم وبلاطة شرق نابلس، ومخيم العروب شمال الخليل، ومخيمَي عقبة جبر وعين السلطان في محافظة أريحا، ونفّذت عمليات دهم وتفتيش لمنازل الأهالي وسط انتشار عسكري مكثف، وذلك غداة مواجهات شهدها مخيم الجلزون شمال رام الله.</p>\n<p data-path-to-node=\"3\" dir=\"rtl\" style=\"text-align: justify;\">وأفادت مصادر محلية ووسائل إعلام بأن قوات الاحتلال اقتحمت، فجر اليوم، مخيم عسكر القديم ثم مخيم بلاطة للاجئين شرق مدينة نابلس.</p>\n<p data-path-to-node=\"4\" dir=\"rtl\" style=\"text-align: justify;\">وفي محافظة أريحا، ذكرت المصادر ذاتها أن قوات الاحتلال اقتحمت مخيمَي عقبة جبر وعين السلطان، وداهمت عدداً من منازل اللاجئين فيهما، بالتزامن مع انتشار آلياتها العسكرية في أزقة المخيمين.</p>\n<p data-path-to-node=\"5\" dir=\"rtl\" style=\"text-align: justify;\">أما في محافظة الخليل جنوب الضفة الغربية، فاقتحمت قوات الاحتلال مخيم العروب للاجئين، ونفّذت عمليات مداهمة لمنازل الأهالي تخلّلتها حملة اعتقالات في صفوف الشبان.</p>\n<p data-path-to-node=\"6\" dir=\"rtl\" style=\"text-align: justify;\">وجاءت هذه الاقتحامات عقب اندلاع مواجهات، مساء أمس الأربعاء، بين الشبان وقوات الاحتلال في مخيم الجلزون شمال رام الله، وسط إطلاق لقنابل الغاز والصوت، بحسب ما أوردته مصادر محلية ووسائل إعلام.</p>\n<p data-path-to-node=\"7\" dir=\"rtl\" style=\"text-align: justify;\">وتأتي هذه الاقتحامات في سياق الحملات اليومية المتواصلة التي تشنّها قوات الاحتلال ضد مخيمات اللاجئين في الضفة الغربية المحتلة، عبر تكثيف عمليات الدهم والاعتقال وترويع السكان.</p>",
-            "url": "https://refugeesps.net/post/38214/%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%AA%D9%82%D8%AA%D8%AD%D9%85-%D8%AE%D9%85%D8%B3%D8%A9-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA-%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D9%88%D8%AA%D8%AF%D8%A7%D9%87%D9%85-%D9%85%D9%86%D8%A7%D8%B2%D9%84",
-            "title": "قوات الاحتلال تقتحم خمسة مخيمات للاجئين الفلسطينيين وتداهم منازل",
-            "summary": "<p data-path-to-node=\"2\" dir=\"rtl\" style=\"text-align: justify;\">اقتحمت قوات الاحتلال، فجر اليوم الخميس 17 كانون الأول/ ديسمبر 2026، خمسة مخيمات للاجئين الفلسطينيين في الضفة الغربية المحتلة، شملت مخيمَي عسكر القديم وبلاطة شرق نابلس، ومخيم العروب شمال الخليل، ومخيمَي عقبة جبر وعين السلطان في محافظة أريحا، ونفّذت عمليات دهم وتفتيش لمنازل الأهالي وسط انتشار عسكري مكثف، وذلك غداة مواجهات شهدها مخيم الجلزون شمال رام الله.</p>\n<p data-path-to-node=\"3\" dir=\"rtl\" style=\"text-align: justify;\">وأفادت مصادر محلية ووسائل إعلام بأن قوات الاحتلال اقتحمت، فجر اليوم، مخيم عسكر القديم ثم مخيم بلاطة للاجئين شرق مدينة نابلس.</p>\n<p data-path-to-node=\"4\" dir=\"rtl\" style=\"text-align: justify;\">وفي محافظة أريحا، ذكرت المصادر ذاتها أن قوات الاحتلال اقتحمت مخيمَي عقبة جبر وعين السلطان، وداهمت عدداً من منازل اللاجئين فيهما، بالتزامن مع انتشار آلياتها العسكرية في أزقة المخيمين.</p>\n<p data-path-to-node=\"5\" dir=\"rtl\" style=\"text-align: justify;\">أما في محافظة الخليل جنوب الضفة الغربية، فاقتحمت قوات الاحتلال مخيم العروب للاجئين، ونفّذت عمليات مداهمة لمنازل الأهالي تخلّلتها حملة اعتقالات في صفوف الشبان.</p>\n<p data-path-to-node=\"6\" dir=\"rtl\" style=\"text-align: justify;\">وجاءت هذه الاقتحامات عقب اندلاع مواجهات، مساء أمس الأربعاء، بين الشبان وقوات الاحتلال في مخيم الجلزون شمال رام الله، وسط إطلاق لقنابل الغاز والصوت، بحسب ما أوردته مصادر محلية ووسائل إعلام.</p>\n<p data-path-to-node=\"7\" dir=\"rtl\" style=\"text-align: justify;\">وتأتي هذه الاقتحامات في سياق الحملات اليومية المتواصلة التي تشنّها قوات الاحتلال ضد مخيمات اللاجئين في الضفة الغربية المحتلة، عبر تكثيف عمليات الدهم والاعتقال وترويع السكان.</p>",
-            "image": "https://refugeesps.net/thumb/620x430/uploads/images/2026/12/ppsA9.jpeg",
-            "date_modified": "2026-12-17T07:10:49.641Z"
-        },
-        {
-            "id": "79d3ec587d1a559880f6110807ef38c22fbc60d6a79f89d50974e9e8f1610a22",
-            "content_html": "حماس: حماية المدنيين وإنقاذهم من البرد والغرق يجب أن يكونا أولوية فعلية لا مجرد تصريحات شكلية أو مواقف خجولة",
-            "url": "https://t.me/aljazeeraBrk/249848",
-            "title": "حماس: حماية المدنيين وإنقاذهم من البرد والغرق يجب أن يكونا أولوية فعلية لا مجرد…",
-            "summary": "حماس: حماية المدنيين وإنقاذهم من البرد والغرق يجب أن يكونا أولوية فعلية لا مجرد تصريحات شكلية أو مواقف خجولة",
-            "date_modified": "2026-12-17T07:06:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "fb37925cf0f94ce56d560895a650d7d5cc70cf4f9d7dbdeb3a917820ce338128",
-            "content_html": "حماس: نطالب مجلس السلام والوسطاء بخطوات تلزم الاحتلال بفتح المعابر لإدخال الخيام والبيوت المتنقلة والمساعدات",
-            "url": "https://t.me/aljazeeraBrk/249847",
-            "title": "حماس: نطالب مجلس السلام والوسطاء بخطوات تلزم الاحتلال بفتح المعابر لإدخال…",
-            "summary": "حماس: نطالب مجلس السلام والوسطاء بخطوات تلزم الاحتلال بفتح المعابر لإدخال الخيام والبيوت المتنقلة والمساعدات",
-            "date_modified": "2026-12-17T07:05:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "6e914ed6da7dc2c1cc7a0a83856d2cb98bc3d0324f89009cf9e907811127a9e1",
-            "content_html": "<b>الدفاع المدني: </b>وفاة شخصين وإصابة 24 آخرين جراء 17 حادث سير في عموم سوريا يوم أمس الأربعاء<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/144052",
-            "title": "الدفاع المدني: وفاة شخصين وإصابة 24 آخرين جراء 17 حادث سير في عموم سوريا يوم…",
-            "summary": "<b>الدفاع المدني: </b>وفاة شخصين وإصابة 24 آخرين جراء 17 حادث سير في عموم سوريا يوم أمس الأربعاء<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "date_modified": "2026-12-17T07:04:08.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
-            }
         }
     ]
 }
