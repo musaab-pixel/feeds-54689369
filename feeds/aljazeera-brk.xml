@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 18 Dec 2026 07:10:54 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 07:22:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في مستشفى الشفاء: إصابة طفل برصاص قوات الاحتلال الإسرائيلي في بيت لاهيا…]]></title>
+            <link>https://t.me/aljazeeraBrk/250048</link>
+            <guid isPermaLink="false">9bb89de906ecf91d102751e90f733f1402a1591f3488b80936a941ba40016f00</guid>
+            <pubDate>Fri, 18 Dec 2026 07:18:02 GMT</pubDate>
+            <description><![CDATA[مصدر في مستشفى الشفاء: إصابة طفل برصاص قوات الاحتلال الإسرائيلي في بيت لاهيا شمالي قطاع غزة]]></description>
+            <content:encoded><![CDATA[مصدر في مستشفى الشفاء: إصابة طفل برصاص قوات الاحتلال الإسرائيلي في بيت لاهيا شمالي قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الحكومية اليمنية: 58 غارة جوية على مواقع وتجمعات الحوثيين في صبر وغرب تعز]]></title>
             <link>https://t.me/aljazeeraBrk/250047</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 07:13:02 GMT</pubDate>
             <description><![CDATA[رئيس بلدية غزة للجزيرة: القطاع يواجه كارثة إنسانية من صنع الاحتلال الذي يصر على استمرارها بمواصلة الحصار]]></description>
             <content:encoded><![CDATA[رئيس بلدية غزة للجزيرة: القطاع يواجه كارثة إنسانية من صنع الاحتلال الذي يصر على استمرارها بمواصلة الحصار]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حماس: حماية المدنيين وإنقاذهم من البرد والغرق يجب أن يكونا أولوية فعلية لا مجرد…]]></title>
-            <link>https://t.me/aljazeeraBrk/249848</link>
-            <guid isPermaLink="false">79d3ec587d1a559880f6110807ef38c22fbc60d6a79f89d50974e9e8f1610a22</guid>
-            <pubDate>Thu, 17 Dec 2026 07:06:02 GMT</pubDate>
-            <description><![CDATA[حماس: حماية المدنيين وإنقاذهم من البرد والغرق يجب أن يكونا أولوية فعلية لا مجرد تصريحات شكلية أو مواقف خجولة]]></description>
-            <content:encoded><![CDATA[حماس: حماية المدنيين وإنقاذهم من البرد والغرق يجب أن يكونا أولوية فعلية لا مجرد تصريحات شكلية أو مواقف خجولة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
