@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 18 Dec 2026 05:49:46 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 06:01:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: تفعيل صفارات الإنذار في كييف ومقاطعات أوكرانية تحذيرا من هجوم…]]></title>
+            <link>https://t.me/aljazeeraBrk/250041</link>
+            <guid isPermaLink="false">8af09bdd5dad5374e305666cb22121f511e2246de6ab59167f7471e9fa607bed</guid>
+            <pubDate>Fri, 18 Dec 2026 05:49:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: تفعيل صفارات الإنذار في كييف ومقاطعات أوكرانية تحذيرا من هجوم بالمسيرات]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: تفعيل صفارات الإنذار في كييف ومقاطعات أوكرانية تحذيرا من هجوم بالمسيرات]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزارة الدفاع الروسية: أسقطنا الليلة الماضية 341 مسيرة أوكرانية]]></title>
             <link>https://t.me/aljazeeraBrk/250040</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 06:17:03 GMT</pubDate>
             <description><![CDATA[المتحدث باسم بلدية غزة للجزيرة: أغلب خيام النازحين في القطاع لم تعد صالحة للاستخدام]]></description>
             <content:encoded><![CDATA[المتحدث باسم بلدية غزة للجزيرة: أغلب خيام النازحين في القطاع لم تعد صالحة للاستخدام]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المتحدث باسم بلدية غزة للجزيرة: معظم مخيمات الإيواء تحولت إلى برك لمياه الأمطار…]]></title>
-            <link>https://t.me/aljazeeraBrk/249841</link>
-            <guid isPermaLink="false">94a908758435f633acc4228a40a33a2baa50dba743bf59dcd054fbd95e7ffa1d</guid>
-            <pubDate>Thu, 17 Dec 2026 06:17:02 GMT</pubDate>
-            <description><![CDATA[المتحدث باسم بلدية غزة للجزيرة: معظم مخيمات الإيواء تحولت إلى برك لمياه الأمطار والصرف الصحي]]></description>
-            <content:encoded><![CDATA[المتحدث باسم بلدية غزة للجزيرة: معظم مخيمات الإيواء تحولت إلى برك لمياه الأمطار والصرف الصحي]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
