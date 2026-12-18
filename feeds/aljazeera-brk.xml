@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 18 Dec 2026 07:22:24 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 08:08:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وزارة الصحة بغزة: وفاة رضيعة عمرها 33 يوما بسبب البرد الشديد ليرتفع عدد وفيات…]]></title>
+            <link>https://t.me/aljazeeraBrk/250049</link>
+            <guid isPermaLink="false">348e9cfc329301c6283780371f5691306397f4821cf4bd4cccff6d2451f3e8ef</guid>
+            <pubDate>Fri, 18 Dec 2026 07:58:02 GMT</pubDate>
+            <description><![CDATA[وزارة الصحة بغزة: وفاة رضيعة عمرها 33 يوما بسبب البرد الشديد ليرتفع عدد وفيات الأطفال منذ بداية الشتاء إلى 3]]></description>
+            <content:encoded><![CDATA[وزارة الصحة بغزة: وفاة رضيعة عمرها 33 يوما بسبب البرد الشديد ليرتفع عدد وفيات الأطفال منذ بداية الشتاء إلى 3]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر في مستشفى الشفاء: إصابة طفل برصاص قوات الاحتلال الإسرائيلي في بيت لاهيا…]]></title>
             <link>https://t.me/aljazeeraBrk/250048</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 07:15:02 GMT</pubDate>
             <description><![CDATA[رئيس بلدية غزة للجزيرة: بلديات القطاع تعمل بطاقة 15% من إمكانياتها بسبب تدمير الاحتلال المباني والمركبات]]></description>
             <content:encoded><![CDATA[رئيس بلدية غزة للجزيرة: بلديات القطاع تعمل بطاقة 15% من إمكانياتها بسبب تدمير الاحتلال المباني والمركبات]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس بلدية غزة للجزيرة: القطاع يواجه كارثة إنسانية من صنع الاحتلال الذي يصر على…]]></title>
-            <link>https://t.me/aljazeeraBrk/249849</link>
-            <guid isPermaLink="false">8f03775614d985ab0be11c14474cfb64434643b23b512914c31a346778080744</guid>
-            <pubDate>Thu, 17 Dec 2026 07:13:02 GMT</pubDate>
-            <description><![CDATA[رئيس بلدية غزة للجزيرة: القطاع يواجه كارثة إنسانية من صنع الاحتلال الذي يصر على استمرارها بمواصلة الحصار]]></description>
-            <content:encoded><![CDATA[رئيس بلدية غزة للجزيرة: القطاع يواجه كارثة إنسانية من صنع الاحتلال الذي يصر على استمرارها بمواصلة الحصار]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
