@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 18 Dec 2026 09:29:29 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 09:41:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسلة الجزيرة: قوات الاحتلال تطلق قنابل الصوت على فلسطينيين محتجين على مصادرة…]]></title>
+            <link>https://t.me/aljazeeraBrk/250071</link>
+            <guid isPermaLink="false">4b4c44e145215370e7a3d94ebd02f992730558e93354813a4feaf7d17f0263b3</guid>
+            <pubDate>Fri, 18 Dec 2026 09:36:02 GMT</pubDate>
+            <description><![CDATA[مراسلة الجزيرة: قوات الاحتلال تطلق قنابل الصوت على فلسطينيين محتجين على مصادرة مستوطنين لأراضيهم غرب رام الله]]></description>
+            <content:encoded><![CDATA[مراسلة الجزيرة: قوات الاحتلال تطلق قنابل الصوت على فلسطينيين محتجين على مصادرة مستوطنين لأراضيهم غرب رام الله]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجيش السوداني: قواتنا تصدت لهجوم شنته قوات الدعم السريع والحركة الشعبية بمنطقة…]]></title>
             <link>https://t.me/aljazeeraBrk/250070</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 09:39:02 GMT</pubDate>
             <description><![CDATA[المكتب الإعلامي الحكومي بغزة: وفاة أكثر من 18 فلسطينيا إثر تداعيات المنخفضات الجوية والبرد وانهيارات المباني]]></description>
             <content:encoded><![CDATA[المكتب الإعلامي الحكومي بغزة: وفاة أكثر من 18 فلسطينيا إثر تداعيات المنخفضات الجوية والبرد وانهيارات المباني]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المكتب الإعلامي الحكومي بغزة: القطاع يغرق مع كل منخفض جوي ومجلس السلام يثبت…]]></title>
-            <link>https://t.me/aljazeeraBrk/249871</link>
-            <guid isPermaLink="false">18433dbdf42bb512e0325c0f5c0c013039f234e8f821ae30a79b729b85fd0fdd</guid>
-            <pubDate>Thu, 17 Dec 2026 09:38:02 GMT</pubDate>
-            <description><![CDATA[المكتب الإعلامي الحكومي بغزة: القطاع يغرق مع كل منخفض جوي ومجلس السلام يثبت عجزه عن توفير أبسط أدوات الإنقاذ]]></description>
-            <content:encoded><![CDATA[المكتب الإعلامي الحكومي بغزة: القطاع يغرق مع كل منخفض جوي ومجلس السلام يثبت عجزه عن توفير أبسط أدوات الإنقاذ]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
