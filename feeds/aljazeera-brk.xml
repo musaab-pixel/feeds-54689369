@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 18 Dec 2026 12:00:20 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 12:23:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[المتحدثة باسم اليونيسف بغزة للجزيرة: الأوضاع في قطاع غزة خطيرة للغاية على…]]></title>
+            <link>https://t.me/aljazeeraBrk/250090</link>
+            <guid isPermaLink="false">a4eb2ff60320e55d8fb70414ef6f3a722236f1a20b058e11ade8d6cda735c189</guid>
+            <pubDate>Fri, 18 Dec 2026 12:13:02 GMT</pubDate>
+            <description><![CDATA[المتحدثة باسم اليونيسف بغزة للجزيرة: الأوضاع في قطاع غزة خطيرة للغاية على الأطفال رغم وقف إطلاق النار]]></description>
+            <content:encoded><![CDATA[المتحدثة باسم اليونيسف بغزة للجزيرة: الأوضاع في قطاع غزة خطيرة للغاية على الأطفال رغم وقف إطلاق النار]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مستشارية الأمن القومي في العراق: أبواب الجرف مفتوحة للمواطنين وسلطة القانون لا…]]></title>
             <link>https://t.me/aljazeeraBrk/250088</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 12:04:02 GMT</pubDate>
             <description><![CDATA[اتحاد بلديات قطاع غزة: الكارثة الإنسانية والخدمية تتفاقم مع توالي المنخفضات الجوية والوقت ينفد بسرعة]]></description>
             <content:encoded><![CDATA[اتحاد بلديات قطاع غزة: الكارثة الإنسانية والخدمية تتفاقم مع توالي المنخفضات الجوية والوقت ينفد بسرعة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الجيش الإيراني: إسقاط مسيرة أمريكية من طراز إم كيو إم ١٧٠ جنوب جزيرة قشم]]></title>
-            <link>https://t.me/aljazeeraBrk/249890</link>
-            <guid isPermaLink="false">677e84ee0ca6cb7af514491791a6ad53501ad9762c4a3c2cc639279af7d5a4e3</guid>
-            <pubDate>Thu, 17 Dec 2026 11:25:02 GMT</pubDate>
-            <description><![CDATA[الجيش الإيراني: إسقاط مسيرة أمريكية من طراز إم كيو إم ١٧٠ جنوب جزيرة قشم]]></description>
-            <content:encoded><![CDATA[الجيش الإيراني: إسقاط مسيرة أمريكية من طراز إم كيو إم ١٧٠ جنوب جزيرة قشم]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
