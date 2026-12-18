@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 18 Dec 2026 13:10:09 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 13:21:48 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[آيزنكوت: تمت الموافقة على إرسال أفراد شرطة إلى مصر للتدرب قريبا لكن ذلك لا يعني…]]></title>
+            <link>https://t.me/aljazeeraBrk/250099</link>
+            <guid isPermaLink="false">dcc4678d3d3944c3cb1a26f235e7ed5e545a581e3980b4945d7d140650cea466</guid>
+            <pubDate>Fri, 18 Dec 2026 13:12:04 GMT</pubDate>
+            <description><![CDATA[آيزنكوت: تمت الموافقة على إرسال أفراد شرطة إلى مصر للتدرب قريبا لكن ذلك لا يعني بالضرورة أنهم سينجحون]]></description>
+            <content:encoded><![CDATA[آيزنكوت: تمت الموافقة على إرسال أفراد شرطة إلى مصر للتدرب قريبا لكن ذلك لا يعني بالضرورة أنهم سينجحون]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[آيزنكوت: لن نقبل بأي نتيجة أقل من تفكيك قدرات حماس العسكرية والسلطوية وهذا…]]></title>
             <link>https://t.me/aljazeeraBrk/250098</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 12:18:04 GMT</pubDate>
             <description><![CDATA[المتحدثة باسم اليونيسف في غزة للجزيرة: الأطباء يعملون في الظلام ولا إضاءة لديهم إلا من هواتفهم الجوالة]]></description>
             <content:encoded><![CDATA[المتحدثة باسم اليونيسف في غزة للجزيرة: الأطباء يعملون في الظلام ولا إضاءة لديهم إلا من هواتفهم الجوالة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المتحدثة باسم اليونيسف في غزة للجزيرة: اختلاط مياه المطر بمياه الصرف الصحي…]]></title>
-            <link>https://t.me/aljazeeraBrk/249898</link>
-            <guid isPermaLink="false">fc6c9eb90b85c35be7d18e067a23bf9163da59d005e725a9d8036d7deabc541e</guid>
-            <pubDate>Thu, 17 Dec 2026 12:18:03 GMT</pubDate>
-            <description><![CDATA[المتحدثة باسم اليونيسف في غزة للجزيرة: اختلاط مياه المطر بمياه الصرف الصحي يفاقم المشكلات الصحية في القطاع]]></description>
-            <content:encoded><![CDATA[المتحدثة باسم اليونيسف في غزة للجزيرة: اختلاط مياه المطر بمياه الصرف الصحي يفاقم المشكلات الصحية في القطاع]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
