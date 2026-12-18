@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "b7da27924c77ccec1513fd4529cf6c6b381d5ae1752da4a265775ed148eaed24",
+            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aZEdwMDJtc0pTRTNqNTJZYzg3TjBUTERJSkROUUE2UU5RaEEyeW9WaG44bGJVblVvSFBqdDJvUHNZNzBxdWZ4TGs2ZF9zckE?oc=5\" target=\"_blank\">أتلتيك بلباو يستقبل سفير فلسطين ويواصل دعم مدارس \"الأونروا\" في سوريا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الموقف الرياضي</font>",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aZEdwMDJtc0pTRTNqNTJZYzg3TjBUTERJSkROUUE2UU5RaEEyeW9WaG44bGJVblVvSFBqdDJvUHNZNzBxdWZ4TGs2ZF9zckE?oc=5",
+            "title": "أتلتيك بلباو يستقبل سفير فلسطين ويواصل دعم مدارس \"الأونروا\" في سوريا - الموقف الرياضي",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aZEdwMDJtc0pTRTNqNTJZYzg3TjBUTERJSkROUUE2UU5RaEEyeW9WaG44bGJVblVvSFBqdDJvUHNZNzBxdWZ4TGs2ZF9zckE?oc=5\" target=\"_blank\">أتلتيك بلباو يستقبل سفير فلسطين ويواصل دعم مدارس \"الأونروا\" في سوريا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الموقف الرياضي</font>",
+            "date_modified": "2026-12-18T19:36:53.000Z",
+            "author": {
+                "name": "الموقف الرياضي"
+            }
+        },
+        {
             "id": "7c54136c02864aabd0cc04b8332836b132789eaa5f0c55d096970383e72af5a3",
             "content_html": "بحرية الجيش الإيراني: اندلاع حريق في ناقلة نفط مخالفة شرق مضيق هرمز إثر اصطدامها بلغم بحري",
             "url": "https://t.me/aljazeeraBrk/250209",
@@ -1634,17 +1645,6 @@
             "title": "حماس: المنخفض الجوي الأخير فاقم الكارثة الإنسانية وترك عشرات الآلاف من النازحين…",
             "summary": "حماس: المنخفض الجوي الأخير فاقم الكارثة الإنسانية وترك عشرات الآلاف من النازحين بلا مأوى",
             "date_modified": "2026-12-18T10:49:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "6ad9f7d7ed0048f6f75e1c5229593f026d41e60f971c0aea279c2acc00faf06e",
-            "content_html": "حماس: رفض الاحتلال إدخال الخيام والبيوت المتنقلة يفاقم معاناة أكثر من 1.4 مليون نازح ويخالف اتفاق وقف النار",
-            "url": "https://t.me/aljazeeraBrk/250073",
-            "title": "حماس: رفض الاحتلال إدخال الخيام والبيوت المتنقلة يفاقم معاناة أكثر من 1.4 مليون…",
-            "summary": "حماس: رفض الاحتلال إدخال الخيام والبيوت المتنقلة يفاقم معاناة أكثر من 1.4 مليون نازح ويخالف اتفاق وقف النار",
-            "date_modified": "2026-12-18T10:48:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
             }
