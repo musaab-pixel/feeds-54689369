@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 18 Dec 2026 11:13:42 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 11:48:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[بيان حكومي عراقي: رئيس الوزراء يترأس اجتماعا أمنيا شمالي بابل بحضور عدد من…]]></title>
+            <link>https://t.me/aljazeeraBrk/250086</link>
+            <guid isPermaLink="false">1ee551cfd5c5be530f48f07574dde194e364ef4d4e553624df5fc7489da9c5c7</guid>
+            <pubDate>Fri, 18 Dec 2026 11:42:02 GMT</pubDate>
+            <description><![CDATA[بيان حكومي عراقي: رئيس الوزراء يترأس اجتماعا أمنيا شمالي بابل بحضور عدد من القيادات الأمنية والعسكرية]]></description>
+            <content:encoded><![CDATA[بيان حكومي عراقي: رئيس الوزراء يترأس اجتماعا أمنيا شمالي بابل بحضور عدد من القيادات الأمنية والعسكرية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: رئيس الوزراء العراقي يصل إلى منطقة الجرف بعد استبدال القوات…]]></title>
             <link>https://t.me/aljazeeraBrk/250085</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 10:49:02 GMT</pubDate>
             <description><![CDATA[الحشد الشعبي في العراق: مركز استقبال منتسبي اللواء 45 وقيادة عمليات الجزيرة سيكون في محافظة صلاح الدين]]></description>
             <content:encoded><![CDATA[الحشد الشعبي في العراق: مركز استقبال منتسبي اللواء 45 وقيادة عمليات الجزيرة سيكون في محافظة صلاح الدين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الحشد الشعبي في العراق: مركز استقبال منتسبي اللواء 46 سيكون في محافظة ديالى]]></title>
-            <link>https://t.me/aljazeeraBrk/249886</link>
-            <guid isPermaLink="false">fd8bd49371e6e33c5919e85e4624c69a7a7481d3ea89178f3d38d554db0529b9</guid>
-            <pubDate>Thu, 17 Dec 2026 10:49:02 GMT</pubDate>
-            <description><![CDATA[الحشد الشعبي في العراق: مركز استقبال منتسبي اللواء 46 سيكون في محافظة ديالى]]></description>
-            <content:encoded><![CDATA[الحشد الشعبي في العراق: مركز استقبال منتسبي اللواء 46 سيكون في محافظة ديالى]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
