@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 18 Dec 2026 18:38:07 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 18:49:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[التحالف: تعرض محطة كهربائية في منطقة جازان لاعتداء من قبل المليشيا الحوثية…]]></title>
+            <link>https://t.me/aljazeeraBrk/250207</link>
+            <guid isPermaLink="false">cb977ac689fbd9a1e7eab5db2e02ad0a1dc983d537c50accc819135dde1e5b75</guid>
+            <pubDate>Fri, 18 Dec 2026 18:47:03 GMT</pubDate>
+            <description><![CDATA[التحالف: تعرض محطة كهربائية في منطقة جازان لاعتداء من قبل المليشيا الحوثية الإرهابية]]></description>
+            <content:encoded><![CDATA[التحالف: تعرض محطة كهربائية في منطقة جازان لاعتداء من قبل المليشيا الحوثية الإرهابية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[حزب الله: ندين استمرار السلطة اللبنانية في الخضوع للإملاءات الأمريكية ونحملها…]]></title>
             <link>https://t.me/aljazeeraBrk/250206</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 20:17:02 GMT</pubDate>
             <description><![CDATA[الحرس الثوري الإيراني: انفجار ناقلتي نفط شمالي ميناء خصب العماني جراء اصطدامهما بألغام بحرية]]></description>
             <content:encoded><![CDATA[الحرس الثوري الإيراني: انفجار ناقلتي نفط شمالي ميناء خصب العماني جراء اصطدامهما بألغام بحرية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[ترمب: نحقق النصر في مواجهة إيران ولا يمكن السماح لها بامتلاك سلاح نووي ونسيطر…]]></title>
-            <link>https://t.me/aljazeeraBrk/250007</link>
-            <guid isPermaLink="false">a3296dd0d698f4ee8b8af1f8c12bf7e0cc07c738c89cd42e2e1d38b71e626333</guid>
-            <pubDate>Thu, 17 Dec 2026 20:16:02 GMT</pubDate>
-            <description><![CDATA[ترمب: نحقق النصر في مواجهة إيران ولا يمكن السماح لها بامتلاك سلاح نووي ونسيطر بشكل كامل على مضيق هرمز]]></description>
-            <content:encoded><![CDATA[ترمب: نحقق النصر في مواجهة إيران ولا يمكن السماح لها بامتلاك سلاح نووي ونسيطر بشكل كامل على مضيق هرمز]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
