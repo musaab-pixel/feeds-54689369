@@ -4,7 +4,7 @@
         <title>Miftah Funding Bundle 3</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "Miftah Funding Bundle 3" (type: bundle)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 07:57:44 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 09:53:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -1181,6 +1181,23 @@
 <p><strong>Lot 1</strong>: Central and Eastern Africa (Uganda, Zambia)<br><strong>Lot 2</strong>: Central Asia (Kazakhstan, Kyrgyzstan)</p>
 <p>Profile: expertise in media or social research (qualitative interviews, content analysis), good knowledge of local media landscapes, strong written English. Local or regional teams preferred.</p>
 <p>Deadline: <strong>8 January 2027</strong>, 9:00 a.m. (Paris time, GMT+1)<br>Location: remote, with data collection in the countries covered<br>Application language: English</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Was uns 2026 Mut gemacht hat]]></title>
+            <link>https://bosch-stiftung.de/story/was-uns-2026-mut-gemacht-hat</link>
+            <guid isPermaLink="false">9deb4ed1144c55aaab8a1f81a1e38e048979b7bae75be2d10108e391e4aabd24</guid>
+            <pubDate>Thu, 17 Dec 2026 09:35:11 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Was uns 2026 Mut gemacht hat</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>Claudia Hagen</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-17T10:35:11+01:00" title="Donnerstag, 17 Dezember 2026 - 10:35" class="datetime">Do. 17 Dez 2026 - 10:35</time>
+</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Was uns 2026 Mut gemacht hat</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>Claudia Hagen</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-17T10:35:11+01:00" title="Donnerstag, 17 Dezember 2026 - 10:35" class="datetime">Do. 17 Dez 2026 - 10:35</time>
+</span>
+]]></content:encoded>
+            <author>Claudia Hagen</author>
         </item>
         <item>
             <title><![CDATA[Democracy in 2026: green shoots of renewal amid growing pressures]]></title>
@@ -5092,23 +5109,6 @@ Ketil Raknes, leder for Institutt for kommunikasjon ved Høyskolen Kristiania om
 <p>Read more about <a href="https://civitates-eu.org/restricting-the-right-to-protest-a-bad-omen-for-democracy/">the erosion of civic space in Europe here</a>.</p>
 ]]></content:encoded>
             <author>admin@Samuel</author>
-        </item>
-        <item>
-            <title><![CDATA[Gesundheitsdaten: MEDI:CUS sorgt für eine gemeinsame digitale Infrastruktur]]></title>
-            <link>https://bosch-stiftung.de/story/gesundheitsdaten-medicus-sorgt-fuer-eine-gemeinsame-digitale-infrastruktur</link>
-            <guid isPermaLink="false">94e39257e88c3ab4eb086f8f6c09edd084935f2324f7497b2a18bc88c4fba4ee</guid>
-            <pubDate>Fri, 13 Nov 2026 09:00:35 GMT</pubDate>
-            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Gesundheitsdaten: MEDI:CUS sorgt für eine gemeinsame digitale Infrastruktur </span>
-<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>palasthotel</span></span>
-<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-11-13T10:00:35+01:00" title="Freitag, 13 November 2026 - 10:00" class="datetime">Fr. 13 Nov 2026 - 10:00</time>
-</span>
-]]></description>
-            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Gesundheitsdaten: MEDI:CUS sorgt für eine gemeinsame digitale Infrastruktur </span>
-<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>palasthotel</span></span>
-<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-11-13T10:00:35+01:00" title="Freitag, 13 November 2026 - 10:00" class="datetime">Fr. 13 Nov 2026 - 10:00</time>
-</span>
-]]></content:encoded>
-            <author>palasthotel</author>
         </item>
     </channel>
 </rss>

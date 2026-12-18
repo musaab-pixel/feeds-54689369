@@ -4,10 +4,27 @@
         <title>bosch-stiftung.de</title>
         <link>https://www.bosch-stiftung.de/rss.xml</link>
         <description>RSS Factory feed "bosch-stiftung.de" (type: native)</description>
-        <lastBuildDate>Wed, 16 Dec 2026 10:45:02 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 09:53:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Was uns 2026 Mut gemacht hat]]></title>
+            <link>https://bosch-stiftung.de/story/was-uns-2026-mut-gemacht-hat</link>
+            <guid isPermaLink="false">9deb4ed1144c55aaab8a1f81a1e38e048979b7bae75be2d10108e391e4aabd24</guid>
+            <pubDate>Thu, 17 Dec 2026 09:35:11 GMT</pubDate>
+            <description><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Was uns 2026 Mut gemacht hat</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>Claudia Hagen</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-17T10:35:11+01:00" title="Donnerstag, 17 Dezember 2026 - 10:35" class="datetime">Do. 17 Dez 2026 - 10:35</time>
+</span>
+]]></description>
+            <content:encoded><![CDATA[<span class="field field--name-title field--type-string field--label-hidden">Was uns 2026 Mut gemacht hat</span>
+<span class="field field--name-uid field--type-entity-reference field--label-hidden"><span>Claudia Hagen</span></span>
+<span class="field field--name-created field--type-created field--label-hidden"><time datetime="2026-12-17T10:35:11+01:00" title="Donnerstag, 17 Dezember 2026 - 10:35" class="datetime">Do. 17 Dez 2026 - 10:35</time>
+</span>
+]]></content:encoded>
+            <author>Claudia Hagen</author>
+        </item>
         <item>
             <title><![CDATA[Wappnen für El Niño]]></title>
             <link>https://bosch-stiftung.de/wappnen-fuer-el-nino</link>

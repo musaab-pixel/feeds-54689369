@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"bosch-stiftung.de\" (type: native)",
     "items": [
         {
+            "id": "9deb4ed1144c55aaab8a1f81a1e38e048979b7bae75be2d10108e391e4aabd24",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Was uns 2026 Mut gemacht hat</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>Claudia Hagen</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-17T10:35:11+01:00\" title=\"Donnerstag, 17 Dezember 2026 - 10:35\" class=\"datetime\">Do. 17 Dez 2026 - 10:35</time>\n</span>\n",
+            "url": "https://bosch-stiftung.de/story/was-uns-2026-mut-gemacht-hat",
+            "title": "Was uns 2026 Mut gemacht hat",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Was uns 2026 Mut gemacht hat</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>Claudia Hagen</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-17T10:35:11+01:00\" title=\"Donnerstag, 17 Dezember 2026 - 10:35\" class=\"datetime\">Do. 17 Dez 2026 - 10:35</time>\n</span>\n",
+            "date_modified": "2026-12-17T09:35:11.000Z",
+            "author": {
+                "name": "Claudia Hagen"
+            }
+        },
+        {
             "id": "44351eaf43aef84706d88fef7de5ff108c5ba868dbc259b15ee2c1f94ac7be2d",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Wappnen für El Niño</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>ebolta</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-16T11:25:51+01:00\" title=\"Mittwoch, 16 Dezember 2026 - 11:25\" class=\"datetime\">Mi. 16 Dez 2026 - 11:25</time>\n</span>\n",
             "url": "https://bosch-stiftung.de/wappnen-fuer-el-nino",
