@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 17 Dec 2026 23:25:01 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 00:01:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[إي بي سي عن مسؤول: وزارة الخارجية الأمريكية أوقفت تشغيل بعض أنظمتها بسبب مخاوف…]]></title>
+            <link>https://t.me/aljazeeraBrk/250026</link>
+            <guid isPermaLink="false">1a4cc89dbf2bce0611598ddb369ca21996692fd9f115e1ecb0cac426608e48f2</guid>
+            <pubDate>Thu, 17 Dec 2026 23:55:02 GMT</pubDate>
+            <description><![CDATA[إي بي سي عن مسؤول: وزارة الخارجية الأمريكية أوقفت تشغيل بعض أنظمتها بسبب مخاوف من احتمال حدوث اختراق للبيانات]]></description>
+            <content:encoded><![CDATA[إي بي سي عن مسؤول: وزارة الخارجية الأمريكية أوقفت تشغيل بعض أنظمتها بسبب مخاوف من احتمال حدوث اختراق للبيانات]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[سي إن إن عن مصدر: مسؤولون أمريكيون بحثوا نقل القيادة الكوبية إلى بلد مثل تركيا…]]></title>
             <link>https://t.me/aljazeeraBrk/250025</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 16 Dec 2026 22:26:02 GMT</pubDate>
             <description><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف مفرق المخا بمديرية موزع في تعز]]></description>
             <content:encoded><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف مفرق المخا بمديرية موزع في تعز]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وزير الدفاع الإسرائيلي: ناقشت مع هيغسيث جهودنا للتصدي لتهديد إيران ومنعها من…]]></title>
-            <link>https://t.me/aljazeeraBrk/249826</link>
-            <guid isPermaLink="false">b690fefd351791607e23c8a8398989be330660e299a5c13062a7cfb6dc48a39b</guid>
-            <pubDate>Wed, 16 Dec 2026 21:31:02 GMT</pubDate>
-            <description><![CDATA[وزير الدفاع الإسرائيلي: ناقشت مع هيغسيث جهودنا للتصدي لتهديد إيران ومنعها من امتلاك قدرات نووية أو استراتيجية]]></description>
-            <content:encoded><![CDATA[وزير الدفاع الإسرائيلي: ناقشت مع هيغسيث جهودنا للتصدي لتهديد إيران ومنعها من امتلاك قدرات نووية أو استراتيجية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
