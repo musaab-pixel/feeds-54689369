@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 18 Dec 2026 21:57:48 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 22:57:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[أ.ب: كشف بيانات عملاء في منصتين تابعتين لبرامج الرعاية الصحية الأمريكية في…]]></title>
+            <link>https://t.me/aljazeeraBrk/250215</link>
+            <guid isPermaLink="false">0149778cca3381035de2aa5383a4fa5be432d4c5110c6fbb82199f2f8f6a9e0e</guid>
+            <pubDate>Fri, 18 Dec 2026 22:50:01 GMT</pubDate>
+            <description><![CDATA[أ.ب: كشف بيانات عملاء في منصتين تابعتين لبرامج الرعاية الصحية الأمريكية في إلينوي ونيفادا بعد هجوم إلكتروني]]></description>
+            <content:encoded><![CDATA[أ.ب: كشف بيانات عملاء في منصتين تابعتين لبرامج الرعاية الصحية الأمريكية في إلينوي ونيفادا بعد هجوم إلكتروني]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[ترمب: الحصار البحري المفروض على إيران الأعظم في التاريخ ولم يسبق أن شهد العالم…]]></title>
             <link>https://t.me/aljazeeraBrk/250214</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 21:38:02 GMT</pubDate>
             <description><![CDATA[مصادر دبلوماسية للجزيرة: مشروع القرار يؤكد أن هذه المهام لا تشكل تمديدا لولاية اليونيفيل]]></description>
             <content:encoded><![CDATA[مصادر دبلوماسية للجزيرة: مشروع القرار يؤكد أن هذه المهام لا تشكل تمديدا لولاية اليونيفيل]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصادر دبلوماسية للجزيرة: مشروع القرار يطلب خفضا تدريجيا لقوات اليونيفيل لكن…]]></title>
-            <link>https://t.me/aljazeeraBrk/250015</link>
-            <guid isPermaLink="false">b4f5fa3e31a0467148be406c38fec2681f5e323ba8d1769b7636038024eb4dee</guid>
-            <pubDate>Thu, 17 Dec 2026 21:36:02 GMT</pubDate>
-            <description><![CDATA[مصادر دبلوماسية للجزيرة: مشروع القرار يطلب خفضا تدريجيا لقوات اليونيفيل لكن يسمح لها بمهام خلال فترة الخفض]]></description>
-            <content:encoded><![CDATA[مصادر دبلوماسية للجزيرة: مشروع القرار يطلب خفضا تدريجيا لقوات اليونيفيل لكن يسمح لها بمهام خلال فترة الخفض]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
