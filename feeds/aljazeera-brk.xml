@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 18 Dec 2026 09:41:06 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 10:04:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: وفاة 13 طفلا بسبب البرد منذ توقيع اتفاق…]]></title>
+            <link>https://t.me/aljazeeraBrk/250072</link>
+            <guid isPermaLink="false">dbe57dddaaf07c9cb693d13cc201e43ee95b058c4ecc3f98622e95430db852ba</guid>
+            <pubDate>Fri, 18 Dec 2026 09:53:02 GMT</pubDate>
+            <description><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: وفاة 13 طفلا بسبب البرد منذ توقيع اتفاق وقف إطلاق النار في أكتوبر 2025]]></description>
+            <content:encoded><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: وفاة 13 طفلا بسبب البرد منذ توقيع اتفاق وقف إطلاق النار في أكتوبر 2025]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسلة الجزيرة: قوات الاحتلال تطلق قنابل الصوت على فلسطينيين محتجين على مصادرة…]]></title>
             <link>https://t.me/aljazeeraBrk/250071</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 09:40:01 GMT</pubDate>
             <description><![CDATA[المكتب الإعلامي الحكومي بغزة: تضرر أكثر من 120,000 أسرة وغرق وتضرر أكثر من 160,000 خيمة في المنخفضات الأخيرة]]></description>
             <content:encoded><![CDATA[المكتب الإعلامي الحكومي بغزة: تضرر أكثر من 120,000 أسرة وغرق وتضرر أكثر من 160,000 خيمة في المنخفضات الأخيرة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المكتب الإعلامي الحكومي بغزة: وفاة أكثر من 18 فلسطينيا إثر تداعيات المنخفضات…]]></title>
-            <link>https://t.me/aljazeeraBrk/249872</link>
-            <guid isPermaLink="false">9222a02e87584a2138331a323c027f80e44c67fd6d90d3786fab466140c92846</guid>
-            <pubDate>Thu, 17 Dec 2026 09:39:02 GMT</pubDate>
-            <description><![CDATA[المكتب الإعلامي الحكومي بغزة: وفاة أكثر من 18 فلسطينيا إثر تداعيات المنخفضات الجوية والبرد وانهيارات المباني]]></description>
-            <content:encoded><![CDATA[المكتب الإعلامي الحكومي بغزة: وفاة أكثر من 18 فلسطينيا إثر تداعيات المنخفضات الجوية والبرد وانهيارات المباني]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
