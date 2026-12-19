@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 01:06:49 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 01:19:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيدان ومصابون فى غارة إسرائيلية استهدفت منزلا…]]></title>
+            <link>https://t.me/aljazeeraBrk/250224</link>
+            <guid isPermaLink="false">92410d1703787ac818c3fb98ebeba10969e405409898efa2396c903efe47ffb1</guid>
+            <pubDate>Sat, 19 Dec 2026 01:15:02 GMT</pubDate>
+            <description><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيدان ومصابون فى غارة إسرائيلية استهدفت منزلا بمخيم المغازي وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيدان ومصابون فى غارة إسرائيلية استهدفت منزلا بمخيم المغازي وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر بالإسعاف والطوارئ في غزة: مصابون إثر استهداف طائرات إسرائيلية منزلا في…]]></title>
             <link>https://t.me/aljazeeraBrk/250223</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 23:21:02 GMT</pubDate>
             <description><![CDATA[سي إن إن عن مصدر: مسؤولون أمريكيون بحثوا نقل القيادة الكوبية إلى بلد مثل تركيا لكن الجانب الكوبي لم يوافق]]></description>
             <content:encoded><![CDATA[سي إن إن عن مصدر: مسؤولون أمريكيون بحثوا نقل القيادة الكوبية إلى بلد مثل تركيا لكن الجانب الكوبي لم يوافق]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[سي إن إن عن مسؤول في البنتاغون: لا نخوض في تكهنات حول مواقف افتراضية أو عمليات…]]></title>
-            <link>https://t.me/aljazeeraBrk/250024</link>
-            <guid isPermaLink="false">a985be18fdca2c678de45ea86b20fa7bd325f6d139c1db3c6692ed0463a09ce6</guid>
-            <pubDate>Thu, 17 Dec 2026 22:56:02 GMT</pubDate>
-            <description><![CDATA[سي إن إن عن مسؤول في البنتاغون: لا نخوض في تكهنات حول مواقف افتراضية أو عمليات مستقبلية لاعتبارات أمن العمليات]]></description>
-            <content:encoded><![CDATA[سي إن إن عن مسؤول في البنتاغون: لا نخوض في تكهنات حول مواقف افتراضية أو عمليات مستقبلية لاعتبارات أمن العمليات]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

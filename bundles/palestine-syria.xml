@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 01:06:49 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 01:19:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيدان ومصابون فى غارة إسرائيلية استهدفت منزلا…]]></title>
+            <link>https://t.me/aljazeeraBrk/250224</link>
+            <guid isPermaLink="false">92410d1703787ac818c3fb98ebeba10969e405409898efa2396c903efe47ffb1</guid>
+            <pubDate>Sat, 19 Dec 2026 01:15:02 GMT</pubDate>
+            <description><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيدان ومصابون فى غارة إسرائيلية استهدفت منزلا بمخيم المغازي وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيدان ومصابون فى غارة إسرائيلية استهدفت منزلا بمخيم المغازي وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر بالإسعاف والطوارئ في غزة: مصابون إثر استهداف طائرات إسرائيلية منزلا في…]]></title>
             <link>https://t.me/aljazeeraBrk/250223</link>
@@ -1468,15 +1477,6 @@
             <pubDate>Fri, 18 Dec 2026 12:32:01 GMT</pubDate>
             <description><![CDATA[آيزنكوت خلال اجتماع أمني في فرقة غزة: تعهدت بنزع سلاح حماس خلال 18 شهرا وهذا ما سنفعله]]></description>
             <content:encoded><![CDATA[آيزنكوت خلال اجتماع أمني في فرقة غزة: تعهدت بنزع سلاح حماس خلال 18 شهرا وهذا ما سنفعله]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[آيزنكوت خلال اجتماع أمني في فرقة غزة: تعهدت بنزع سلاح حماس خلال 18 شهرا وهذا من…]]></title>
-            <link>https://t.me/aljazeeraBrk/250092</link>
-            <guid isPermaLink="false">73b3138b83c5dce42ab3b9e83fe3ae2923fb4bd205067bea2567f93ab1df0e9a</guid>
-            <pubDate>Fri, 18 Dec 2026 12:31:02 GMT</pubDate>
-            <description><![CDATA[آيزنكوت خلال اجتماع أمني في فرقة غزة: تعهدت بنزع سلاح حماس خلال 18 شهرا وهذا من سنفعله]]></description>
-            <content:encoded><![CDATA[آيزنكوت خلال اجتماع أمني في فرقة غزة: تعهدت بنزع سلاح حماس خلال 18 شهرا وهذا من سنفعله]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
