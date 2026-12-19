@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 09:03:27 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 09:27:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وكالة الأنباء العراقية: جهاز الأمن الوطني يضبط خرقا نفطيا في أحد خطوط نقل النفط…]]></title>
+            <link>https://t.me/aljazeeraBrk/250278</link>
+            <guid isPermaLink="false">d5ab06f9eb96798c06a76454636cfa21ce3f9e7ca23241e89ffe80ee84ed26c9</guid>
+            <pubDate>Sat, 19 Dec 2026 09:18:02 GMT</pubDate>
+            <description><![CDATA[وكالة الأنباء العراقية: جهاز الأمن الوطني يضبط خرقا نفطيا في أحد خطوط نقل النفط الخام بمنطقة الدورة في بغداد]]></description>
+            <content:encoded><![CDATA[وكالة الأنباء العراقية: جهاز الأمن الوطني يضبط خرقا نفطيا في أحد خطوط نقل النفط الخام بمنطقة الدورة في بغداد]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[رئيس الوزراء العراقي: نعمل على تعزيز الأمن وسيادة القانون وماضون في مكافحة…]]></title>
             <link>https://t.me/aljazeeraBrk/250277</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 10:57:02 GMT</pubDate>
             <description><![CDATA[ممثل منظمة الصحة العالمية في السودان للجزيرة: نزوح نحو 300 ألف شخص في إقليم النيل الأزرق منذ أكتوبر]]></description>
             <content:encoded><![CDATA[ممثل منظمة الصحة العالمية في السودان للجزيرة: نزوح نحو 300 ألف شخص في إقليم النيل الأزرق منذ أكتوبر]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الكرملين: العسكريون الروس سيتخذون الإجراءات المناسبة في حال رصد أدلة على…]]></title>
-            <link>https://t.me/aljazeeraBrk/250078</link>
-            <guid isPermaLink="false">b654caeceb9a268cc98d3851ccdb1d0dd9d9d1b6e61a46aabc069a6e3729aa8e</guid>
-            <pubDate>Fri, 18 Dec 2026 10:56:02 GMT</pubDate>
-            <description><![CDATA[الكرملين: العسكريون الروس سيتخذون الإجراءات المناسبة في حال رصد أدلة على استخدام كييف تقنيات عسكرية إسرائيلية]]></description>
-            <content:encoded><![CDATA[الكرملين: العسكريون الروس سيتخذون الإجراءات المناسبة في حال رصد أدلة على استخدام كييف تقنيات عسكرية إسرائيلية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
