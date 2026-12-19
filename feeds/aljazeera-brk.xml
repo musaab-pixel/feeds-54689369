@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 17:56:45 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 18:08:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف ميناء رأس عيسى بالحديدة]]></title>
+            <link>https://t.me/aljazeeraBrk/250331</link>
+            <guid isPermaLink="false">d724f2e46191d53ad8f316c5b501d0e49ce0264aa0d2622daac67991c244e39f</guid>
+            <pubDate>Sat, 19 Dec 2026 17:59:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف ميناء رأس عيسى بالحديدة]]></description>
+            <content:encoded><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: هجوم يستهدف ميناء رأس عيسى بالحديدة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الهلال الأحمر الفلسطيني: مصابان برصاص الاحتلال الإسرائيلي في بلدة الرام شمال…]]></title>
             <link>https://t.me/aljazeeraBrk/250330</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 14:58:02 GMT</pubDate>
             <description><![CDATA[توم براك للجزيرة: الرئيس ترمب مستعد للوساطة وعقد محادثات لخفض التصعيد بين سوريا وإسرائيل إذا طلب منه ذلك]]></description>
             <content:encoded><![CDATA[توم براك للجزيرة: الرئيس ترمب مستعد للوساطة وعقد محادثات لخفض التصعيد بين سوريا وإسرائيل إذا طلب منه ذلك]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[توم براك للجزيرة: بغداد وأربيل أحرزتا تقدما حقيقيا في معالجة العديد من القضايا…]]></title>
-            <link>https://t.me/aljazeeraBrk/250131</link>
-            <guid isPermaLink="false">5002f0f21290d02b83af1309b0d7d897e16e66c5b2613a33ab0b3854e8be80fc</guid>
-            <pubDate>Fri, 18 Dec 2026 14:57:03 GMT</pubDate>
-            <description><![CDATA[توم براك للجزيرة: بغداد وأربيل أحرزتا تقدما حقيقيا في معالجة العديد من القضايا العالقة بينهما]]></description>
-            <content:encoded><![CDATA[توم براك للجزيرة: بغداد وأربيل أحرزتا تقدما حقيقيا في معالجة العديد من القضايا العالقة بينهما]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
