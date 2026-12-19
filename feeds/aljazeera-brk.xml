@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 11:52:59 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 12:17:16 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: تجدد الغارات على مقطورات غاز في…]]></title>
+            <link>https://t.me/aljazeeraBrk/250295</link>
+            <guid isPermaLink="false">a28f723965b645d1a956a6a6f1c16cc1bb86398d26ed05baf48ea510728c8fd6</guid>
+            <pubDate>Sat, 19 Dec 2026 12:14:03 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: تجدد الغارات على مقطورات غاز في محطة المفزر شمال شرق صنعاء]]></description>
+            <content:encoded><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: تجدد الغارات على مقطورات غاز في محطة المفزر شمال شرق صنعاء]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: غارات على صنعاء وعلى شبكة اتصالات في…]]></title>
             <link>https://t.me/aljazeeraBrk/250294</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 12:58:02 GMT</pubDate>
             <description><![CDATA[آيزنكوت: انتشار الجيش الإسرائيلي في غزة سيستمر فترة طويلة جدا ولا أرى أنه سينتهي في وقت قريب]]></description>
             <content:encoded><![CDATA[آيزنكوت: انتشار الجيش الإسرائيلي في غزة سيستمر فترة طويلة جدا ولا أرى أنه سينتهي في وقت قريب]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[سي إن إن عن المتحدثة باسم البيت الأبيض: ترمب ملتزم بتنفيذ خطة غزة بما في ذلك…]]></title>
-            <link>https://t.me/aljazeeraBrk/250095</link>
-            <guid isPermaLink="false">aa5a6b5ef390fd2b249ca2151bdd2f89b96b2ba485a3ec07c4489e509d96f6e0</guid>
-            <pubDate>Fri, 18 Dec 2026 12:41:05 GMT</pubDate>
-            <description><![CDATA[سي إن إن عن المتحدثة باسم البيت الأبيض: ترمب ملتزم بتنفيذ خطة غزة بما في ذلك نزع سلاح حماس ونشر قوة الاستقرار]]></description>
-            <content:encoded><![CDATA[سي إن إن عن المتحدثة باسم البيت الأبيض: ترمب ملتزم بتنفيذ خطة غزة بما في ذلك نزع سلاح حماس ونشر قوة الاستقرار]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
