@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 08:04:52 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 08:16:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بإصابته في غارة إسرائيلية على مواصي خان…]]></title>
+            <link>https://t.me/aljazeeraBrk/250271</link>
+            <guid isPermaLink="false">19c8c4e56b447f795b9858192fda34be14d5438dc50230db78e7bc7776422fd8</guid>
+            <pubDate>Sat, 19 Dec 2026 08:06:02 GMT</pubDate>
+            <description><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بإصابته في غارة إسرائيلية على مواصي خان يونس جنوبي قطاع غزة]]></description>
+            <content:encoded><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بإصابته في غارة إسرائيلية على مواصي خان يونس جنوبي قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الخارجية الروسية: إجراءات الدول الغربية باحتجاز السفن تشكل تهديدا لحرية الملاحة…]]></title>
             <link>https://t.me/aljazeeraBrk/250270</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 09:53:02 GMT</pubDate>
             <description><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: وفاة 13 طفلا بسبب البرد منذ توقيع اتفاق وقف إطلاق النار في أكتوبر 2025]]></description>
             <content:encoded><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: وفاة 13 طفلا بسبب البرد منذ توقيع اتفاق وقف إطلاق النار في أكتوبر 2025]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسلة الجزيرة: قوات الاحتلال تطلق قنابل الصوت على فلسطينيين محتجين على مصادرة…]]></title>
-            <link>https://t.me/aljazeeraBrk/250071</link>
-            <guid isPermaLink="false">4b4c44e145215370e7a3d94ebd02f992730558e93354813a4feaf7d17f0263b3</guid>
-            <pubDate>Fri, 18 Dec 2026 09:36:02 GMT</pubDate>
-            <description><![CDATA[مراسلة الجزيرة: قوات الاحتلال تطلق قنابل الصوت على فلسطينيين محتجين على مصادرة مستوطنين لأراضيهم غرب رام الله]]></description>
-            <content:encoded><![CDATA[مراسلة الجزيرة: قوات الاحتلال تطلق قنابل الصوت على فلسطينيين محتجين على مصادرة مستوطنين لأراضيهم غرب رام الله]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
