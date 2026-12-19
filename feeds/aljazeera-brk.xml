@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 14:42:51 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 14:55:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصادر في مستشفيات غزة: 5 شهداء بينهم امرأة وطفلة في غارات إسرائيلية على مناطق…]]></title>
+            <link>https://t.me/aljazeeraBrk/250307</link>
+            <guid isPermaLink="false">cc4f7dc86ca897ea87e3913ce5ea7d75261b39a8ba7707a2a2ee6a7c1f7b6817</guid>
+            <pubDate>Sat, 19 Dec 2026 14:50:02 GMT</pubDate>
+            <description><![CDATA[مصادر في مستشفيات غزة: 5 شهداء بينهم امرأة وطفلة في غارات إسرائيلية على مناطق عدة بالقطاع منذ فجر اليوم]]></description>
+            <content:encoded><![CDATA[مصادر في مستشفيات غزة: 5 شهداء بينهم امرأة وطفلة في غارات إسرائيلية على مناطق عدة بالقطاع منذ فجر اليوم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مستشفى شهداء الأقصى: شهيد ومصابون في غارة من مسيرة إسرائيلية جنوبي مدينة دير…]]></title>
             <link>https://t.me/aljazeeraBrk/250306</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 13:50:02 GMT</pubDate>
             <description><![CDATA[رئيس الوزراء العراقي: لن نتهاون بموضوع إعادة النازحين إلى منازلهم ما دمنا في موقع المسؤولية]]></description>
             <content:encoded><![CDATA[رئيس الوزراء العراقي: لن نتهاون بموضوع إعادة النازحين إلى منازلهم ما دمنا في موقع المسؤولية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس الوزراء العراقي: الحكومة مسؤولة عن حماية النسيج المجتمعي وتأمين حقوق جميع…]]></title>
-            <link>https://t.me/aljazeeraBrk/250108</link>
-            <guid isPermaLink="false">9125d8d25ba67a2e62fafa7f270be8aeb7682d623553deff5eb5bf621a486fc4</guid>
-            <pubDate>Fri, 18 Dec 2026 13:50:02 GMT</pubDate>
-            <description><![CDATA[رئيس الوزراء العراقي: الحكومة مسؤولة عن حماية النسيج المجتمعي وتأمين حقوق جميع العراقيين]]></description>
-            <content:encoded><![CDATA[رئيس الوزراء العراقي: الحكومة مسؤولة عن حماية النسيج المجتمعي وتأمين حقوق جميع العراقيين]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
