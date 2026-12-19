@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 14:30:38 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 14:42:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مستشفى شهداء الأقصى: شهيد ومصابون في غارة من مسيرة إسرائيلية جنوبي مدينة دير…]]></title>
+            <link>https://t.me/aljazeeraBrk/250306</link>
+            <guid isPermaLink="false">6f29e70e14318d54700950df941674fbc95c7a61a47cd3013fe616d26f3abe40</guid>
+            <pubDate>Sat, 19 Dec 2026 14:34:02 GMT</pubDate>
+            <description><![CDATA[مستشفى شهداء الأقصى: شهيد ومصابون في غارة من مسيرة إسرائيلية جنوبي مدينة دير البلح وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مستشفى شهداء الأقصى: شهيد ومصابون في غارة من مسيرة إسرائيلية جنوبي مدينة دير البلح وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الحكومية اليمنية: نفذنا 20 غارة على مواقع للحوثيين في جبهات تعز وجبل صبر]]></title>
             <link>https://t.me/aljazeeraBrk/250305</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 13:50:02 GMT</pubDate>
             <description><![CDATA[رئيس الوزراء العراقي: الحكومة مسؤولة عن حماية النسيج المجتمعي وتأمين حقوق جميع العراقيين]]></description>
             <content:encoded><![CDATA[رئيس الوزراء العراقي: الحكومة مسؤولة عن حماية النسيج المجتمعي وتأمين حقوق جميع العراقيين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس مجلس النواب العراقي: ندعم الإجراءات الحكومية الرامية إلى بسط سلطة الدولة…]]></title>
-            <link>https://t.me/aljazeeraBrk/250106</link>
-            <guid isPermaLink="false">d73f4eb77194e83b21db4aa38c28b9188d279478af3230f6f2aa6a56eb31144b</guid>
-            <pubDate>Fri, 18 Dec 2026 13:45:02 GMT</pubDate>
-            <description><![CDATA[رئيس مجلس النواب العراقي: ندعم الإجراءات الحكومية الرامية إلى بسط سلطة الدولة وسيادة القانون وحصر السلاح بيدها]]></description>
-            <content:encoded><![CDATA[رئيس مجلس النواب العراقي: ندعم الإجراءات الحكومية الرامية إلى بسط سلطة الدولة وسيادة القانون وحصر السلاح بيدها]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
