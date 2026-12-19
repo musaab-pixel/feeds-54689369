@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 16:19:57 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 16:32:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الإسعاف والطوارئ بغزة: مصابون في غارة إسرائيلية على مواصي خان يونس…]]></title>
+            <link>https://t.me/aljazeeraBrk/250321</link>
+            <guid isPermaLink="false">62271302c818c5bc49eeda5377f9204e24ee9d10a60200ef11f407e957859b63</guid>
+            <pubDate>Sat, 19 Dec 2026 16:29:02 GMT</pubDate>
+            <description><![CDATA[مصدر في الإسعاف والطوارئ بغزة: مصابون في غارة إسرائيلية على مواصي خان يونس جنوبي القطاع]]></description>
+            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ بغزة: مصابون في غارة إسرائيلية على مواصي خان يونس جنوبي القطاع]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: الجيش الإسرائيلي ينسف مباني سكنية داخل مناطق سيطرته شرقي مدينة…]]></title>
             <link>https://t.me/aljazeeraBrk/250320</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 14:54:03 GMT</pubDate>
             <description><![CDATA[توم براك للجزيرة: ندعم هدف رئيس الوزراء العراقي المتمثل في حصر السلاح بيد الدولة وفقا للدستور العراقي]]></description>
             <content:encoded><![CDATA[توم براك للجزيرة: ندعم هدف رئيس الوزراء العراقي المتمثل في حصر السلاح بيد الدولة وفقا للدستور العراقي]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الهلال الأحمر الفلسطيني: إصابة شاب جراء اعتداء مستوطنين عليه بالضرب في بلدة عين…]]></title>
-            <link>https://t.me/aljazeeraBrk/250121</link>
-            <guid isPermaLink="false">6cb1713d6bf8617cbd1cc2eebd2c77bc6da232f57e1ba03bc4ab6de88c552682</guid>
-            <pubDate>Fri, 18 Dec 2026 14:41:02 GMT</pubDate>
-            <description><![CDATA[الهلال الأحمر الفلسطيني: إصابة شاب جراء اعتداء مستوطنين عليه بالضرب في بلدة عين سينيا بقضاء رام الله]]></description>
-            <content:encoded><![CDATA[الهلال الأحمر الفلسطيني: إصابة شاب جراء اعتداء مستوطنين عليه بالضرب في بلدة عين سينيا بقضاء رام الله]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
