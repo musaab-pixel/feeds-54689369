@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 08:16:29 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 08:28:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تتوغل بآليات عسكرية في تل كروم بريف…]]></title>
+            <link>https://t.me/aljazeeraBrk/250272</link>
+            <guid isPermaLink="false">a7b6471324f2e384057b897dfa6fa4145361554e6f8e4aad501f83fd23897739</guid>
+            <pubDate>Sat, 19 Dec 2026 08:18:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تتوغل بآليات عسكرية في تل كروم بريف القنيطرة]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تتوغل بآليات عسكرية في تل كروم بريف القنيطرة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بإصابته في غارة إسرائيلية على مواصي خان…]]></title>
             <link>https://t.me/aljazeeraBrk/250271</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 10:48:02 GMT</pubDate>
             <description><![CDATA[حماس: رفض الاحتلال إدخال الخيام والبيوت المتنقلة يفاقم معاناة أكثر من 1.4 مليون نازح ويخالف اتفاق وقف النار]]></description>
             <content:encoded><![CDATA[حماس: رفض الاحتلال إدخال الخيام والبيوت المتنقلة يفاقم معاناة أكثر من 1.4 مليون نازح ويخالف اتفاق وقف النار]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: وفاة 13 طفلا بسبب البرد منذ توقيع اتفاق…]]></title>
-            <link>https://t.me/aljazeeraBrk/250072</link>
-            <guid isPermaLink="false">dbe57dddaaf07c9cb693d13cc201e43ee95b058c4ecc3f98622e95430db852ba</guid>
-            <pubDate>Fri, 18 Dec 2026 09:53:02 GMT</pubDate>
-            <description><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: وفاة 13 طفلا بسبب البرد منذ توقيع اتفاق وقف إطلاق النار في أكتوبر 2025]]></description>
-            <content:encoded><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: وفاة 13 طفلا بسبب البرد منذ توقيع اتفاق وقف إطلاق النار في أكتوبر 2025]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
