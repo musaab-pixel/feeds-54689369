@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 12:17:16 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 12:41:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مجمع ناصر الطبي: مصابة برصاص قوات الاحتلال الإسرائيلي خارج مناطق سيطرتها جنوبي…]]></title>
+            <link>https://t.me/aljazeeraBrk/250296</link>
+            <guid isPermaLink="false">1b49eed8a026fc4eed90eba4cfefa495242ff97f24bc6a18f9924f0da42c391f</guid>
+            <pubDate>Sat, 19 Dec 2026 12:39:02 GMT</pubDate>
+            <description><![CDATA[مجمع ناصر الطبي: مصابة برصاص قوات الاحتلال الإسرائيلي خارج مناطق سيطرتها جنوبي مدينة خان يونس]]></description>
+            <content:encoded><![CDATA[مجمع ناصر الطبي: مصابة برصاص قوات الاحتلال الإسرائيلي خارج مناطق سيطرتها جنوبي مدينة خان يونس]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: تجدد الغارات على مقطورات غاز في…]]></title>
             <link>https://t.me/aljazeeraBrk/250295</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 13:03:03 GMT</pubDate>
             <description><![CDATA[آيزنكوت: نزع سلاح حماس وتفكيكها اختبارنا الحقيقي وتحقيقهما يتم بالأفعال لا بالأقوال]]></description>
             <content:encoded><![CDATA[آيزنكوت: نزع سلاح حماس وتفكيكها اختبارنا الحقيقي وتحقيقهما يتم بالأفعال لا بالأقوال]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[آيزنكوت: انتشار الجيش الإسرائيلي في غزة سيستمر فترة طويلة جدا ولا أرى أنه…]]></title>
-            <link>https://t.me/aljazeeraBrk/250096</link>
-            <guid isPermaLink="false">e6f3026ad2761e6ba8e5278bccd92f36bfbeb72b8bbbfb960d878eea9ab8372e</guid>
-            <pubDate>Fri, 18 Dec 2026 12:58:02 GMT</pubDate>
-            <description><![CDATA[آيزنكوت: انتشار الجيش الإسرائيلي في غزة سيستمر فترة طويلة جدا ولا أرى أنه سينتهي في وقت قريب]]></description>
-            <content:encoded><![CDATA[آيزنكوت: انتشار الجيش الإسرائيلي في غزة سيستمر فترة طويلة جدا ولا أرى أنه سينتهي في وقت قريب]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
