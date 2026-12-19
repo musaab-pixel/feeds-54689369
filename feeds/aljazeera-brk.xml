@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 00:43:01 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 00:54:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: غارة جوية إسرائيلية استهدفت منزلا في مخيم المغازي وسط قطاع غزة]]></title>
+            <link>https://t.me/aljazeeraBrk/250221</link>
+            <guid isPermaLink="false">00f59087c895fcf1fdedd8cbd8c168a84da9ad0897496570bc9ec4371020b624</guid>
+            <pubDate>Sat, 19 Dec 2026 00:47:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: غارة جوية إسرائيلية استهدفت منزلا في مخيم المغازي وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: غارة جوية إسرائيلية استهدفت منزلا في مخيم المغازي وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الخارجية الأمريكية: الصومال تظل وجهة للأفراد الذين يسعون للانضمام إلى جماعات…]]></title>
             <link>https://t.me/aljazeeraBrk/250220</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 17 Dec 2026 22:31:02 GMT</pubDate>
             <description><![CDATA[غوتيريش: أجدد دعوتي الملحة إلى وقف العنف وإجراء مفاوضات تضع حدا لهذا النزاع المدمر في السودان]]></description>
             <content:encoded><![CDATA[غوتيريش: أجدد دعوتي الملحة إلى وقف العنف وإجراء مفاوضات تضع حدا لهذا النزاع المدمر في السودان]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[أ.ب عن مصدرين: من غير المرجح أن يصادق مجلس الشيوخ على ترشيحات ترمب لشغل منصبين…]]></title>
-            <link>https://t.me/aljazeeraBrk/250020</link>
-            <guid isPermaLink="false">5a35c0558acc7ee2a289bf2dc17f77ecde2725c639c64c5b2c5afae7818ddc88</guid>
-            <pubDate>Thu, 17 Dec 2026 22:30:02 GMT</pubDate>
-            <description><![CDATA[أ.ب عن مصدرين: من غير المرجح أن يصادق مجلس الشيوخ على ترشيحات ترمب لشغل منصبين عسكريين رفيعين في البلاد]]></description>
-            <content:encoded><![CDATA[أ.ب عن مصدرين: من غير المرجح أن يصادق مجلس الشيوخ على ترشيحات ترمب لشغل منصبين عسكريين رفيعين في البلاد]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
