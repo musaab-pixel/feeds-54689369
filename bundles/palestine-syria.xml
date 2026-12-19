@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 20:03:29 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 20:30:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام إسرائيلية: الشرطة تستخدم خراطيم المياه وقنابل الصوت لفض متظاهرين…]]></title>
+            <link>https://t.me/aljazeeraBrk/250356</link>
+            <guid isPermaLink="false">a0465727a3c855611188ecb89ba0d5bf4d44a70a1bf84da7dfccb944059db9ef</guid>
+            <pubDate>Sat, 19 Dec 2026 20:23:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام إسرائيلية: الشرطة تستخدم خراطيم المياه وقنابل الصوت لفض متظاهرين يغلقون محور أيالون في تل أبيب]]></description>
+            <content:encoded><![CDATA[وسائل إعلام إسرائيلية: الشرطة تستخدم خراطيم المياه وقنابل الصوت لفض متظاهرين يغلقون محور أيالون في تل أبيب]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الشرطة الإسرائيلية: مثيرو شغب يتمكنون من إغلاق محور أيالون الرئيسي بالاتجاهين…]]></title>
             <link>https://t.me/aljazeeraBrk/250355</link>
@@ -1917,15 +1926,6 @@
             <pubDate>Sat, 19 Dec 2026 06:39:02 GMT</pubDate>
             <description><![CDATA[معاريف: الجيش الإسرائيلي يبحث منذ الليلة الماضية عن خلية مسلحة تخطط لتنفيذ هجوم في شمال الضفة الغربية]]></description>
             <content:encoded><![CDATA[معاريف: الجيش الإسرائيلي يبحث منذ الليلة الماضية عن خلية مسلحة تخطط لتنفيذ هجوم في شمال الضفة الغربية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الإذاعة الإسرائيلية: سكان المستوطنات تلقوا تعليمات بعدم الخروج والجيش يغلق…]]></title>
-            <link>https://t.me/aljazeeraBrk/250249</link>
-            <guid isPermaLink="false">aac5c11cd3967e2f971a94536bb1efee184825d23d8995fda4a93330a5a1ee7e</guid>
-            <pubDate>Sat, 19 Dec 2026 06:33:01 GMT</pubDate>
-            <description><![CDATA[الإذاعة الإسرائيلية: سكان المستوطنات تلقوا تعليمات بعدم الخروج والجيش يغلق نابلس وجنين وقلقيلية وطولكرم]]></description>
-            <content:encoded><![CDATA[الإذاعة الإسرائيلية: سكان المستوطنات تلقوا تعليمات بعدم الخروج والجيش يغلق نابلس وجنين وقلقيلية وطولكرم]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

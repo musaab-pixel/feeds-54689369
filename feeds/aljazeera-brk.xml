@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 19 Dec 2026 20:03:29 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 20:30:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام إسرائيلية: الشرطة تستخدم خراطيم المياه وقنابل الصوت لفض متظاهرين…]]></title>
+            <link>https://t.me/aljazeeraBrk/250356</link>
+            <guid isPermaLink="false">a0465727a3c855611188ecb89ba0d5bf4d44a70a1bf84da7dfccb944059db9ef</guid>
+            <pubDate>Sat, 19 Dec 2026 20:23:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام إسرائيلية: الشرطة تستخدم خراطيم المياه وقنابل الصوت لفض متظاهرين يغلقون محور أيالون في تل أبيب]]></description>
+            <content:encoded><![CDATA[وسائل إعلام إسرائيلية: الشرطة تستخدم خراطيم المياه وقنابل الصوت لفض متظاهرين يغلقون محور أيالون في تل أبيب]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الشرطة الإسرائيلية: مثيرو شغب يتمكنون من إغلاق محور أيالون الرئيسي بالاتجاهين…]]></title>
             <link>https://t.me/aljazeeraBrk/250355</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 17:14:02 GMT</pubDate>
             <description><![CDATA[المندوب الفرنسي في مجلس الأمن: هدفنا الأول هو المساهمة في استعادة الدولة اللبنانية سيادتها على كامل أراضيها]]></description>
             <content:encoded><![CDATA[المندوب الفرنسي في مجلس الأمن: هدفنا الأول هو المساهمة في استعادة الدولة اللبنانية سيادتها على كامل أراضيها]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المندوب الفرنسي في مجلس الأمن: قدمنا مشروع قرار بشأن قوات اليونيفيل بما يخدم…]]></title>
-            <link>https://t.me/aljazeeraBrk/250156</link>
-            <guid isPermaLink="false">ac1c45628d9fb387722caa5b1f29ab5a6305efdeb8fafbaf60cac5d4f70fb9bb</guid>
-            <pubDate>Fri, 18 Dec 2026 17:12:04 GMT</pubDate>
-            <description><![CDATA[المندوب الفرنسي في مجلس الأمن: قدمنا مشروع قرار بشأن قوات اليونيفيل بما يخدم أمن لبنان وإسرائيل]]></description>
-            <content:encoded><![CDATA[المندوب الفرنسي في مجلس الأمن: قدمنا مشروع قرار بشأن قوات اليونيفيل بما يخدم أمن لبنان وإسرائيل]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
