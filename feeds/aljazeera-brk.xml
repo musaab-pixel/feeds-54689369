@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 03:52:11 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 04:26:45 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القناة 12 الإسرائيلية: اعتقال 45 متظاهرا وإصابة 43 من عناصر الشرطة في مظاهرة…]]></title>
+            <link>https://t.me/aljazeeraBrk/250393</link>
+            <guid isPermaLink="false">49d9e0d45b4fd7898a668b667e64667ac2712e5b80f3904fcc2f87081445a178</guid>
+            <pubDate>Sun, 20 Dec 2026 04:21:01 GMT</pubDate>
+            <description><![CDATA[القناة 12 الإسرائيلية: اعتقال 45 متظاهرا وإصابة 43 من عناصر الشرطة في مظاهرة شارع أيالون بتل أبيب]]></description>
+            <content:encoded><![CDATA[القناة 12 الإسرائيلية: اعتقال 45 متظاهرا وإصابة 43 من عناصر الشرطة في مظاهرة شارع أيالون بتل أبيب]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر في الجيش السوداني للجزيرة: قتيلان بنيران مسيرة للدعم السريع استهدفت مدينة…]]></title>
             <link>https://t.me/aljazeeraBrk/250392</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 18:17:04 GMT</pubDate>
             <description><![CDATA[المندوب اللبناني بمجلس الأمن: نؤيد الإبقاء على وجود دولي مؤقت في الجنوب إلى حين اكتمال انتشار الجيش اللبناني]]></description>
             <content:encoded><![CDATA[المندوب اللبناني بمجلس الأمن: نؤيد الإبقاء على وجود دولي مؤقت في الجنوب إلى حين اكتمال انتشار الجيش اللبناني]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المندوب اللبناني بمجلس الأمن: يجب أن يكون الانتقال مخططا له بما يعزز مؤسسات…]]></title>
-            <link>https://t.me/aljazeeraBrk/250193</link>
-            <guid isPermaLink="false">e28256b0dd728f7418e8942cd55a009dd0186cc5c79b83866c95b6e3dd08350d</guid>
-            <pubDate>Fri, 18 Dec 2026 18:16:03 GMT</pubDate>
-            <description><![CDATA[المندوب اللبناني بمجلس الأمن: يجب أن يكون الانتقال مخططا له بما يعزز مؤسسات الدولة اللبنانية ولا سيما الجيش]]></description>
-            <content:encoded><![CDATA[المندوب اللبناني بمجلس الأمن: يجب أن يكون الانتقال مخططا له بما يعزز مؤسسات الدولة اللبنانية ولا سيما الجيش]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
