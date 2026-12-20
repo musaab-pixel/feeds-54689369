@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 16:44:07 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 16:55:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وزارة الدفاع العراقية: الجيش يواصل انتشاره ضمن قواطع المسؤولية في منطقة الجرف]]></title>
+            <link>https://t.me/aljazeeraBrk/250478</link>
+            <guid isPermaLink="false">a2262fe7c87af34ecca240c4e8975672ed4620c8127b9a78b9996adc48c18ee0</guid>
+            <pubDate>Sun, 20 Dec 2026 16:50:02 GMT</pubDate>
+            <description><![CDATA[وزارة الدفاع العراقية: الجيش يواصل انتشاره ضمن قواطع المسؤولية في منطقة الجرف]]></description>
+            <content:encoded><![CDATA[وزارة الدفاع العراقية: الجيش يواصل انتشاره ضمن قواطع المسؤولية في منطقة الجرف]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الحكومية اليمنية: نفذنا غارتين جويتين على مواقع وتجمعات حوثية شرقي وغربي…]]></title>
             <link>https://t.me/aljazeeraBrk/250477</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 10:46:02 GMT</pubDate>
             <description><![CDATA[الخارجية السورية: نرحب بإدانة مجلس الأمن الاعتداء على موقع الأندوف جنوب سوريا الذي تسبب بمقتل 4 جنود نيباليين]]></description>
             <content:encoded><![CDATA[الخارجية السورية: نرحب بإدانة مجلس الأمن الاعتداء على موقع الأندوف جنوب سوريا الذي تسبب بمقتل 4 جنود نيباليين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وكالة الأنباء العراقية: جهاز الأمن الوطني يضبط خرقا نفطيا في أحد خطوط نقل النفط…]]></title>
-            <link>https://t.me/aljazeeraBrk/250278</link>
-            <guid isPermaLink="false">d5ab06f9eb96798c06a76454636cfa21ce3f9e7ca23241e89ffe80ee84ed26c9</guid>
-            <pubDate>Sat, 19 Dec 2026 09:18:02 GMT</pubDate>
-            <description><![CDATA[وكالة الأنباء العراقية: جهاز الأمن الوطني يضبط خرقا نفطيا في أحد خطوط نقل النفط الخام بمنطقة الدورة في بغداد]]></description>
-            <content:encoded><![CDATA[وكالة الأنباء العراقية: جهاز الأمن الوطني يضبط خرقا نفطيا في أحد خطوط نقل النفط الخام بمنطقة الدورة في بغداد]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
