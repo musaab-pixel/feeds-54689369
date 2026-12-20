@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 07:22:56 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 07:42:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصادر في مستشفيات غزة: 3 شهداء و8 مصابين بنيران قوات الاحتلال في مدينتي غزة…]]></title>
+            <link>https://t.me/aljazeeraBrk/250406</link>
+            <guid isPermaLink="false">47e0e728207fbd07dfeb934a666afef70ed4853a753162acadab50f51f2672e5</guid>
+            <pubDate>Sun, 20 Dec 2026 07:35:02 GMT</pubDate>
+            <description><![CDATA[مصادر في مستشفيات غزة: 3 شهداء و8 مصابين بنيران قوات الاحتلال في مدينتي غزة ودير البلح منذ فجر اليوم]]></description>
+            <content:encoded><![CDATA[مصادر في مستشفيات غزة: 3 شهداء و8 مصابين بنيران قوات الاحتلال في مدينتي غزة ودير البلح منذ فجر اليوم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مجمع الشفاء الطبي: استشهاد فلسطيني متأثرا بإصابته في غارة إسرائيلية شمالي مدينة…]]></title>
             <link>https://t.me/aljazeeraBrk/250405</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 18:47:03 GMT</pubDate>
             <description><![CDATA[التحالف: تعرض محطة كهربائية في منطقة جازان لاعتداء من قبل المليشيا الحوثية الإرهابية]]></description>
             <content:encoded><![CDATA[التحالف: تعرض محطة كهربائية في منطقة جازان لاعتداء من قبل المليشيا الحوثية الإرهابية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حزب الله: ندين استمرار السلطة اللبنانية في الخضوع للإملاءات الأمريكية ونحملها…]]></title>
-            <link>https://t.me/aljazeeraBrk/250206</link>
-            <guid isPermaLink="false">6da8b24c8bcaafe11344b56f43f3f5a12afed1e9517a832ffe7d7741df40d8b6</guid>
-            <pubDate>Fri, 18 Dec 2026 18:27:03 GMT</pubDate>
-            <description><![CDATA[حزب الله: ندين استمرار السلطة اللبنانية في الخضوع للإملاءات الأمريكية ونحملها مسؤولية خياراتها]]></description>
-            <content:encoded><![CDATA[حزب الله: ندين استمرار السلطة اللبنانية في الخضوع للإملاءات الأمريكية ونحملها مسؤولية خياراتها]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
