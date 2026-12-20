@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 03:28:54 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 03:52:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الجيش السوداني للجزيرة: قتيلان بنيران مسيرة للدعم السريع استهدفت مدينة…]]></title>
+            <link>https://t.me/aljazeeraBrk/250392</link>
+            <guid isPermaLink="false">c68a8e012ca0364fe61555a0508c1059cefbdc9cbd27af706d7bcd8035c15fba</guid>
+            <pubDate>Sun, 20 Dec 2026 03:42:02 GMT</pubDate>
+            <description><![CDATA[مصدر في الجيش السوداني للجزيرة: قتيلان بنيران مسيرة للدعم السريع استهدفت مدينة باسندة بولاية القضارف أمس السبت]]></description>
+            <content:encoded><![CDATA[مصدر في الجيش السوداني للجزيرة: قتيلان بنيران مسيرة للدعم السريع استهدفت مدينة باسندة بولاية القضارف أمس السبت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القيادة العسكرية الجنوبية الأمريكية: 4 قتلى في قصف استهدف مهربي مخدرات في البحر…]]></title>
             <link>https://t.me/aljazeeraBrk/250391</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 18:16:03 GMT</pubDate>
             <description><![CDATA[المندوب اللبناني بمجلس الأمن: يجب أن يكون الانتقال مخططا له بما يعزز مؤسسات الدولة اللبنانية ولا سيما الجيش]]></description>
             <content:encoded><![CDATA[المندوب اللبناني بمجلس الأمن: يجب أن يكون الانتقال مخططا له بما يعزز مؤسسات الدولة اللبنانية ولا سيما الجيش]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المندوب اللبناني بمجلس الأمن: إسرائيل ترتكب جرائم فظيعة في لبنان خلفت قتلى…]]></title>
-            <link>https://t.me/aljazeeraBrk/250192</link>
-            <guid isPermaLink="false">bfc0849f23f80e493a00133d5f9042d16c1cb5f4a78cf80b868582a1856dd848</guid>
-            <pubDate>Fri, 18 Dec 2026 18:15:02 GMT</pubDate>
-            <description><![CDATA[المندوب اللبناني بمجلس الأمن: إسرائيل ترتكب جرائم فظيعة في لبنان خلفت قتلى ودمارا وتهجيرا قسريا]]></description>
-            <content:encoded><![CDATA[المندوب اللبناني بمجلس الأمن: إسرائيل ترتكب جرائم فظيعة في لبنان خلفت قتلى ودمارا وتهجيرا قسريا]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
