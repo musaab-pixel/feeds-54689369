@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 07:54:20 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 08:06:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مستشفى شهداء الأقصى: إصابة امرأة برصاص الاحتلال خارج مناطق سيطرته شرقي دير…]]></title>
+            <link>https://t.me/aljazeeraBrk/250408</link>
+            <guid isPermaLink="false">466ae62483e3cfd05e9c8bc9dab04c0d31ea72af34a1529cd7bbc8fe3e5ffa55</guid>
+            <pubDate>Sun, 20 Dec 2026 08:04:02 GMT</pubDate>
+            <description><![CDATA[مستشفى شهداء الأقصى: إصابة امرأة برصاص الاحتلال خارج مناطق سيطرته شرقي دير البلح وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مستشفى شهداء الأقصى: إصابة امرأة برصاص الاحتلال خارج مناطق سيطرته شرقي دير البلح وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[آيزنكوت في جلسة الحكومة الإسرائيلية: من الخطر الدفع نحو العنف بالشارع خدمة…]]></title>
             <link>https://t.me/aljazeeraBrk/250407</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 19:34:04 GMT</pubDate>
             <description><![CDATA[بحرية الجيش الإيراني: اندلاع حريق في ناقلة نفط مخالفة شرق مضيق هرمز إثر اصطدامها بلغم بحري]]></description>
             <content:encoded><![CDATA[بحرية الجيش الإيراني: اندلاع حريق في ناقلة نفط مخالفة شرق مضيق هرمز إثر اصطدامها بلغم بحري]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصادر في مستشفيات غزة: 4 شهداء بينهم طفلان بنيران قوات الاحتلال في مدينتي غزة…]]></title>
-            <link>https://t.me/aljazeeraBrk/250208</link>
-            <guid isPermaLink="false">c2feb7ccdf0b16cf43a3196b8bec1346960760848cffe82a5c2a2458240d2589</guid>
-            <pubDate>Fri, 18 Dec 2026 19:33:02 GMT</pubDate>
-            <description><![CDATA[مصادر في مستشفيات غزة: 4 شهداء بينهم طفلان بنيران قوات الاحتلال في مدينتي غزة وخان يونس منذ فجر اليوم]]></description>
-            <content:encoded><![CDATA[مصادر في مستشفيات غزة: 4 شهداء بينهم طفلان بنيران قوات الاحتلال في مدينتي غزة وخان يونس منذ فجر اليوم]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
