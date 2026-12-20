@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 09:29:45 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 09:41:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القناة 12 الإسرائيلية: مثول 20 موقوفا من المشاركين بمظاهرات الليلة الماضية أمام…]]></title>
+            <link>https://t.me/aljazeeraBrk/250428</link>
+            <guid isPermaLink="false">f27dd7eb87eb48ed39de13de72b520f480d7ec3e4398eba13ce7eadc8a1a1cf5</guid>
+            <pubDate>Sun, 20 Dec 2026 09:36:02 GMT</pubDate>
+            <description><![CDATA[القناة 12 الإسرائيلية: مثول 20 موقوفا من المشاركين بمظاهرات الليلة الماضية أمام المحكمة لبحث تمديد اعتقالهم]]></description>
+            <content:encoded><![CDATA[القناة 12 الإسرائيلية: مثول 20 موقوفا من المشاركين بمظاهرات الليلة الماضية أمام المحكمة لبحث تمديد اعتقالهم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: وصول أول رحلة تجريبية إلى مطار رينيه معوض في القليعات شمالي لبنان]]></title>
             <link>https://t.me/aljazeeraBrk/250427</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 03:12:02 GMT</pubDate>
             <description><![CDATA[رئيس لجنة الشؤون الخارجية المنتخب بمجلس النواب غريغوري ميكس: ترمب وروبيو يستغلان الأعياد لتمرير قنابل لإسرائيل]]></description>
             <content:encoded><![CDATA[رئيس لجنة الشؤون الخارجية المنتخب بمجلس النواب غريغوري ميكس: ترمب وروبيو يستغلان الأعياد لتمرير قنابل لإسرائيل]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس لجنة الشؤون الخارجية بمجلس النواب: لدي قلق بأن إسرائيل ستنتهك بأسلحتنا…]]></title>
-            <link>https://t.me/aljazeeraBrk/250228</link>
-            <guid isPermaLink="false">9fbb74c870f6f3d1480de96ecd36bb19a923aa868e76a9e95cd15b208169330e</guid>
-            <pubDate>Sat, 19 Dec 2026 03:07:01 GMT</pubDate>
-            <description><![CDATA[رئيس لجنة الشؤون الخارجية بمجلس النواب: لدي قلق بأن إسرائيل ستنتهك بأسلحتنا القانون الدولي في لبنان وغزة]]></description>
-            <content:encoded><![CDATA[رئيس لجنة الشؤون الخارجية بمجلس النواب: لدي قلق بأن إسرائيل ستنتهك بأسلحتنا القانون الدولي في لبنان وغزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
