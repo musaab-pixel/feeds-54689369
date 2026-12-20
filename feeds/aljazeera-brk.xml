@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 16:55:27 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 17:06:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[بحرية الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين في غرب مضيق هرمز وشمال…]]></title>
+            <link>https://t.me/aljazeeraBrk/250479</link>
+            <guid isPermaLink="false">df598f1f76f60af6ad097821f73b7c2132fecad557e40159a7e692d3102be41e</guid>
+            <pubDate>Sun, 20 Dec 2026 17:01:02 GMT</pubDate>
+            <description><![CDATA[بحرية الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين في غرب مضيق هرمز وشمال جزيرة غنم]]></description>
+            <content:encoded><![CDATA[بحرية الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين في غرب مضيق هرمز وشمال جزيرة غنم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزارة الدفاع العراقية: الجيش يواصل انتشاره ضمن قواطع المسؤولية في منطقة الجرف]]></title>
             <link>https://t.me/aljazeeraBrk/250478</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 10:46:03 GMT</pubDate>
             <description><![CDATA[الخارجية السورية: نؤكد أهمية ما تضمنه بيان مجلس الأمن بشأن ضرورة الالتزام الكامل باتفاق فض الاشتباك لعام 1974]]></description>
             <content:encoded><![CDATA[الخارجية السورية: نؤكد أهمية ما تضمنه بيان مجلس الأمن بشأن ضرورة الالتزام الكامل باتفاق فض الاشتباك لعام 1974]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الخارجية السورية: نرحب بإدانة مجلس الأمن الاعتداء على موقع الأندوف جنوب سوريا…]]></title>
-            <link>https://t.me/aljazeeraBrk/250279</link>
-            <guid isPermaLink="false">1414f4a6709c3194ed39efe78c5d7dd1e0252275570ec0464e2ca49dfccaa68c</guid>
-            <pubDate>Sat, 19 Dec 2026 10:46:02 GMT</pubDate>
-            <description><![CDATA[الخارجية السورية: نرحب بإدانة مجلس الأمن الاعتداء على موقع الأندوف جنوب سوريا الذي تسبب بمقتل 4 جنود نيباليين]]></description>
-            <content:encoded><![CDATA[الخارجية السورية: نرحب بإدانة مجلس الأمن الاعتداء على موقع الأندوف جنوب سوريا الذي تسبب بمقتل 4 جنود نيباليين]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
