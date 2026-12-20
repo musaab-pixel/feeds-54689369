@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 09:06:52 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 09:18:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الرئيس الأوكراني: 4 قتلى و65 مصابا في هجمات روسية على مقاطعات عدة خلال الساعات…]]></title>
+            <link>https://t.me/aljazeeraBrk/250426</link>
+            <guid isPermaLink="false">31f46877ebfa3bc1ee0a45393028d0db675f65bb162817e503a75b5f039f31a6</guid>
+            <pubDate>Sun, 20 Dec 2026 09:09:02 GMT</pubDate>
+            <description><![CDATA[الرئيس الأوكراني: 4 قتلى و65 مصابا في هجمات روسية على مقاطعات عدة خلال الساعات الـ24 الماضية]]></description>
+            <content:encoded><![CDATA[الرئيس الأوكراني: 4 قتلى و65 مصابا في هجمات روسية على مقاطعات عدة خلال الساعات الـ24 الماضية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصادر في مستشفيات غزة: 4 شهداء و10 مصابين في غارات إسرائيلية على مناطق عدة…]]></title>
             <link>https://t.me/aljazeeraBrk/250425</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 02:59:02 GMT</pubDate>
             <description><![CDATA[نيويورك تايمز عن وثائق: صفقات الأسلحة المقترحة لإسرائيل تتضمن صواريخ اعتراضية بقيمة مليار دولار]]></description>
             <content:encoded><![CDATA[نيويورك تايمز عن وثائق: صفقات الأسلحة المقترحة لإسرائيل تتضمن صواريخ اعتراضية بقيمة مليار دولار]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[نيويورك تايمز عن وثائق: إدارة ترمب تحركت لبيع أسلحة لإسرائيل بنحو 7 مليارات…]]></title>
-            <link>https://t.me/aljazeeraBrk/250226</link>
-            <guid isPermaLink="false">86e74682177d51b348772d4165788965384017df3380f8c4525adc8516bacdad</guid>
-            <pubDate>Sat, 19 Dec 2026 02:58:02 GMT</pubDate>
-            <description><![CDATA[نيويورك تايمز عن وثائق: إدارة ترمب تحركت لبيع أسلحة لإسرائيل بنحو 7 مليارات دولار رغم اعتراضات في الكونغرس]]></description>
-            <content:encoded><![CDATA[نيويورك تايمز عن وثائق: إدارة ترمب تحركت لبيع أسلحة لإسرائيل بنحو 7 مليارات دولار رغم اعتراضات في الكونغرس]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
