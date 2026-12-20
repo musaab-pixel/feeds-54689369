@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 02:07:49 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 02:19:28 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وول ستريت جورنال عن رؤساء أجهزة استخبارات: وكالات استخبارات غربية أصبحت أكثر…]]></title>
+            <link>https://t.me/aljazeeraBrk/250377</link>
+            <guid isPermaLink="false">94d28554dd84d0b6cbfb433f960bc1b62a78cf80f2d7ddd3b601d716713c56d7</guid>
+            <pubDate>Sun, 20 Dec 2026 02:18:02 GMT</pubDate>
+            <description><![CDATA[وول ستريت جورنال عن رؤساء أجهزة استخبارات: وكالات استخبارات غربية أصبحت أكثر حذرا في تبادل المعلومات مع واشنطن]]></description>
+            <content:encoded><![CDATA[وول ستريت جورنال عن رؤساء أجهزة استخبارات: وكالات استخبارات غربية أصبحت أكثر حذرا في تبادل المعلومات مع واشنطن]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الحكومية اليمنية: نخوض مواجهات عنيفة في جبهتين بصبر ونتصدى لهجمات…]]></title>
             <link>https://t.me/aljazeeraBrk/250376</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 18 Dec 2026 17:36:05 GMT</pubDate>
             <description><![CDATA[رئيس الوزراء اللبناني: الدعم الدولي يلاقي إرادتنا في بسط سلطة الدولة على كامل أراضيها وحصر السلاح بيدها]]></description>
             <content:encoded><![CDATA[رئيس الوزراء اللبناني: الدعم الدولي يلاقي إرادتنا في بسط سلطة الدولة على كامل أراضيها وحصر السلاح بيدها]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيس الوزراء اللبناني: قرار مجلس الأمن بشأن اليونيفيل يسهم في تفادي أي فراغ…]]></title>
-            <link>https://t.me/aljazeeraBrk/250176</link>
-            <guid isPermaLink="false">ad8e78e4cd659af041812b361a7d080bc5263c7baa48d98a5b34a1c662817a2b</guid>
-            <pubDate>Fri, 18 Dec 2026 17:35:02 GMT</pubDate>
-            <description><![CDATA[رئيس الوزراء اللبناني: قرار مجلس الأمن بشأن اليونيفيل يسهم في تفادي أي فراغ أمني في الجنوب]]></description>
-            <content:encoded><![CDATA[رئيس الوزراء اللبناني: قرار مجلس الأمن بشأن اليونيفيل يسهم في تفادي أي فراغ أمني في الجنوب]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
