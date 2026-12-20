@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 14:27:11 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 14:38:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر أمني لبناني للجزيرة: قتيل وعدد من الجرحى في إطلاق نار بمنطقة الكولا في…]]></title>
+            <link>https://t.me/aljazeeraBrk/250463</link>
+            <guid isPermaLink="false">2a595896b0c96c953a1f359a0eefaee55ad816b65983990dabcb45bdc46883a2</guid>
+            <pubDate>Sun, 20 Dec 2026 14:30:04 GMT</pubDate>
+            <description><![CDATA[مصدر أمني لبناني للجزيرة: قتيل وعدد من الجرحى في إطلاق نار بمنطقة الكولا في بيروت]]></description>
+            <content:encoded><![CDATA[مصدر أمني لبناني للجزيرة: قتيل وعدد من الجرحى في إطلاق نار بمنطقة الكولا في بيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[رئيس الوزراء اللبناني: طلبت من النائب العام التمييزي التحقيق لتحديد هوية مطلق…]]></title>
             <link>https://t.me/aljazeeraBrk/250462</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 07:36:01 GMT</pubDate>
             <description><![CDATA[إذاعة الجيش الإسرائيلي: الجيش يغلق معبر رنتيس قرب مستوطنة بيت أرييه شمال غربي رام الله على خلفية التأهب الأمني]]></description>
             <content:encoded><![CDATA[إذاعة الجيش الإسرائيلي: الجيش يغلق معبر رنتيس قرب مستوطنة بيت أرييه شمال غربي رام الله على خلفية التأهب الأمني]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الحرس الثوري الإيراني: الناقلتان لا تزالان تحترقان إحداهما شمالي جزيرة أم الغنم…]]></title>
-            <link>https://t.me/aljazeeraBrk/250263</link>
-            <guid isPermaLink="false">8f66cfd07dd236627edc019a96be89cc3f1e6cad2b48a061831150f48551af43</guid>
-            <pubDate>Sat, 19 Dec 2026 07:32:02 GMT</pubDate>
-            <description><![CDATA[الحرس الثوري الإيراني: الناقلتان لا تزالان تحترقان إحداهما شمالي جزيرة أم الغنم العمانية والأخرى شرقي هرمز]]></description>
-            <content:encoded><![CDATA[الحرس الثوري الإيراني: الناقلتان لا تزالان تحترقان إحداهما شمالي جزيرة أم الغنم العمانية والأخرى شرقي هرمز]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
