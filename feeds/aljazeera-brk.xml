@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 20 Dec 2026 08:32:02 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 08:54:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[السلطات الروسية في زابوروجيا: مقتل شخص في هجوم أوكراني على حافلة ركاب في مناطق…]]></title>
+            <link>https://t.me/aljazeeraBrk/250424</link>
+            <guid isPermaLink="false">cc043f3b26c61712e45eefc9053d29040a79bf89988cc9206953931791a20485</guid>
+            <pubDate>Sun, 20 Dec 2026 08:47:02 GMT</pubDate>
+            <description><![CDATA[السلطات الروسية في زابوروجيا: مقتل شخص في هجوم أوكراني على حافلة ركاب في مناطق سيطرتنا]]></description>
+            <content:encoded><![CDATA[السلطات الروسية في زابوروجيا: مقتل شخص في هجوم أوكراني على حافلة ركاب في مناطق سيطرتنا]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر في مستشفى الشفاء: إصابة فلسطيني بجروح خطيرة برصاص قوات الاحتلال في جباليا…]]></title>
             <link>https://t.me/aljazeeraBrk/250423</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 02:57:02 GMT</pubDate>
             <description><![CDATA[نيويورك تايمز عن وثائق: الخارجية أبلغت الكونغرس بنقل أسلحة مقترحة لإسرائيل تشمل عشرات آلاف القنابل الثقيلة]]></description>
             <content:encoded><![CDATA[نيويورك تايمز عن وثائق: الخارجية أبلغت الكونغرس بنقل أسلحة مقترحة لإسرائيل تشمل عشرات آلاف القنابل الثقيلة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيدان ومصابون فى غارة إسرائيلية استهدفت منزلا…]]></title>
-            <link>https://t.me/aljazeeraBrk/250224</link>
-            <guid isPermaLink="false">92410d1703787ac818c3fb98ebeba10969e405409898efa2396c903efe47ffb1</guid>
-            <pubDate>Sat, 19 Dec 2026 01:15:02 GMT</pubDate>
-            <description><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيدان ومصابون فى غارة إسرائيلية استهدفت منزلا بمخيم المغازي وسط قطاع غزة]]></description>
-            <content:encoded><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيدان ومصابون فى غارة إسرائيلية استهدفت منزلا بمخيم المغازي وسط قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
