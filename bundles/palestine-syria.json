@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "21d0ca16b9ab56387b640e2536e21389b4477cb3d4d390a3460c6a177c0ca68a",
+            "content_html": "هيئة بحرية بريطانية: ناقلة تعرضت لمقذوف مجهول على بعد 8 أميال بحرية شمال صحار بسلطنة عمان والطاقم بخير",
+            "url": "https://t.me/aljazeeraBrk/250601",
+            "title": "هيئة بحرية بريطانية: ناقلة تعرضت لمقذوف مجهول على بعد 8 أميال بحرية شمال صحار…",
+            "summary": "هيئة بحرية بريطانية: ناقلة تعرضت لمقذوف مجهول على بعد 8 أميال بحرية شمال صحار بسلطنة عمان والطاقم بخير",
+            "date_modified": "2026-12-21T11:55:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "28d0a7e45f3910f62bf2988e4e319f7f57778e46a6412132157a212574b41819",
             "content_html": "مراسلة الجزيرة: مذكرات توقيف غيابية للوزراء السابقين علي حسن خليل  وغازي زعيتر ويوسف فنيانوس بقضية مرفأ بيروت",
             "url": "https://t.me/aljazeeraBrk/250600",
@@ -1624,18 +1635,6 @@
             "date_modified": "2026-12-20T13:38:04.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "c97274e5153f9e8a4083598d12f51f069ddcdc0031aee765f5cedd57d5f8554d",
-            "content_html": "<b>غرفة تجارة حلب:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>رئيس الغرفة محمد سعيد شيخ الكار يستقبل وفدًا من جمعية ماء الحياة الخيرية برئاسة رئيس مجلس الإدارة ياسر عبدالله وبمشاركة عدد من أعضاء مجلس إدارة الجمعية بحضور مسؤول الكتلة الأولى محمد ياسر مولوي<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>اللقاء تناول سبل تعزيز التعاون بين الجمعية وغرفة تجارة حلب وبحث آليات استقطاب التجار وتشجيعهم على المساهمة في دعم المبادرات والأنشطة الخيرية والإنسانية بما يعزز الشراكة بين الفعاليات الاقتصادية والمؤسسات المجتمعية<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/144173",
-            "title": "غرفة تجارة حلب: 📌رئيس الغرفة محمد سعيد شيخ الكار يستقبل وفدًا من جمعية ماء…",
-            "summary": "<b>غرفة تجارة حلب:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>رئيس الغرفة محمد سعيد شيخ الكار يستقبل وفدًا من جمعية ماء الحياة الخيرية برئاسة رئيس مجلس الإدارة ياسر عبدالله وبمشاركة عدد من أعضاء مجلس إدارة الجمعية بحضور مسؤول الكتلة الأولى محمد ياسر مولوي<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>اللقاء تناول سبل تعزيز التعاون بين الجمعية وغرفة تجارة حلب وبحث آليات استقطاب التجار وتشجيعهم على المساهمة في دعم المبادرات والأنشطة الخيرية والإنسانية بما يعزز الشراكة بين الفعاليات الاقتصادية والمؤسسات المجتمعية<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "image": "https://cdn4.telesco.pe/file/jStITD65zh4fFhjfJe2t9NwxdQXaoKCyYSBbFoxncJph77ahrK_TcLOo7dgnPmuhnbR86yFQsSZNEOvnVUluHvxePUvrK1darUwStBh2q233qsUDe-dPGrOjMeIzpX9n-CfwrMTM7h8Q4f42orf236DI4I29QvnB9q6CBEbRwv0EEI2Rr9AdiU5s07JckTK77Ul0D4Be7fJevFhy5itHt6djJd5vXu0g-_t35tYKLQm6WemXcMdr5MFmKpWkZUAugyptZtowoVsdVYa2FcCPUMK7OgI5Ty78Hv8VwSzmQiGZ7ecRXLpGYvnucJYC6D9TmNQBUQ2oij4Ob0XUA__BOg.jpg",
-            "date_modified": "2026-12-20T13:32:56.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
             }
         }
     ]
