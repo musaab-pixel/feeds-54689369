@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 08:40:58 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:52:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مذكرة توقيف غيابية بحق المدير العام السابق للأمن العام اللبناني…]]></title>
+            <link>https://t.me/aljazeeraBrk/250574</link>
+            <guid isPermaLink="false">b868a27ae02a35b211d523b818dddd13b0986aecbe1495f33a3fd5b093087a67</guid>
+            <pubDate>Mon, 21 Dec 2026 08:50:01 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مذكرة توقيف غيابية بحق المدير العام السابق للأمن العام اللبناني عباس إبراهيم بقضية مرفأ بيروت]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مذكرة توقيف غيابية بحق المدير العام السابق للأمن العام اللبناني عباس إبراهيم بقضية مرفأ بيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وكالة الأنباء السعودية عن مصدر بوزارة الطاقة: الهجوم على ميناء جازان أمس تسبب…]]></title>
             <link>https://t.me/aljazeeraBrk/250573</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 16:49:02 GMT</pubDate>
             <description><![CDATA[وزارة الداخلية في غزة: طائرات الاحتلال تستهدف نقطة للشرطة في مواصي مدينة خان يونس جنوبي القطاع]]></description>
             <content:encoded><![CDATA[وزارة الداخلية في غزة: طائرات الاحتلال تستهدف نقطة للشرطة في مواصي مدينة خان يونس جنوبي القطاع]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مجمع ناصر الطبي: 3 شهداء ومصابون في غارة إسرائيلية على مواصي خان يونس جنوبي…]]></title>
-            <link>https://t.me/aljazeeraBrk/250322</link>
-            <guid isPermaLink="false">7906b05860bbcb2a2f324a8776542c85ecf3a4677474a9d47febe8e23eda7fd3</guid>
-            <pubDate>Sat, 19 Dec 2026 16:47:04 GMT</pubDate>
-            <description><![CDATA[مجمع ناصر الطبي: 3 شهداء ومصابون في غارة إسرائيلية على مواصي خان يونس جنوبي قطاع غزة]]></description>
-            <content:encoded><![CDATA[مجمع ناصر الطبي: 3 شهداء ومصابون في غارة إسرائيلية على مواصي خان يونس جنوبي قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
