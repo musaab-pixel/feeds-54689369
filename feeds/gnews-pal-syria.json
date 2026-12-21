@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"أخبار جوجل — اللاجئون الفلسطينيون في سوريا (Google News)\" (type: googlenews)",
     "items": [
         {
+            "id": "2e8942cd9ba249de27c2ba2025be5766d90eaedab8d0a3e7d860c86c41df9c9a",
+            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFFHMExPek9kQTN0cWl0RUxDLXh3UzV3Y1VHT080STd6dUZTT2R6a0NhTzNNNHJFa1ZUb1cwSHFUXzdaaTlDd1EzRUxfVmFxVzFCY0VSa196RVlpZjg1bmppaHRVa0ZOeFBKWEV3MkRXaWZ5VzRleWtNVzZrTU5YNjZGT1dwZ09XdDVRYml5QXpDV0pHWkE?oc=5\" target=\"_blank\">رحلة في حياة لاجئي فلسطين النازحين من سوريا الى لبنان</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNRWA</font>",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFFHMExPek9kQTN0cWl0RUxDLXh3UzV3Y1VHT080STd6dUZTT2R6a0NhTzNNNHJFa1ZUb1cwSHFUXzdaaTlDd1EzRUxfVmFxVzFCY0VSa196RVlpZjg1bmppaHRVa0ZOeFBKWEV3MkRXaWZ5VzRleWtNVzZrTU5YNjZGT1dwZ09XdDVRYml5QXpDV0pHWkE?oc=5",
+            "title": "رحلة في حياة لاجئي فلسطين النازحين من سوريا الى لبنان - UNRWA",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFFHMExPek9kQTN0cWl0RUxDLXh3UzV3Y1VHT080STd6dUZTT2R6a0NhTzNNNHJFa1ZUb1cwSHFUXzdaaTlDd1EzRUxfVmFxVzFCY0VSa196RVlpZjg1bmppaHRVa0ZOeFBKWEV3MkRXaWZ5VzRleWtNVzZrTU5YNjZGT1dwZ09XdDVRYml5QXpDV0pHWkE?oc=5\" target=\"_blank\">رحلة في حياة لاجئي فلسطين النازحين من سوريا الى لبنان</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNRWA</font>",
+            "date_modified": "2026-12-20T16:22:34.000Z",
+            "author": {
+                "name": "UNRWA"
+            }
+        },
+        {
             "id": "5adc523704640b575a369690e69a1675f0359ce785b0b5c1eea49e1bf8846860",
             "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiygNBVV95cUxQOUxyelNVZ1c5NC1JWmJYTV9OZzBNUHlYN2xYWDBHQ2hZVGRWR0xDNkhfV0hrMkdPTjFjc1J6ZWptMHNuUENDaVNhUHhRYngwM2VvSFdqak5RZlc4NDZSMHQzbWlWSnRlS0RWQU11NzBGWDhaTEdaR2ZQeERTMlJnMXFhekZpS3VaZ3FzVmRVcDVUWWU1Uk9JeWtuM293OVFOWHlWS0s2VzZsbXZTZFltZkhtck5xWkFQS0dySUh5Sk8tWDh0ZzNBd0dWdWtfYThfQUx3NE5XOXBoYWtzQW1OQ09YOWFrTENjSGFMcGxFWWhJNG5QT0IwdTdaS2c3RXpTcjJOVUpOZTdLZHgzTjZUTnNwVUtJb09HU2ZFWmlXcDQ1bGZrV2FuaUU2NXYyLXYwRjN3a21hQ0tsNkhjR1RJWWFyOEtmR0VuM2VHSTFSYXJBZmVPWi1YSW1pd052YTBMZllKb2VsTTNmYk5rMjBmTlc5X0xmMGNlLUNxc2FTdDhKcFVtMzB5a1d3aHZsY3VHQWR0SEtjQnNnc3VzQnppaWc3WG13YUpRaldRT19CQW0tUWdjcDRaU1FpVFBpX2dMYW9oVTl2LUVNdw?oc=5\" target=\"_blank\">فلسطينيو سوريا «كالسوريين أصلاً»... إلّا في السجل العقاري</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Akhbar</font>",
             "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQOUxyelNVZ1c5NC1JWmJYTV9OZzBNUHlYN2xYWDBHQ2hZVGRWR0xDNkhfV0hrMkdPTjFjc1J6ZWptMHNuUENDaVNhUHhRYngwM2VvSFdqak5RZlc4NDZSMHQzbWlWSnRlS0RWQU11NzBGWDhaTEdaR2ZQeERTMlJnMXFhekZpS3VaZ3FzVmRVcDVUWWU1Uk9JeWtuM293OVFOWHlWS0s2VzZsbXZTZFltZkhtck5xWkFQS0dySUh5Sk8tWDh0ZzNBd0dWdWtfYThfQUx3NE5XOXBoYWtzQW1OQ09YOWFrTENjSGFMcGxFWWhJNG5QT0IwdTdaS2c3RXpTcjJOVUpOZTdLZHgzTjZUTnNwVUtJb09HU2ZFWmlXcDQ1bGZrV2FuaUU2NXYyLXYwRjN3a21hQ0tsNkhjR1RJWWFyOEtmR0VuM2VHSTFSYXJBZmVPWi1YSW1pd052YTBMZllKb2VsTTNmYk5rMjBmTlc5X0xmMGNlLUNxc2FTdDhKcFVtMzB5a1d3aHZsY3VHQWR0SEtjQnNnc3VzQnppaWc3WG13YUpRaldRT19CQW0tUWdjcDRaU1FpVFBpX2dMYW9oVTl2LUVNdw?oc=5",
@@ -2191,17 +2202,6 @@
             "date_modified": "2026-08-18T07:00:00.000Z",
             "author": {
                 "name": "Daraj"
-            }
-        },
-        {
-            "id": "a3fe746befe4a40ed616953688da738a66c807380f8260dcbdf3f0a34f10f183",
-            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMi3ARBVV95cUxQYm50Um0xTl9GcXByYUFPTGJHSUpJNF9YQjF4YkxTNmNJbG9PMUNGT01KRDEyOUhfcFlvRkNGRU1ubWd2eDdQR3VIeUdkZnBaOVBDd0FFYkstTGhwaGQ5S21nSnl1WEFwSDJvazByenpPU3FGQ3hoZ2RMNlI3YkExZVhFZzdoVzg1TGZtdnNlNWR5OWg4ZUpVdGVxU2l3MGEwSEJVN3J4SmxwbnNfRVJoanMzcmVpQlpvMEc0TVBBX3QtS2QyWFQwQ1N6TUhPVGo3Um9rSWUwVUZtX1BLeXduY3VfSFdYZE5scEZOVlY2a3R2Wjk4dkdyc3U1bEdqZnp0RUdSQ0lZUDREc1VKVk53TFR2TjNfZWhsbUZweGw2Z3RRV2dEMEtzYnlwejlLX1dndFJlWV95aWxkTndhRHRVWll6cmFSVm5lVmpSbzJuaks4bEc3Mk5RZzdhTEUyQW1ua085dktGNXVTOTZUZlV0Y3ZjWm9ydkN6TFRRLTZCRE9RSDYzOF9adC1UOUdOd3dzekg5bmJmM2dmT3pqYS1TN0ppTzZHOVV3czc2eTJYempvdm5EcEdIOHAxM21IWHpsalJlWGFzdUt1bU01dm9BWDZRQ3VtRnhOcHNNMWEtdlNrQ25nd3ZuZHVmbmhtX1FaQUVlTXZCbVVTMVNJRTdDMTFBQzg4TU9EYjQwZ0NFc2lUYUVMZ0Y0M1RkRlJCT1ZZWlpZSFQ0cjVGM1UtR0Q0VHJteHVIemdNZTdtaG5PNjFSWVdkNEUwU1BLQXIzMWp4a0llM3lTTjJLd05w?oc=5\" target=\"_blank\">طلبة فلسطينيون بين الأوائل على مستوى سوريا في التعليم الأساسي.. ونتائج تتجاوز 99%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
-            "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxQYm50Um0xTl9GcXByYUFPTGJHSUpJNF9YQjF4YkxTNmNJbG9PMUNGT01KRDEyOUhfcFlvRkNGRU1ubWd2eDdQR3VIeUdkZnBaOVBDd0FFYkstTGhwaGQ5S21nSnl1WEFwSDJvazByenpPU3FGQ3hoZ2RMNlI3YkExZVhFZzdoVzg1TGZtdnNlNWR5OWg4ZUpVdGVxU2l3MGEwSEJVN3J4SmxwbnNfRVJoanMzcmVpQlpvMEc0TVBBX3QtS2QyWFQwQ1N6TUhPVGo3Um9rSWUwVUZtX1BLeXduY3VfSFdYZE5scEZOVlY2a3R2Wjk4dkdyc3U1bEdqZnp0RUdSQ0lZUDREc1VKVk53TFR2TjNfZWhsbUZweGw2Z3RRV2dEMEtzYnlwejlLX1dndFJlWV95aWxkTndhRHRVWll6cmFSVm5lVmpSbzJuaks4bEc3Mk5RZzdhTEUyQW1ua085dktGNXVTOTZUZlV0Y3ZjWm9ydkN6TFRRLTZCRE9RSDYzOF9adC1UOUdOd3dzekg5bmJmM2dmT3pqYS1TN0ppTzZHOVV3czc2eTJYempvdm5EcEdIOHAxM21IWHpsalJlWGFzdUt1bU01dm9BWDZRQ3VtRnhOcHNNMWEtdlNrQ25nd3ZuZHVmbmhtX1FaQUVlTXZCbVVTMVNJRTdDMTFBQzg4TU9EYjQwZ0NFc2lUYUVMZ0Y0M1RkRlJCT1ZZWlpZSFQ0cjVGM1UtR0Q0VHJteHVIemdNZTdtaG5PNjFSWVdkNEUwU1BLQXIzMWp4a0llM3lTTjJLd05w?oc=5",
-            "title": "طلبة فلسطينيون بين الأوائل على مستوى سوريا في التعليم الأساسي.. ونتائج تتجاوز 99% - بوابة اللاجئين الفلسطينيين",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3ARBVV95cUxQYm50Um0xTl9GcXByYUFPTGJHSUpJNF9YQjF4YkxTNmNJbG9PMUNGT01KRDEyOUhfcFlvRkNGRU1ubWd2eDdQR3VIeUdkZnBaOVBDd0FFYkstTGhwaGQ5S21nSnl1WEFwSDJvazByenpPU3FGQ3hoZ2RMNlI3YkExZVhFZzdoVzg1TGZtdnNlNWR5OWg4ZUpVdGVxU2l3MGEwSEJVN3J4SmxwbnNfRVJoanMzcmVpQlpvMEc0TVBBX3QtS2QyWFQwQ1N6TUhPVGo3Um9rSWUwVUZtX1BLeXduY3VfSFdYZE5scEZOVlY2a3R2Wjk4dkdyc3U1bEdqZnp0RUdSQ0lZUDREc1VKVk53TFR2TjNfZWhsbUZweGw2Z3RRV2dEMEtzYnlwejlLX1dndFJlWV95aWxkTndhRHRVWll6cmFSVm5lVmpSbzJuaks4bEc3Mk5RZzdhTEUyQW1ua085dktGNXVTOTZUZlV0Y3ZjWm9ydkN6TFRRLTZCRE9RSDYzOF9adC1UOUdOd3dzekg5bmJmM2dmT3pqYS1TN0ppTzZHOVV3czc2eTJYempvdm5EcEdIOHAxM21IWHpsalJlWGFzdUt1bU01dm9BWDZRQ3VtRnhOcHNNMWEtdlNrQ25nd3ZuZHVmbmhtX1FaQUVlTXZCbVVTMVNJRTdDMTFBQzg4TU9EYjQwZ0NFc2lUYUVMZ0Y0M1RkRlJCT1ZZWlpZSFQ0cjVGM1UtR0Q0VHJteHVIemdNZTdtaG5PNjFSWVdkNEUwU1BLQXIzMWp4a0llM3lTTjJLd05w?oc=5\" target=\"_blank\">طلبة فلسطينيون بين الأوائل على مستوى سوريا في التعليم الأساسي.. ونتائج تتجاوز 99%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
-            "date_modified": "2026-08-18T07:00:00.000Z",
-            "author": {
-                "name": "بوابة اللاجئين الفلسطينيين"
             }
         }
     ]
