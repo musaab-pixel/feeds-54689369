@@ -5,6 +5,28 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "b995b7acfc72f4e94c6e46868a474e4b81f4b7a82b2743b27bb1291d88d2eec7",
+            "content_html": "التحالف: الدفاع الجوي اعترض ودمر صاروخا باليستيا أطلقته المليشيا الحوثية الإرهابية باتجاه شرق المملكة",
+            "url": "https://t.me/aljazeeraBrk/250704",
+            "title": "التحالف: الدفاع الجوي اعترض ودمر صاروخا باليستيا أطلقته المليشيا الحوثية…",
+            "summary": "التحالف: الدفاع الجوي اعترض ودمر صاروخا باليستيا أطلقته المليشيا الحوثية الإرهابية باتجاه شرق المملكة",
+            "date_modified": "2026-12-21T22:19:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
+            "id": "0f97df240770408b412d70e23c05bf123003f125943647d68cf198bef34d5380",
+            "content_html": "الجيش الكويتي: دفاعاتنا الجوية تصدت لهجمات صاروخية ومسيرات معادية فجر اليوم الثلاثاء",
+            "url": "https://t.me/aljazeeraBrk/250703",
+            "title": "الجيش الكويتي: دفاعاتنا الجوية تصدت لهجمات صاروخية ومسيرات معادية فجر اليوم…",
+            "summary": "الجيش الكويتي: دفاعاتنا الجوية تصدت لهجمات صاروخية ومسيرات معادية فجر اليوم الثلاثاء",
+            "date_modified": "2026-12-21T22:15:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "ba0118b5e866502372c90241e4455169aa3494af7705dd793e8f171204500f8d",
             "content_html": "وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارات تستهدف حي النهضة في العاصمة اليمنية صنعاء",
             "url": "https://t.me/aljazeeraBrk/250702",
@@ -1628,28 +1650,6 @@
             "date_modified": "2026-12-21T10:01:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "bcddb29b2705e8d4f81b31643470a039db1baf06496cbf4c5c3841406e937627",
-            "content_html": "جهاز الأمن الوطني في العراق: تدقيق العوائل سيتم بشكل منتظم وبحسب وتيرة وكثافة العودة",
-            "url": "https://t.me/aljazeeraBrk/250586",
-            "title": "جهاز الأمن الوطني في العراق: تدقيق العوائل سيتم بشكل منتظم وبحسب وتيرة وكثافة…",
-            "summary": "جهاز الأمن الوطني في العراق: تدقيق العوائل سيتم بشكل منتظم وبحسب وتيرة وكثافة العودة",
-            "date_modified": "2026-12-21T10:00:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "ea93403cd1fcb14a4b608a2af1667bba4c36b7e2cd4c0854813d60bf28b444e7",
-            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjJ6UFRubjRXOHhTb1B0bzc4YU54a0FwREV1b0pveDlibHp5Y19vdC1QcTlVdW43Um95UmlPVVowd0FqRHBaOERDRTNvT0RJWDVvSXQzU2UzcG80Ul81dk1DcjRRTTZqQTNJVzZhXzRRSE9uN1Vib0U5MUZ5UEhnd3czY096M3F0SFFFZXU3OF9yVlJmWGNuNW1SWkJ2OVRFdEtsdGxlT1k?oc=5\" target=\"_blank\">الكويت تقدم 15 مليون دولار من أجل عمليات الأونروا للإغاثة في سورية</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNRWA</font>",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjJ6UFRubjRXOHhTb1B0bzc4YU54a0FwREV1b0pveDlibHp5Y19vdC1QcTlVdW43Um95UmlPVVowd0FqRHBaOERDRTNvT0RJWDVvSXQzU2UzcG80Ul81dk1DcjRRTTZqQTNJVzZhXzRRSE9uN1Vib0U5MUZ5UEhnd3czY096M3F0SFFFZXU3OF9yVlJmWGNuNW1SWkJ2OVRFdEtsdGxlT1k?oc=5",
-            "title": "الكويت تقدم 15 مليون دولار من أجل عمليات الأونروا للإغاثة في سورية - UNRWA",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjJ6UFRubjRXOHhTb1B0bzc4YU54a0FwREV1b0pveDlibHp5Y19vdC1QcTlVdW43Um95UmlPVVowd0FqRHBaOERDRTNvT0RJWDVvSXQzU2UzcG80Ul81dk1DcjRRTTZqQTNJVzZhXzRRSE9uN1Vib0U5MUZ5UEhnd3czY096M3F0SFFFZXU3OF9yVlJmWGNuNW1SWkJ2OVRFdEtsdGxlT1k?oc=5\" target=\"_blank\">الكويت تقدم 15 مليون دولار من أجل عمليات الأونروا للإغاثة في سورية</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNRWA</font>",
-            "date_modified": "2026-12-21T09:56:33.000Z",
-            "author": {
-                "name": "UNRWA"
             }
         }
     ]
