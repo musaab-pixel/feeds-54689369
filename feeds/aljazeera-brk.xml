@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 22:37:37 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 22:49:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[التحالف: اعتراض وتدمير مسيرتين أطلقتهما المليشيا الحوثية الإرهابية باتجاه منطقة…]]></title>
+            <link>https://t.me/aljazeeraBrk/250709</link>
+            <guid isPermaLink="false">d2471525e74222660f6ded9d39a560af7ac2f934249a9b61a13dd372cbdf92e8</guid>
+            <pubDate>Mon, 21 Dec 2026 22:41:02 GMT</pubDate>
+            <description><![CDATA[التحالف: اعتراض وتدمير مسيرتين أطلقتهما المليشيا الحوثية الإرهابية باتجاه منطقة الرياض فجر اليوم الثلاثاء]]></description>
+            <content:encoded><![CDATA[التحالف: اعتراض وتدمير مسيرتين أطلقتهما المليشيا الحوثية الإرهابية باتجاه منطقة الرياض فجر اليوم الثلاثاء]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[التحالف: اعتراض وتدمير صاروخ باليستي أطلقته المليشيا الحوثية الإرهابية باتجاه…]]></title>
             <link>https://t.me/aljazeeraBrk/250708</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 20 Dec 2026 14:15:02 GMT</pubDate>
             <description><![CDATA[حماس: اعتداءات الاحتلال التي أوقعت أكثر من 12 شهيدا في 24 ساعة تصعيد متعمد وتنصل من استحقاقات وقف إطلاق النار]]></description>
             <content:encoded><![CDATA[حماس: اعتداءات الاحتلال التي أوقعت أكثر من 12 شهيدا في 24 ساعة تصعيد متعمد وتنصل من استحقاقات وقف إطلاق النار]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[خلية الإعلام الأمني العراقي: مسيرة مجهولة تستهدف ناقلة نفط في المياه الإقليمية…]]></title>
-            <link>https://t.me/aljazeeraBrk/250457</link>
-            <guid isPermaLink="false">a18651d611b81f1f0f08a561a5e746852c9b83e49fcfdb43cec6bf85eaf982f8</guid>
-            <pubDate>Sun, 20 Dec 2026 13:53:02 GMT</pubDate>
-            <description><![CDATA[خلية الإعلام الأمني العراقي: مسيرة مجهولة تستهدف ناقلة نفط في المياه الإقليمية العراقية]]></description>
-            <content:encoded><![CDATA[خلية الإعلام الأمني العراقي: مسيرة مجهولة تستهدف ناقلة نفط في المياه الإقليمية العراقية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
