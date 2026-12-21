@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 09:15:45 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 09:27:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصادر في مستشفيات غزة: 8 شهداء بينهم امرأة وطفلة في غارات إسرائيلية على مدينة…]]></title>
+            <link>https://t.me/aljazeeraBrk/250580</link>
+            <guid isPermaLink="false">f8825ba132424b0d4c537f42acf0702c267c7f72f9db24d00cadd7d427588d30</guid>
+            <pubDate>Mon, 21 Dec 2026 09:17:02 GMT</pubDate>
+            <description><![CDATA[مصادر في مستشفيات غزة: 8 شهداء بينهم امرأة وطفلة في غارات إسرائيلية على مدينة غزة ومخيم النصيرات وسط القطاع]]></description>
+            <content:encoded><![CDATA[مصادر في مستشفيات غزة: 8 شهداء بينهم امرأة وطفلة في غارات إسرائيلية على مدينة غزة ومخيم النصيرات وسط القطاع]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مجمع ناصر الطبي: استشهاد فلسطيني متأثرا بإصابته في غارة إسرائيلية على مدينة خان…]]></title>
             <link>https://t.me/aljazeeraBrk/250579</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 17:47:02 GMT</pubDate>
             <description><![CDATA[وزارة الصحة اللبنانية: شهيدان في غارة إسرائيلية على بلدة الجرمق بقضاء جزين جنوبي البلاد]]></description>
             <content:encoded><![CDATA[وزارة الصحة اللبنانية: شهيدان في غارة إسرائيلية على بلدة الجرمق بقضاء جزين جنوبي البلاد]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: الشرطة الفرنسية تطلق الغاز المسيل للدموع لتفريق متظاهرين في شارع…]]></title>
-            <link>https://t.me/aljazeeraBrk/250328</link>
-            <guid isPermaLink="false">8b0f258c7e805b5a639ba7abb4773754bbca1f0e4c9fd9a38c4c650131073140</guid>
-            <pubDate>Sat, 19 Dec 2026 17:31:05 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: الشرطة الفرنسية تطلق الغاز المسيل للدموع لتفريق متظاهرين في شارع ريفولي وسط باريس]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: الشرطة الفرنسية تطلق الغاز المسيل للدموع لتفريق متظاهرين في شارع ريفولي وسط باريس]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
