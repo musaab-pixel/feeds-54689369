@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 17:25:36 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 17:37:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وزير العدل اللبناني: القرار الاتهامي لا يشكل حكما بحد ذاته بل مرحلة في مسار…]]></title>
+            <link>https://t.me/aljazeeraBrk/250674</link>
+            <guid isPermaLink="false">a539623396d4bfb170fe608fdd28cca6e0a632556f8e960daf78fd971723062e</guid>
+            <pubDate>Mon, 21 Dec 2026 17:26:02 GMT</pubDate>
+            <description><![CDATA[وزير العدل اللبناني: القرار الاتهامي لا يشكل حكما بحد ذاته بل مرحلة في مسار جلاء الحقيقة وإجراء المحاسبة]]></description>
+            <content:encoded><![CDATA[وزير العدل اللبناني: القرار الاتهامي لا يشكل حكما بحد ذاته بل مرحلة في مسار جلاء الحقيقة وإجراء المحاسبة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[رئيس خلية الإعلام الأمني في العراق: تشكيل فريق عمل مختص لتحديد ملابسات الحادث]]></title>
             <link>https://t.me/aljazeeraBrk/250673</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 20 Dec 2026 08:28:02 GMT</pubDate>
             <description><![CDATA[مصدر في مستشفى الشفاء: إصابة فلسطيني بجروح خطيرة برصاص قوات الاحتلال في جباليا شمالي قطاع غزة]]></description>
             <content:encoded><![CDATA[مصدر في مستشفى الشفاء: إصابة فلسطيني بجروح خطيرة برصاص قوات الاحتلال في جباليا شمالي قطاع غزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وزير الإعلام اللبناني للجزيرة: الحكومة وجهت قوى الأمن لمواكبة الاحتجاجات وتجنب…]]></title>
-            <link>https://t.me/aljazeeraBrk/250422</link>
-            <guid isPermaLink="false">5f2652ee738587268b2d2ee7b8bd50c9060c6df22bc97ce1f84cbbfbbe454f10</guid>
-            <pubDate>Sun, 20 Dec 2026 08:25:02 GMT</pubDate>
-            <description><![CDATA[وزير الإعلام اللبناني للجزيرة: الحكومة وجهت قوى الأمن لمواكبة الاحتجاجات وتجنب أي صدام ومنع التعرض للممتلكات]]></description>
-            <content:encoded><![CDATA[وزير الإعلام اللبناني للجزيرة: الحكومة وجهت قوى الأمن لمواكبة الاحتجاجات وتجنب أي صدام ومنع التعرض للممتلكات]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
