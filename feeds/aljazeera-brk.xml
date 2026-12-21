@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 11:00:09 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 11:11:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: المباحث الجنائية اللبنانية تنفذ مذكرة توقيف بحق المدير العام…]]></title>
+            <link>https://t.me/aljazeeraBrk/250595</link>
+            <guid isPermaLink="false">7d5f955ea4049ff16c89390086a802b6f443f01cf8d7078b36c5e950677aa59b</guid>
+            <pubDate>Mon, 21 Dec 2026 11:04:01 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: المباحث الجنائية اللبنانية تنفذ مذكرة توقيف بحق المدير العام السابق للأمن العام عباس إبراهيم]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: المباحث الجنائية اللبنانية تنفذ مذكرة توقيف بحق المدير العام السابق للأمن العام عباس إبراهيم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزارة الصحة بغزة: وفاة طفل رضيع بسبب البرد الشديد ليرتفع عدد وفيات الأطفال…]]></title>
             <link>https://t.me/aljazeeraBrk/250594</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 18:59:02 GMT</pubDate>
             <description><![CDATA[وزارة الداخلية الفرنسية: اعتقال 370 شخصا في كل أنحاء البلاد بينهم 44 في باريس]]></description>
             <content:encoded><![CDATA[وزارة الداخلية الفرنسية: اعتقال 370 شخصا في كل أنحاء البلاد بينهم 44 في باريس]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الأمم المتحدة: أكثر من 18.8 مليون شخص يواجهون انعدام الأمن الغذائي الحاد في…]]></title>
-            <link>https://t.me/aljazeeraBrk/250342</link>
-            <guid isPermaLink="false">6e5ad8187fd967552c3db26ef5bc549e69b5b6703381592f221fdc0aaf4657d6</guid>
-            <pubDate>Sat, 19 Dec 2026 18:54:03 GMT</pubDate>
-            <description><![CDATA[الأمم المتحدة: أكثر من 18.8 مليون شخص يواجهون انعدام الأمن الغذائي الحاد في اليمن]]></description>
-            <content:encoded><![CDATA[الأمم المتحدة: أكثر من 18.8 مليون شخص يواجهون انعدام الأمن الغذائي الحاد في اليمن]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
