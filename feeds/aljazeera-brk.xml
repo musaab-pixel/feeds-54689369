@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 12:57:41 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 13:09:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وكالة الأنباء العراقية: تعديلات في مناصب عليا بوزارة الدفاع]]></title>
+            <link>https://t.me/aljazeeraBrk/250616</link>
+            <guid isPermaLink="false">a18a4b4edfa699577c723763c0057bbd232b31eb79e8adff17622f46638dd31f</guid>
+            <pubDate>Mon, 21 Dec 2026 13:02:02 GMT</pubDate>
+            <description><![CDATA[وكالة الأنباء العراقية: تعديلات في مناصب عليا بوزارة الدفاع]]></description>
+            <content:encoded><![CDATA[وكالة الأنباء العراقية: تعديلات في مناصب عليا بوزارة الدفاع]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: غارة من مسيرة إسرائيلية على مخيم الشاطئ غربي مدينة غزة]]></title>
             <link>https://t.me/aljazeeraBrk/250615</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 23:20:02 GMT</pubDate>
             <description><![CDATA[الناطق باسم القوات المسلحة اليمنية: لا صحة لما تروجه مليشيا الحوثي بشأن استهداف منشآت مدنية]]></description>
             <content:encoded><![CDATA[الناطق باسم القوات المسلحة اليمنية: لا صحة لما تروجه مليشيا الحوثي بشأن استهداف منشآت مدنية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الإسعاف الإسرائيلي: أكثر من 30 مصابا في مظاهرات شارع أيالون بينهم عناصر شرطة]]></title>
-            <link>https://t.me/aljazeeraBrk/250364</link>
-            <guid isPermaLink="false">1a29648c547e4f316afab404c9011a2af5959a67c5981a8779cbc11d7a14399d</guid>
-            <pubDate>Sat, 19 Dec 2026 23:10:02 GMT</pubDate>
-            <description><![CDATA[الإسعاف الإسرائيلي: أكثر من 30 مصابا في مظاهرات شارع أيالون بينهم عناصر شرطة]]></description>
-            <content:encoded><![CDATA[الإسعاف الإسرائيلي: أكثر من 30 مصابا في مظاهرات شارع أيالون بينهم عناصر شرطة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
