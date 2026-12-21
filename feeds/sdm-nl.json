@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"sdm.nl\" (type: native)",
     "items": [
         {
+            "id": "654d53433daf882a520fff7ee5db8fcb1bfac0e6776dc23e8ef41a1f4e4929fd",
+            "content_html": "<p>The post <a href=\"https://sdm.nl/artikel/journalisten-meld-je-aan-voor-de-academie-voor-de-rechtsstaat/\">Journalisten, meld je aan voor de Academie voor de Rechtsstaat</a> appeared first on <a href=\"https://sdm.nl\">Stichting Democratie en Media</a>.</p>\n",
+            "url": "https://sdm.nl/artikel/journalisten-meld-je-aan-voor-de-academie-voor-de-rechtsstaat/",
+            "title": "Journalisten, meld je aan voor de Academie voor de Rechtsstaat",
+            "summary": "<p>The post <a href=\"https://sdm.nl/artikel/journalisten-meld-je-aan-voor-de-academie-voor-de-rechtsstaat/\">Journalisten, meld je aan voor de Academie voor de Rechtsstaat</a> appeared first on <a href=\"https://sdm.nl\">Stichting Democratie en Media</a>.</p>\n",
+            "date_modified": "2026-12-21T13:15:29.000Z",
+            "author": {
+                "name": "Wout Vanzaale"
+            }
+        },
+        {
             "id": "2a4a0cda2506d9bc6f36f64d1e5d7134456425ffbdddfe6242a26d1db58e0105",
             "content_html": "<p>The post <a href=\"https://sdm.nl/artikel/persbericht-ipsos-peiling/\">Peiling: 7 op de 10 Nederlanders maken zich zorgen over macht van big tech en AI over nieuwsvoorziening</a> appeared first on <a href=\"https://sdm.nl\">Stichting Democratie en Media</a>.</p>\n",
             "url": "https://sdm.nl/artikel/persbericht-ipsos-peiling/",

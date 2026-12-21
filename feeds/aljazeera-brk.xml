@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 13:09:22 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 13:21:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش الإيراني: تدمير طائرة أمريكية مسيرة من نوع إم كيو إم ١٧٠ غربي مضيق هرمز]]></title>
+            <link>https://t.me/aljazeeraBrk/250617</link>
+            <guid isPermaLink="false">d2ff46bb51b6967d8fb897ca87b0f2219f58ba1ddf59b5eb7680d8692ed665a7</guid>
+            <pubDate>Mon, 21 Dec 2026 13:14:01 GMT</pubDate>
+            <description><![CDATA[الجيش الإيراني: تدمير طائرة أمريكية مسيرة من نوع إم كيو إم ١٧٠ غربي مضيق هرمز]]></description>
+            <content:encoded><![CDATA[الجيش الإيراني: تدمير طائرة أمريكية مسيرة من نوع إم كيو إم ١٧٠ غربي مضيق هرمز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وكالة الأنباء العراقية: تعديلات في مناصب عليا بوزارة الدفاع]]></title>
             <link>https://t.me/aljazeeraBrk/250616</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 20 Dec 2026 00:08:01 GMT</pubDate>
             <description><![CDATA[سي بي إس عن مسؤولين أمريكيين: إدارة الهجرة والجمارك بدأت اتخاذ إجراءات لاعتقال لاجئين صوماليين]]></description>
             <content:encoded><![CDATA[سي بي إس عن مسؤولين أمريكيين: إدارة الهجرة والجمارك بدأت اتخاذ إجراءات لاعتقال لاجئين صوماليين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الناطق باسم القوات المسلحة اليمنية: لا صحة لما تروجه مليشيا الحوثي بشأن استهداف…]]></title>
-            <link>https://t.me/aljazeeraBrk/250365</link>
-            <guid isPermaLink="false">a0de82be5e0ef6c1eb88e5414c30210cebcf64421afbc4bd1f7414ce71e587f6</guid>
-            <pubDate>Sat, 19 Dec 2026 23:20:02 GMT</pubDate>
-            <description><![CDATA[الناطق باسم القوات المسلحة اليمنية: لا صحة لما تروجه مليشيا الحوثي بشأن استهداف منشآت مدنية]]></description>
-            <content:encoded><![CDATA[الناطق باسم القوات المسلحة اليمنية: لا صحة لما تروجه مليشيا الحوثي بشأن استهداف منشآت مدنية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
