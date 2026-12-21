@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 11:23:23 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 11:46:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسلة الجزيرة: مذكرات توقيف غيابية للوزراء السابقين علي حسن خليل وغازي زعيتر…]]></title>
+            <link>https://t.me/aljazeeraBrk/250600</link>
+            <guid isPermaLink="false">28d0a7e45f3910f62bf2988e4e319f7f57778e46a6412132157a212574b41819</guid>
+            <pubDate>Mon, 21 Dec 2026 11:45:02 GMT</pubDate>
+            <description><![CDATA[مراسلة الجزيرة: مذكرات توقيف غيابية للوزراء السابقين علي حسن خليل  وغازي زعيتر ويوسف فنيانوس بقضية مرفأ بيروت]]></description>
+            <content:encoded><![CDATA[مراسلة الجزيرة: مذكرات توقيف غيابية للوزراء السابقين علي حسن خليل  وغازي زعيتر ويوسف فنيانوس بقضية مرفأ بيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزير الخارجية السوري: ندعم حكومة لبنان في مساعيها لحصر السلاح بيد الدولة وندعم…]]></title>
             <link>https://t.me/aljazeeraBrk/250599</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 19:42:02 GMT</pubDate>
             <description><![CDATA[وزارة الداخلية بغزة: ننعى 3 شهداء من معاوني الشرطة ومواطنا في القصف الإسرائيلي على موقع للشرطة في خان يونس]]></description>
             <content:encoded><![CDATA[وزارة الداخلية بغزة: ننعى 3 شهداء من معاوني الشرطة ومواطنا في القصف الإسرائيلي على موقع للشرطة في خان يونس]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: المحتجون في وسط بيروت يعتدون على مراسل ومصور قناة الجزيرة أثناء…]]></title>
-            <link>https://t.me/aljazeeraBrk/250348</link>
-            <guid isPermaLink="false">6ebb0eca9a1206a8d904248324e2dd034db4532802ed52dd02b37a4f66f12b07</guid>
-            <pubDate>Sat, 19 Dec 2026 19:29:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: المحتجون في وسط بيروت يعتدون على مراسل ومصور قناة الجزيرة أثناء تقديم رسالة مباشرة على الهواء]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: المحتجون في وسط بيروت يعتدون على مراسل ومصور قناة الجزيرة أثناء تقديم رسالة مباشرة على الهواء]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
