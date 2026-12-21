@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 16:16:09 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 16:27:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر رسمي لبناني للجزيرة: تسريع إصدار القرار الاتهامي هدفه تفادي أي تدخل سياسي]]></title>
+            <link>https://t.me/aljazeeraBrk/250652</link>
+            <guid isPermaLink="false">5089fc936fa888e78f7f08588f9807132fe2334c280d79710663640411d0d0a0</guid>
+            <pubDate>Mon, 21 Dec 2026 16:18:02 GMT</pubDate>
+            <description><![CDATA[مصدر رسمي لبناني للجزيرة: تسريع إصدار القرار الاتهامي هدفه تفادي أي تدخل سياسي]]></description>
+            <content:encoded><![CDATA[مصدر رسمي لبناني للجزيرة: تسريع إصدار القرار الاتهامي هدفه تفادي أي تدخل سياسي]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر أمني عراقي للجزيرة: مقتل 4 بينهم إيرانيان في حادث المركبة في ذي قار]]></title>
             <link>https://t.me/aljazeeraBrk/250651</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 20 Dec 2026 06:37:03 GMT</pubDate>
             <description><![CDATA[مستشفى شهداء الأقصى: مصابون في غارة من مسيرة إسرائيلية استهدفت تجمع مواطنين شرق مدينة دير البلح وسط قطاع غزة]]></description>
             <content:encoded><![CDATA[مستشفى شهداء الأقصى: مصابون في غارة من مسيرة إسرائيلية استهدفت تجمع مواطنين شرق مدينة دير البلح وسط قطاع غزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المتحدث باسم مستشفى شهداء الأقصى للجزيرة: عدد كبير من المصابين وصلوا للمستشفيات…]]></title>
-            <link>https://t.me/aljazeeraBrk/250400</link>
-            <guid isPermaLink="false">661725ad140529ab09771955f5a10f9e22df6a8c5aef72833569dda2a615d00c</guid>
-            <pubDate>Sun, 20 Dec 2026 06:24:02 GMT</pubDate>
-            <description><![CDATA[المتحدث باسم مستشفى شهداء الأقصى للجزيرة: عدد كبير من المصابين وصلوا للمستشفيات إثر قصف إسرائيلي في دير البلح]]></description>
-            <content:encoded><![CDATA[المتحدث باسم مستشفى شهداء الأقصى للجزيرة: عدد كبير من المصابين وصلوا للمستشفيات إثر قصف إسرائيلي في دير البلح]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
