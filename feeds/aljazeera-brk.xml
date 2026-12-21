@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 17:02:30 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 17:14:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طريقي الرينغ وبشارة الخوري في العاصمة…]]></title>
+            <link>https://t.me/aljazeeraBrk/250667</link>
+            <guid isPermaLink="false">83c266d55f582437ad2e44b1c4537c157a004336a83508e27a2aa9a1e4e1a842</guid>
+            <pubDate>Mon, 21 Dec 2026 17:13:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طريقي الرينغ وبشارة الخوري في العاصمة اللبنانية بيروت]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طريقي الرينغ وبشارة الخوري في العاصمة اللبنانية بيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مكتب رئيس الوزراء الإسرائيلي: لا يمكن إسقاط النظام الإيراني من الجو]]></title>
             <link>https://t.me/aljazeeraBrk/250666</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 20 Dec 2026 08:17:02 GMT</pubDate>
             <description><![CDATA[وزير الإعلام اللبناني للجزيرة: الرئيس والحكومة يعملان على تأمين ملء الفراغ الذي سيخلفه انسحاب اليونيفيل]]></description>
             <content:encoded><![CDATA[وزير الإعلام اللبناني للجزيرة: الرئيس والحكومة يعملان على تأمين ملء الفراغ الذي سيخلفه انسحاب اليونيفيل]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وزير الإعلام اللبناني للجزيرة: يجب دعم الجيش اللبناني وتمكينه من بسط سلطة…]]></title>
-            <link>https://t.me/aljazeeraBrk/250415</link>
-            <guid isPermaLink="false">b787a95df9136d8f0ceaeb9d16087c85bd168a66301fa84add5c2734089a6070</guid>
-            <pubDate>Sun, 20 Dec 2026 08:16:02 GMT</pubDate>
-            <description><![CDATA[وزير الإعلام اللبناني للجزيرة: يجب دعم الجيش اللبناني وتمكينه من بسط سلطة الدولة على أراضيها]]></description>
-            <content:encoded><![CDATA[وزير الإعلام اللبناني للجزيرة: يجب دعم الجيش اللبناني وتمكينه من بسط سلطة الدولة على أراضيها]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
