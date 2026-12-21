@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"أخبار جوجل — اللاجئون الفلسطينيون في سوريا (Google News)\" (type: googlenews)",
     "items": [
         {
+            "id": "97db612abc14b699b91b5608d449596f2ab4a7443aa1dc7a4edf1075d2b67d24",
+            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQVF9HelVaZ2RQckp4UUtETldFYnIzSUotaHM2bDA0dzFFSVlpUWt6VmJaQ0RoTlAxOHVZc2ZiMEdOWmZrakxuN2xfd2g1ODRfUGdzVUtFaWxLOHpvUzN3VU9maVF4WTdEY0wxRVlhRmdYTzJPaE1mOXowN2RIbHVjTjBvaC10NG9tODFSTzd0TnZ1NGxnU0tNbW5mb2xDeWN0Z0ZXZnhmenJWZm50YVlMdURHRkh0Zw?oc=5\" target=\"_blank\">الأونروا ترحب بمنحة إماراتية بقيمة 15 مليون دولار لمساعدة الفلسطينيين في سورية</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNRWA</font>",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVF9HelVaZ2RQckp4UUtETldFYnIzSUotaHM2bDA0dzFFSVlpUWt6VmJaQ0RoTlAxOHVZc2ZiMEdOWmZrakxuN2xfd2g1ODRfUGdzVUtFaWxLOHpvUzN3VU9maVF4WTdEY0wxRVlhRmdYTzJPaE1mOXowN2RIbHVjTjBvaC10NG9tODFSTzd0TnZ1NGxnU0tNbW5mb2xDeWN0Z0ZXZnhmenJWZm50YVlMdURHRkh0Zw?oc=5",
+            "title": "الأونروا ترحب بمنحة إماراتية بقيمة 15 مليون دولار لمساعدة الفلسطينيين في سورية - UNRWA",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQVF9HelVaZ2RQckp4UUtETldFYnIzSUotaHM2bDA0dzFFSVlpUWt6VmJaQ0RoTlAxOHVZc2ZiMEdOWmZrakxuN2xfd2g1ODRfUGdzVUtFaWxLOHpvUzN3VU9maVF4WTdEY0wxRVlhRmdYTzJPaE1mOXowN2RIbHVjTjBvaC10NG9tODFSTzd0TnZ1NGxnU0tNbW5mb2xDeWN0Z0ZXZnhmenJWZm50YVlMdURHRkh0Zw?oc=5\" target=\"_blank\">الأونروا ترحب بمنحة إماراتية بقيمة 15 مليون دولار لمساعدة الفلسطينيين في سورية</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNRWA</font>",
+            "date_modified": "2026-12-21T15:11:40.000Z",
+            "author": {
+                "name": "UNRWA"
+            }
+        },
+        {
             "id": "87acf47ab507b9a5fb017926dcb0bace0c4145ad41d949b6254a8c6e24169ade",
             "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9QcGxkcVZzZU9VczdmQnk3bVJoX1JKaXlfYlRpaHdaeGVxR21oaTNoZzZPT2lPMTg0a2VGTDFqQkhZUHVDdl9CbDRPeXl1ODdoX2Jlak9hR0U5RUNyUjAxVWhlbXVrMlFtZnc?oc=5\" target=\"_blank\">الصفدي: الأردن وبولندا متفقان على إنهاء التصعيد في المنطقة ويدعمان حل الدولتين</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">زاد الاردن الاخباري</font>",
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QcGxkcVZzZU9VczdmQnk3bVJoX1JKaXlfYlRpaHdaeGVxR21oaTNoZzZPT2lPMTg0a2VGTDFqQkhZUHVDdl9CbDRPeXl1ODdoX2Jlak9hR0U5RUNyUjAxVWhlbXVrMlFtZnc?oc=5",
@@ -2191,17 +2202,6 @@
             "date_modified": "2026-08-19T02:20:47.000Z",
             "author": {
                 "name": "alghad.tv"
-            }
-        },
-        {
-            "id": "b6b24aaf3d4fd04f83a0f837583cec02bc520cda436656a9a4cf014f43c3db35",
-            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMi9wNBVV95cUxPX3lKd2xFdzN6ZmNaVlprTWo5MmRZSGlVdVpaTEwyemY4YlczVU1GUzl5T2tKT2c4Q2tCQmoxbFUyTG1PQmJ4R0NBVnhGMmhFT2FucnlsbFU1SE9Yb0pZRVJMWXdMSG1KUjdLS19WY1BoUEtkOGlqX0hBM0Juejg5NGpBMGxRWEhkTUJvOXZkbm5IUG9rQm5ILXZjeUExMllNeC1RcE9hQU02OXJtdlg4dm9KZGExYzZ3YUJSblhHVVZXdEpGLUdzdXhTZ2dQLUd6MXlEa0k5anZ6S1ZsOXlIMzNXcTF4TFdfSkFmSE5wZXlhdXdIa25KLXlNU1ZsTDVWcXZPUmhVX00xSHF3MG5YQ3dmX3NVUngwdjBJc0gxUUpsN1pRSTZyb0lIUlZ6QThyd25pRVZSRnNHcDY1YlM4eTMzeno1el9Qd0kxOVJZMnZaQUJxMHVPLVpqcDdHSWkzZUZoOVZmV3JZek5EdmJzOUhMTzhDVV8zN2l3T3ZiRWhKcnpjRFVjaGN5QlV6d2ZqMWNNUFNTTG5talhVRmxUUUdPanFaTUZtV3c1UFM1amVUaWYtQktRdFZvVXVZN3ZXNm1BUlZMWmM2cU9Ja1Bab2plRzIxS084ZmpOelMyeU16SkVtelF3cndORzNlS1dxcFJVVGFBYw?oc=5\" target=\"_blank\">غارات \"إسرائيلية\" على مطار أبو الظهور في إدلب.. ودمشق تدين العدوان</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
-            "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxPX3lKd2xFdzN6ZmNaVlprTWo5MmRZSGlVdVpaTEwyemY4YlczVU1GUzl5T2tKT2c4Q2tCQmoxbFUyTG1PQmJ4R0NBVnhGMmhFT2FucnlsbFU1SE9Yb0pZRVJMWXdMSG1KUjdLS19WY1BoUEtkOGlqX0hBM0Juejg5NGpBMGxRWEhkTUJvOXZkbm5IUG9rQm5ILXZjeUExMllNeC1RcE9hQU02OXJtdlg4dm9KZGExYzZ3YUJSblhHVVZXdEpGLUdzdXhTZ2dQLUd6MXlEa0k5anZ6S1ZsOXlIMzNXcTF4TFdfSkFmSE5wZXlhdXdIa25KLXlNU1ZsTDVWcXZPUmhVX00xSHF3MG5YQ3dmX3NVUngwdjBJc0gxUUpsN1pRSTZyb0lIUlZ6QThyd25pRVZSRnNHcDY1YlM4eTMzeno1el9Qd0kxOVJZMnZaQUJxMHVPLVpqcDdHSWkzZUZoOVZmV3JZek5EdmJzOUhMTzhDVV8zN2l3T3ZiRWhKcnpjRFVjaGN5QlV6d2ZqMWNNUFNTTG5talhVRmxUUUdPanFaTUZtV3c1UFM1amVUaWYtQktRdFZvVXVZN3ZXNm1BUlZMWmM2cU9Ja1Bab2plRzIxS084ZmpOelMyeU16SkVtelF3cndORzNlS1dxcFJVVGFBYw?oc=5",
-            "title": "غارات \"إسرائيلية\" على مطار أبو الظهور في إدلب.. ودمشق تدين العدوان - بوابة اللاجئين الفلسطينيين",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wNBVV95cUxPX3lKd2xFdzN6ZmNaVlprTWo5MmRZSGlVdVpaTEwyemY4YlczVU1GUzl5T2tKT2c4Q2tCQmoxbFUyTG1PQmJ4R0NBVnhGMmhFT2FucnlsbFU1SE9Yb0pZRVJMWXdMSG1KUjdLS19WY1BoUEtkOGlqX0hBM0Juejg5NGpBMGxRWEhkTUJvOXZkbm5IUG9rQm5ILXZjeUExMllNeC1RcE9hQU02OXJtdlg4dm9KZGExYzZ3YUJSblhHVVZXdEpGLUdzdXhTZ2dQLUd6MXlEa0k5anZ6S1ZsOXlIMzNXcTF4TFdfSkFmSE5wZXlhdXdIa25KLXlNU1ZsTDVWcXZPUmhVX00xSHF3MG5YQ3dmX3NVUngwdjBJc0gxUUpsN1pRSTZyb0lIUlZ6QThyd25pRVZSRnNHcDY1YlM4eTMzeno1el9Qd0kxOVJZMnZaQUJxMHVPLVpqcDdHSWkzZUZoOVZmV3JZek5EdmJzOUhMTzhDVV8zN2l3T3ZiRWhKcnpjRFVjaGN5QlV6d2ZqMWNNUFNTTG5talhVRmxUUUdPanFaTUZtV3c1UFM1amVUaWYtQktRdFZvVXVZN3ZXNm1BUlZMWmM2cU9Ja1Bab2plRzIxS084ZmpOelMyeU16SkVtelF3cndORzNlS1dxcFJVVGFBYw?oc=5\" target=\"_blank\">غارات \"إسرائيلية\" على مطار أبو الظهور في إدلب.. ودمشق تدين العدوان</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة اللاجئين الفلسطينيين</font>",
-            "date_modified": "2026-08-18T12:26:00.000Z",
-            "author": {
-                "name": "بوابة اللاجئين الفلسطينيين"
             }
         }
     ]
