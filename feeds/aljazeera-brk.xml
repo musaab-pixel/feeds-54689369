@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 10:13:57 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 10:48:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسلة الجزيرة: المحقق العدلي بقضية المرفأ يصدر مذكرة توقيف غيابية للنائب العام…]]></title>
+            <link>https://t.me/aljazeeraBrk/250592</link>
+            <guid isPermaLink="false">b0372335c2117c537aad05115b4e3c5a1feb5fec1ec4c6ba7e27e649d6f2993d</guid>
+            <pubDate>Mon, 21 Dec 2026 10:46:02 GMT</pubDate>
+            <description><![CDATA[مراسلة الجزيرة: المحقق العدلي بقضية المرفأ يصدر مذكرة توقيف غيابية للنائب العام التمييزي السابق غسان عويدات]]></description>
+            <content:encoded><![CDATA[مراسلة الجزيرة: المحقق العدلي بقضية المرفأ يصدر مذكرة توقيف غيابية للنائب العام التمييزي السابق غسان عويدات]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام إسرائيلية: وزير خارجية فرنسا دخل غزة في زيارة هي الأولى لوزير…]]></title>
             <link>https://t.me/aljazeeraBrk/250591</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 19 Dec 2026 18:43:02 GMT</pubDate>
             <description><![CDATA[وسائل إعلام إسرائيلية: أنصار المعارضة بينهم مؤيدو نتنياهو يتظاهرون في تل أبيب ضد حكومة آيزنكوت]]></description>
             <content:encoded><![CDATA[وسائل إعلام إسرائيلية: أنصار المعارضة بينهم مؤيدو نتنياهو يتظاهرون في تل أبيب ضد حكومة آيزنكوت]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[التحالف: المليشيا الحوثية الإرهابية استخدمت خزانات ووسائل بحرية لتخزين مصادر…]]></title>
-            <link>https://t.me/aljazeeraBrk/250340</link>
-            <guid isPermaLink="false">d06794aca9132a675079fd110eb40591ce46a1818c1b09f9d93aa6a8457142e2</guid>
-            <pubDate>Sat, 19 Dec 2026 18:20:04 GMT</pubDate>
-            <description><![CDATA[التحالف: المليشيا الحوثية الإرهابية استخدمت خزانات ووسائل بحرية لتخزين مصادر حيوية مهربة لدعم المجهود العسكري]]></description>
-            <content:encoded><![CDATA[التحالف: المليشيا الحوثية الإرهابية استخدمت خزانات ووسائل بحرية لتخزين مصادر حيوية مهربة لدعم المجهود العسكري]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
