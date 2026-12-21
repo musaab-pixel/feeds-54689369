@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 21 Dec 2026 13:21:17 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 13:32:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: المحقق العدلي بقضية المرفأ يصدر مذكرة توقيف غيابية بحق رئيس…]]></title>
+            <link>https://t.me/aljazeeraBrk/250618</link>
+            <guid isPermaLink="false">f3631b3ab4b03f60f064574529e6b564d92ada075ab9f945cf30404310da9674</guid>
+            <pubDate>Mon, 21 Dec 2026 13:27:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: المحقق العدلي بقضية المرفأ يصدر مذكرة توقيف غيابية بحق رئيس الوزراء السابق حسان دياب]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: المحقق العدلي بقضية المرفأ يصدر مذكرة توقيف غيابية بحق رئيس الوزراء السابق حسان دياب]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجيش الإيراني: تدمير طائرة أمريكية مسيرة من نوع إم كيو إم ١٧٠ غربي مضيق هرمز]]></title>
             <link>https://t.me/aljazeeraBrk/250617</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 20 Dec 2026 00:09:02 GMT</pubDate>
             <description><![CDATA[المتحدث باسم الخارجية الأمريكية لفوكس نيوز: الحكومة الصومالية لا تستطيع إصدار وثائق يمكننا الوثوق بها]]></description>
             <content:encoded><![CDATA[المتحدث باسم الخارجية الأمريكية لفوكس نيوز: الحكومة الصومالية لا تستطيع إصدار وثائق يمكننا الوثوق بها]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[سي بي إس عن مسؤولين أمريكيين: إدارة الهجرة والجمارك بدأت اتخاذ إجراءات لاعتقال…]]></title>
-            <link>https://t.me/aljazeeraBrk/250366</link>
-            <guid isPermaLink="false">f96cbfe58b8af7572de3f537cb8530a0829cac1498e43841e3960d147bf2534d</guid>
-            <pubDate>Sun, 20 Dec 2026 00:08:01 GMT</pubDate>
-            <description><![CDATA[سي بي إس عن مسؤولين أمريكيين: إدارة الهجرة والجمارك بدأت اتخاذ إجراءات لاعتقال لاجئين صوماليين]]></description>
-            <content:encoded><![CDATA[سي بي إس عن مسؤولين أمريكيين: إدارة الهجرة والجمارك بدأت اتخاذ إجراءات لاعتقال لاجئين صوماليين]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
