@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 22 Dec 2026 23:01:48 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 23:25:01 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[هيئة البث الإسرائيلية: لقاء ترمب وآيزنكوت الأول استمر نصف ساعة وحدهما تلاه…]]></title>
+            <link>https://t.me/aljazeeraBrk/250885</link>
+            <guid isPermaLink="false">c2074cbecb0b1557938e681a489687738dbc12fbc11e12f66829c888aa6e10d6</guid>
+            <pubDate>Tue, 22 Dec 2026 23:16:02 GMT</pubDate>
+            <description><![CDATA[هيئة البث الإسرائيلية: لقاء ترمب وآيزنكوت الأول استمر نصف ساعة وحدهما تلاه اجتماع مصغر بمشاركة وفود من الطرفين]]></description>
+            <content:encoded><![CDATA[هيئة البث الإسرائيلية: لقاء ترمب وآيزنكوت الأول استمر نصف ساعة وحدهما تلاه اجتماع مصغر بمشاركة وفود من الطرفين]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الرئيس الأمريكي دونالد ترمب يلتقي رئيس الوزراء الإسرائيلي غادي آيزنكوت في ولاية…]]></title>
             <link>https://t.me/aljazeeraBrk/250884</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 21 Dec 2026 16:18:02 GMT</pubDate>
             <description><![CDATA[مصدر رسمي لبناني للجزيرة: تسريع إصدار القرار الاتهامي هدفه تفادي أي تدخل سياسي]]></description>
             <content:encoded><![CDATA[مصدر رسمي لبناني للجزيرة: تسريع إصدار القرار الاتهامي هدفه تفادي أي تدخل سياسي]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر أمني عراقي للجزيرة: مقتل 4 بينهم إيرانيان في حادث المركبة في ذي قار]]></title>
-            <link>https://t.me/aljazeeraBrk/250651</link>
-            <guid isPermaLink="false">20b6fb07fce023510f172c9db047d94328ef9366efe627418e6d7de0be7fc372</guid>
-            <pubDate>Mon, 21 Dec 2026 16:08:03 GMT</pubDate>
-            <description><![CDATA[مصدر أمني عراقي للجزيرة: مقتل 4 بينهم إيرانيان في حادث المركبة في ذي قار]]></description>
-            <content:encoded><![CDATA[مصدر أمني عراقي للجزيرة: مقتل 4 بينهم إيرانيان في حادث المركبة في ذي قار]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
