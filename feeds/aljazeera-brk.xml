@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 22 Dec 2026 04:38:54 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 05:15:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مجمع الشفاء الطبي: شهيد ومصابون في غارة شنتها مسيرة إسرائيلية على شقة سكنية…]]></title>
+            <link>https://t.me/aljazeeraBrk/250716</link>
+            <guid isPermaLink="false">fcadc19fa43a8f9144788ecf66fc1354087c03b5f3148794fd72229fa4bfd5cd</guid>
+            <pubDate>Tue, 22 Dec 2026 05:13:02 GMT</pubDate>
+            <description><![CDATA[مجمع الشفاء الطبي: شهيد ومصابون في غارة شنتها مسيرة إسرائيلية على شقة سكنية غربي مدينة غزة]]></description>
+            <content:encoded><![CDATA[مجمع الشفاء الطبي: شهيد ومصابون في غارة شنتها مسيرة إسرائيلية على شقة سكنية غربي مدينة غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجيش الإسرائيلي: تفعيل صفارات الإنذار في منطقة عرب العرامشة وحنيتا شمال…]]></title>
             <link>https://t.me/aljazeeraBrk/250715</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 20 Dec 2026 14:40:02 GMT</pubDate>
             <description><![CDATA[رئاسة الجمهورية اللبنانية: الكلام عن ضغوط خارجية أو إملاءات سعودية أو أمريكية عار من الصحة]]></description>
             <content:encoded><![CDATA[رئاسة الجمهورية اللبنانية: الكلام عن ضغوط خارجية أو إملاءات سعودية أو أمريكية عار من الصحة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئاسة الجمهورية اللبنانية: كلمة الأمين العام لحزب الله تضمنت اتهامات تفتقر…]]></title>
-            <link>https://t.me/aljazeeraBrk/250464</link>
-            <guid isPermaLink="false">f082fdd1b73616160394ceb13d28503f120cbb80df43775626a378602994959a</guid>
-            <pubDate>Sun, 20 Dec 2026 14:39:02 GMT</pubDate>
-            <description><![CDATA[رئاسة الجمهورية اللبنانية: كلمة الأمين العام لحزب الله تضمنت اتهامات تفتقر للدقة ولا تعكس حقيقة مواقف الرئيس]]></description>
-            <content:encoded><![CDATA[رئاسة الجمهورية اللبنانية: كلمة الأمين العام لحزب الله تضمنت اتهامات تفتقر للدقة ولا تعكس حقيقة مواقف الرئيس]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
