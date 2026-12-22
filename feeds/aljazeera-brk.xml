@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 22 Dec 2026 12:04:10 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 12:15:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[موقع واللا الإسرائيلي: الجيش يرسل تعزيزات إلى حاجز إلياهو قرب قلقيلية بعد بلاغ…]]></title>
+            <link>https://t.me/aljazeeraBrk/250786</link>
+            <guid isPermaLink="false">5899dfced5b5efa7933358c5e99e52cc03c90599e0149fd2e2da238a053f98d1</guid>
+            <pubDate>Tue, 22 Dec 2026 12:10:02 GMT</pubDate>
+            <description><![CDATA[موقع واللا الإسرائيلي: الجيش يرسل تعزيزات إلى حاجز إلياهو قرب قلقيلية بعد بلاغ أولي عن إطلاق نار في المنطقة]]></description>
+            <content:encoded><![CDATA[موقع واللا الإسرائيلي: الجيش يرسل تعزيزات إلى حاجز إلياهو قرب قلقيلية بعد بلاغ أولي عن إطلاق نار في المنطقة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر أمني عراقي للجزيرة: الناقلة نفسها تعرضت لهجوم مشابه قبل أيام في منطقة…]]></title>
             <link>https://t.me/aljazeeraBrk/250785</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 21 Dec 2026 08:36:02 GMT</pubDate>
             <description><![CDATA[وكالة الأنباء السعودية: مقتل شخص وإصابة اثنين إثر استهداف رصيف ميناء جازان بمقذوف معاد]]></description>
             <content:encoded><![CDATA[وكالة الأنباء السعودية: مقتل شخص وإصابة اثنين إثر استهداف رصيف ميناء جازان بمقذوف معاد]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وكالة الأنباء السعودية: العمليات التشغيلية في ميناء جازان لم تتأثر]]></title>
-            <link>https://t.me/aljazeeraBrk/250569</link>
-            <guid isPermaLink="false">8a3c93ad48cb585bbf0faf4a8737dbcd9dc67505fcb01765c30b26654640f488</guid>
-            <pubDate>Mon, 21 Dec 2026 08:36:02 GMT</pubDate>
-            <description><![CDATA[وكالة الأنباء السعودية: العمليات التشغيلية في ميناء جازان لم تتأثر]]></description>
-            <content:encoded><![CDATA[وكالة الأنباء السعودية: العمليات التشغيلية في ميناء جازان لم تتأثر]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
