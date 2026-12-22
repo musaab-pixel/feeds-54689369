@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 22 Dec 2026 11:40:55 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 11:52:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصادر في مستشفيات غزة: شهيدان و13 مصابا بنيران قوات الاحتلال في مناطق عدة…]]></title>
+            <link>https://t.me/aljazeeraBrk/250782</link>
+            <guid isPermaLink="false">d90c5152f216859ab8bdcca1bebfa011996fefbbd8cd234bec00bdd37b4c6f2d</guid>
+            <pubDate>Tue, 22 Dec 2026 11:49:02 GMT</pubDate>
+            <description><![CDATA[مصادر في مستشفيات غزة: شهيدان و13 مصابا بنيران قوات الاحتلال في مناطق عدة بالقطاع منذ فجر اليوم]]></description>
+            <content:encoded><![CDATA[مصادر في مستشفيات غزة: شهيدان و13 مصابا بنيران قوات الاحتلال في مناطق عدة بالقطاع منذ فجر اليوم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[إذاعة الجيش الإسرائيلي: رصد مسيرة معادية فوق المنطقة الأمنية الخاضعة للسيطرة…]]></title>
             <link>https://t.me/aljazeeraBrk/250781</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 21 Dec 2026 08:05:02 GMT</pubDate>
             <description><![CDATA[مراسلة الجزيرة: مذكرتا توقيف بحق قائد الجيش السابق جان قهوجي ومدير المخابرات السابق كميل ضاهر بقضية انفجار مرفأ بيروت]]></description>
             <content:encoded><![CDATA[مراسلة الجزيرة: مذكرتا توقيف بحق قائد الجيش السابق جان قهوجي ومدير المخابرات السابق كميل ضاهر بقضية انفجار مرفأ بيروت]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: المحقق العدلي بانفجار المرفأ يوقف العميدين السابقين بجهاز…]]></title>
-            <link>https://t.me/aljazeeraBrk/250564</link>
-            <guid isPermaLink="false">ea98b9a76d6e6f38d5063ffc57ff6effd5a5fd479871ade738f08f849bc72329</guid>
-            <pubDate>Mon, 21 Dec 2026 08:04:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: المحقق العدلي بانفجار المرفأ يوقف العميدين السابقين بجهاز المخابرات غسان غرز الدين وجودت عويدات]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: المحقق العدلي بانفجار المرفأ يوقف العميدين السابقين بجهاز المخابرات غسان غرز الدين وجودت عويدات]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
