@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 22 Dec 2026 02:38:16 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 02:50:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الإسعاف والطوارئ بغزة: مصابون بغارة إسرائيلية استهدفت شقة سكنية غرب…]]></title>
+            <link>https://t.me/aljazeeraBrk/250712</link>
+            <guid isPermaLink="false">5c590e903a362aacf404809694856b6b61db093d01cb6c4127018770eb59fbdd</guid>
+            <pubDate>Tue, 22 Dec 2026 02:43:02 GMT</pubDate>
+            <description><![CDATA[مصدر في الإسعاف والطوارئ بغزة: مصابون بغارة إسرائيلية استهدفت شقة سكنية غرب مدينة غزة]]></description>
+            <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ بغزة: مصابون بغارة إسرائيلية استهدفت شقة سكنية غرب مدينة غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[أكسيوس عن مصادر: العالم رضا شهرابي فراهاني الذي اغتيل في طهران الأحد كان يقود…]]></title>
             <link>https://t.me/aljazeeraBrk/250711</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 20 Dec 2026 14:20:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: إصابات في إطلاق نار في منطقة الكولا ببيروت أثناء مغادرة المشاركين في اعتصام حزب_الله]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: إصابات في إطلاق نار في منطقة الكولا ببيروت أثناء مغادرة المشاركين في اعتصام حزب_الله]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حماس: صمت المجتمع الدولي يوفر الغطاء للاحتلال لمواصلة عدوانه وحصاره ومنع إدخال…]]></title>
-            <link>https://t.me/aljazeeraBrk/250459</link>
-            <guid isPermaLink="false">b3dd78ab7e5116d329d97f8b7be72d9d5ffca9dce66b2d830b626587c2f72701</guid>
-            <pubDate>Sun, 20 Dec 2026 14:16:02 GMT</pubDate>
-            <description><![CDATA[حماس: صمت المجتمع الدولي يوفر الغطاء للاحتلال لمواصلة عدوانه وحصاره ومنع إدخال المساعدات ومستلزمات الإيواء]]></description>
-            <content:encoded><![CDATA[حماس: صمت المجتمع الدولي يوفر الغطاء للاحتلال لمواصلة عدوانه وحصاره ومنع إدخال المساعدات ومستلزمات الإيواء]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
