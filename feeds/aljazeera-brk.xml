@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 22 Dec 2026 22:38:43 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 22:50:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: الجيش الإسرائيلي ينسف مباني سكنية داخل مناطق سيطرته شرقي مدينة…]]></title>
+            <link>https://t.me/aljazeeraBrk/250882</link>
+            <guid isPermaLink="false">b9de8952d1a1ab1318c4da5825b0996fbe73efd24f60ac3a3bcbcac0e28d9a12</guid>
+            <pubDate>Tue, 22 Dec 2026 22:49:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: الجيش الإسرائيلي ينسف مباني سكنية داخل مناطق سيطرته شرقي مدينة غزة]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: الجيش الإسرائيلي ينسف مباني سكنية داخل مناطق سيطرته شرقي مدينة غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[ترمب: آيزنكوت رجل لطيف لكنني أسمع أنه يتمتع بقدر كبير من الحزم أيضا]]></title>
             <link>https://t.me/aljazeeraBrk/250881</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 21 Dec 2026 16:02:02 GMT</pubDate>
             <description><![CDATA[مصدر أمني عراقي للجزيرة: مقتل 4 أشخاص وإصابة آخر إثر احتراق سيارة على الطريق الدولي في ذي قار]]></description>
             <content:encoded><![CDATA[مصدر أمني عراقي للجزيرة: مقتل 4 أشخاص وإصابة آخر إثر احتراق سيارة على الطريق الدولي في ذي قار]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر رسمي لبناني للجزيرة: القرار الاتهامي قال إن شحنة النيترات توقفت في بيروت…]]></title>
-            <link>https://t.me/aljazeeraBrk/250648</link>
-            <guid isPermaLink="false">92fe7849f2722bb0eb28bf061e80811975630bb8a73c7d9aace93a80a11e4f1f</guid>
-            <pubDate>Mon, 21 Dec 2026 15:58:03 GMT</pubDate>
-            <description><![CDATA[مصدر رسمي لبناني للجزيرة: القرار الاتهامي قال إن شحنة النيترات توقفت في بيروت لأسباب تقنية وعلقت بالمرفأ]]></description>
-            <content:encoded><![CDATA[مصدر رسمي لبناني للجزيرة: القرار الاتهامي قال إن شحنة النيترات توقفت في بيروت لأسباب تقنية وعلقت بالمرفأ]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
