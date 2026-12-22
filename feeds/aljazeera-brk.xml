@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 22 Dec 2026 04:02:43 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 04:38:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش الإسرائيلي: تفعيل صفارات الإنذار في منطقة عرب العرامشة وحنيتا شمال…]]></title>
+            <link>https://t.me/aljazeeraBrk/250715</link>
+            <guid isPermaLink="false">a546f8f5f00432723ea78ed2ce1009c91229eb63fffe58dafd55caa09a75a5cd</guid>
+            <pubDate>Tue, 22 Dec 2026 04:35:02 GMT</pubDate>
+            <description><![CDATA[الجيش الإسرائيلي: تفعيل صفارات الإنذار في منطقة عرب العرامشة وحنيتا شمال إسرائيل سببه تشخيص خاطئ]]></description>
+            <content:encoded><![CDATA[الجيش الإسرائيلي: تفعيل صفارات الإنذار في منطقة عرب العرامشة وحنيتا شمال إسرائيل سببه تشخيص خاطئ]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجيش الإسرائيلي: تفعيل صفارات الإنذار في منطقة عرب العرامشة جنوب لبنان…]]></title>
             <link>https://t.me/aljazeeraBrk/250714</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 20 Dec 2026 14:39:02 GMT</pubDate>
             <description><![CDATA[رئاسة الجمهورية اللبنانية: كلمة الأمين العام لحزب الله تضمنت اتهامات تفتقر للدقة ولا تعكس حقيقة مواقف الرئيس]]></description>
             <content:encoded><![CDATA[رئاسة الجمهورية اللبنانية: كلمة الأمين العام لحزب الله تضمنت اتهامات تفتقر للدقة ولا تعكس حقيقة مواقف الرئيس]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر أمني لبناني للجزيرة: قتيل وعدد من الجرحى في إطلاق نار بمنطقة الكولا في…]]></title>
-            <link>https://t.me/aljazeeraBrk/250463</link>
-            <guid isPermaLink="false">2a595896b0c96c953a1f359a0eefaee55ad816b65983990dabcb45bdc46883a2</guid>
-            <pubDate>Sun, 20 Dec 2026 14:30:04 GMT</pubDate>
-            <description><![CDATA[مصدر أمني لبناني للجزيرة: قتيل وعدد من الجرحى في إطلاق نار بمنطقة الكولا في بيروت]]></description>
-            <content:encoded><![CDATA[مصدر أمني لبناني للجزيرة: قتيل وعدد من الجرحى في إطلاق نار بمنطقة الكولا في بيروت]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
