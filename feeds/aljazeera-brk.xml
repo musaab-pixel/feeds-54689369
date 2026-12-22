@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 22 Dec 2026 05:39:15 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 05:51:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[سلطات دنيبروبتروفسك الأوكرانية: مقتل شخص وإصابة آخر في هجمات روسية على بلدات في…]]></title>
+            <link>https://t.me/aljazeeraBrk/250720</link>
+            <guid isPermaLink="false">fd75afc6b4e2eb5c8c3c9c528c555d6b02466184a745e71d212fce1de83a72b1</guid>
+            <pubDate>Tue, 22 Dec 2026 05:47:02 GMT</pubDate>
+            <description><![CDATA[سلطات دنيبروبتروفسك الأوكرانية: مقتل شخص وإصابة آخر في هجمات روسية على بلدات في المقاطعة]]></description>
+            <content:encoded><![CDATA[سلطات دنيبروبتروفسك الأوكرانية: مقتل شخص وإصابة آخر في هجمات روسية على بلدات في المقاطعة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الإسعاف والطوارئ: 10 مصابين بنيران قوات الاحتلال خارج مناطق سيطرتها في مواصي…]]></title>
             <link>https://t.me/aljazeeraBrk/250719</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sun, 20 Dec 2026 14:43:03 GMT</pubDate>
             <description><![CDATA[الرئاسة اللبنانية: التمسك بمرجعية المؤسسات الدستورية والعسكرية ليس تنازلا عن السيادة ولا خدمة لمصلحة إسرائيل]]></description>
             <content:encoded><![CDATA[الرئاسة اللبنانية: التمسك بمرجعية المؤسسات الدستورية والعسكرية ليس تنازلا عن السيادة ولا خدمة لمصلحة إسرائيل]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الرئاسة اللبنانية: الحرص على تجنب الفتنة يقتضي الامتناع عن استخدام خطاب التخوين…]]></title>
-            <link>https://t.me/aljazeeraBrk/250469</link>
-            <guid isPermaLink="false">d115e44575cae0a262b6c09f948937b5618954f167575bddfe4436d3dfe1ff30</guid>
-            <pubDate>Sun, 20 Dec 2026 14:43:03 GMT</pubDate>
-            <description><![CDATA[الرئاسة اللبنانية: الحرص على تجنب الفتنة يقتضي الامتناع عن استخدام خطاب التخوين والتهديد]]></description>
-            <content:encoded><![CDATA[الرئاسة اللبنانية: الحرص على تجنب الفتنة يقتضي الامتناع عن استخدام خطاب التخوين والتهديد]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
