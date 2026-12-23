@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "e4bd3235d652c98493a265c2b2a395722afd8b8e675b11389976d602ac3ba0e7",
+            "content_html": "الرئيس الفنلندي: سلاح الجو اعترض جسما يشتبه بأنه مسيرة دخل مجالنا الجوي ويجري حاليا التحقيق في الحادث",
+            "url": "https://t.me/aljazeeraBrk/251027",
+            "title": "الرئيس الفنلندي: سلاح الجو اعترض جسما يشتبه بأنه مسيرة دخل مجالنا الجوي ويجري…",
+            "summary": "الرئيس الفنلندي: سلاح الجو اعترض جسما يشتبه بأنه مسيرة دخل مجالنا الجوي ويجري حاليا التحقيق في الحادث",
+            "date_modified": "2026-12-23T14:07:04.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "10e171df019fc2d2b61d0338b5b6b5c509cc0f1462376bb397ef76ec94869f9a",
             "content_html": "مكتب القائد العام للقوات المسلحة العراقية: تم اتخاذ الإجراءات اللازمة لتأمين منطقتي الاستهداف وتقييم الأضرار",
             "url": "https://t.me/aljazeeraBrk/251026",
@@ -240,6 +251,15 @@
             "author": {
                 "name": "مفتاح ميديا"
             }
+        },
+        {
+            "id": "12ce1957409e13f6b2920c335d1288498ef51f8de22ac962dfad7a4a0dfdf3dc",
+            "content_html": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN&nbsp;Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+            "title": "Iran: Repression intensifies a year after protest crackdown",
+            "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN&nbsp;Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+            "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image560x340cropped.jpg",
+            "date_modified": "2026-12-23T12:00:00.000Z"
         },
         {
             "id": "fbcf2db303493197039fa01234a5ccd754f2d86f20da1d10631313caef4a651d",
@@ -1593,28 +1613,6 @@
             "title": "ترمب: لم نناقش الضربات الإيرانية في الكويت لكن على إيران أن تحسن التصرف",
             "summary": "ترمب: لم نناقش الضربات الإيرانية في الكويت لكن على إيران أن تحسن التصرف",
             "date_modified": "2026-12-22T23:55:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "a5f971d37aacc60be780c45953a8bffaa1ecff7bdf44e62500cec887e50f44b6",
-            "content_html": "ترمب: نتنياهو وآيزنكوت يتبنيان موقفا حازما للغاية بشأن إيران ومنعها من امتلاك سلاح نووي",
-            "url": "https://t.me/aljazeeraBrk/250921",
-            "title": "ترمب: نتنياهو وآيزنكوت يتبنيان موقفا حازما للغاية بشأن إيران ومنعها من امتلاك…",
-            "summary": "ترمب: نتنياهو وآيزنكوت يتبنيان موقفا حازما للغاية بشأن إيران ومنعها من امتلاك سلاح نووي",
-            "date_modified": "2026-12-22T23:55:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "7570518b9baee259fb1f1eb39e2006c820f47231c683a9ac7e69f7ee98a7810d",
-            "content_html": "آيزنكوت: عقدنا اجتماعا جيدا للغاية وناقشنا العديد من القضايا",
-            "url": "https://t.me/aljazeeraBrk/250917",
-            "title": "آيزنكوت: عقدنا اجتماعا جيدا للغاية وناقشنا العديد من القضايا",
-            "summary": "آيزنكوت: عقدنا اجتماعا جيدا للغاية وناقشنا العديد من القضايا",
-            "date_modified": "2026-12-22T23:54:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
             }

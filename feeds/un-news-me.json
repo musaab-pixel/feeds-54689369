@@ -5,6 +5,15 @@
     "description": "RSS Factory feed \"UN News — Middle East\" (type: native)",
     "items": [
         {
+            "id": "12ce1957409e13f6b2920c335d1288498ef51f8de22ac962dfad7a4a0dfdf3dc",
+            "content_html": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN&nbsp;Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+            "title": "Iran: Repression intensifies a year after protest crackdown",
+            "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN&nbsp;Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+            "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image560x340cropped.jpg",
+            "date_modified": "2026-12-23T12:00:00.000Z"
+        },
+        {
             "id": "faf236ef1307f39fb2b1fbbead8d0a962bcde461a5e59d6a3d2a9d8243ac3935",
             "content_html": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
             "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
