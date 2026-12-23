@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 08:53:55 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 09:05:28 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مناصرو حزب_الله يغلقون طرقات في منطقة الطيونة ببيروت رفضا لإحالة…]]></title>
+            <link>https://t.me/aljazeeraBrk/250970</link>
+            <guid isPermaLink="false">a050896dd9cf67bea299570c26871a4b1c84bc65b9d39c8ae9483a89ef22042d</guid>
+            <pubDate>Wed, 23 Dec 2026 09:01:03 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مناصرو حزب_الله يغلقون طرقات في منطقة الطيونة ببيروت رفضا لإحالة ملف ضهر البيدر للمجلس العدلي]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مناصرو حزب_الله يغلقون طرقات في منطقة الطيونة ببيروت رفضا لإحالة ملف ضهر البيدر للمجلس العدلي]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[هيئة الطوارئ الأوكرانية: قتيلان و18 مصابا إثر هجوم روسي على منطقة سكنية في…]]></title>
             <link>https://t.me/aljazeeraBrk/250969</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 22 Dec 2026 07:49:02 GMT</pubDate>
             <description><![CDATA[الهلال الأحمر الفلسطيني: قوات الاحتلال تمنع طواقمنا من الوصول إلى المصاب الفلسطيني في مخيم بلاطة]]></description>
             <content:encoded><![CDATA[الهلال الأحمر الفلسطيني: قوات الاحتلال تمنع طواقمنا من الوصول إلى المصاب الفلسطيني في مخيم بلاطة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الهلال الأحمر الفلسطيني: إصابة فلسطيني إثر اعتداء قوات الاحتلال عليه بالضرب في…]]></title>
-            <link>https://t.me/aljazeeraBrk/250736</link>
-            <guid isPermaLink="false">cb3f9e0523549a282336d4e9e0a499257420a2b38d43f4dd433d1972ad15aa07</guid>
-            <pubDate>Tue, 22 Dec 2026 07:47:02 GMT</pubDate>
-            <description><![CDATA[الهلال الأحمر الفلسطيني: إصابة فلسطيني إثر اعتداء قوات الاحتلال عليه بالضرب في مخيم بلاطة شرق نابلس]]></description>
-            <content:encoded><![CDATA[الهلال الأحمر الفلسطيني: إصابة فلسطيني إثر اعتداء قوات الاحتلال عليه بالضرب في مخيم بلاطة شرق نابلس]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
