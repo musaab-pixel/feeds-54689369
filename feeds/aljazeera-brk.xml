@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 03:39:32 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 03:51:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيد ومصابون في غارة إسرائيلية استهدفت مخيم…]]></title>
+            <link>https://t.me/aljazeeraBrk/250943</link>
+            <guid isPermaLink="false">b173897261b0278777f9e35560a971ac2b20a18b0748920a0c76c12560eeddaa</guid>
+            <pubDate>Wed, 23 Dec 2026 03:44:02 GMT</pubDate>
+            <description><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيد ومصابون في غارة إسرائيلية استهدفت مخيم المغازي وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيد ومصابون في غارة إسرائيلية استهدفت مخيم المغازي وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيد ومصابون فى غارة إسرائيلية استهدفت مخيم…]]></title>
             <link>https://t.me/aljazeeraBrk/250942</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 22 Dec 2026 02:32:01 GMT</pubDate>
             <description><![CDATA[أكسيوس عن مسؤول أمريكي: القوات الأمريكية هي التي استهدفت بمسيرة ٣ من ضباط الحرس الثوري وقائد مليشيا عراقية]]></description>
             <content:encoded><![CDATA[أكسيوس عن مسؤول أمريكي: القوات الأمريكية هي التي استهدفت بمسيرة ٣ من ضباط الحرس الثوري وقائد مليشيا عراقية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[التحالف: اعتراض وتدمير مسيرتين أطلقتهما المليشيا الحوثية الإرهابية باتجاه منطقة…]]></title>
-            <link>https://t.me/aljazeeraBrk/250709</link>
-            <guid isPermaLink="false">d2471525e74222660f6ded9d39a560af7ac2f934249a9b61a13dd372cbdf92e8</guid>
-            <pubDate>Mon, 21 Dec 2026 22:41:02 GMT</pubDate>
-            <description><![CDATA[التحالف: اعتراض وتدمير مسيرتين أطلقتهما المليشيا الحوثية الإرهابية باتجاه منطقة الرياض فجر اليوم الثلاثاء]]></description>
-            <content:encoded><![CDATA[التحالف: اعتراض وتدمير مسيرتين أطلقتهما المليشيا الحوثية الإرهابية باتجاه منطقة الرياض فجر اليوم الثلاثاء]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
