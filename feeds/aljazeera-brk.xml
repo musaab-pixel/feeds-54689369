@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 09:05:28 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 09:17:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الإسعاف والطوارئ: مصابون في قصف من مسيرة إسرائيلية شمال خان يونس جنوبي قطاع غزة]]></title>
+            <link>https://t.me/aljazeeraBrk/250971</link>
+            <guid isPermaLink="false">b0002eedd6c84bb77755cd64867e3a0fc7800734bf62c8721cb6a56ddb3ada2e</guid>
+            <pubDate>Wed, 23 Dec 2026 09:10:02 GMT</pubDate>
+            <description><![CDATA[الإسعاف والطوارئ: مصابون في قصف من مسيرة إسرائيلية شمال خان يونس جنوبي قطاع غزة]]></description>
+            <content:encoded><![CDATA[الإسعاف والطوارئ: مصابون في قصف من مسيرة إسرائيلية شمال خان يونس جنوبي قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: مناصرو حزب_الله يغلقون طرقات في منطقة الطيونة ببيروت رفضا لإحالة…]]></title>
             <link>https://t.me/aljazeeraBrk/250970</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 22 Dec 2026 08:14:02 GMT</pubDate>
             <description><![CDATA[محافظة القدس: أحد الإخطارات ينص على وقف العمل فورا وعقد جلسة لبحث هدم المنشأة أو إعادتها إلى حالتها السابقة]]></description>
             <content:encoded><![CDATA[محافظة القدس: أحد الإخطارات ينص على وقف العمل فورا وعقد جلسة لبحث هدم المنشأة أو إعادتها إلى حالتها السابقة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الهلال الأحمر الفلسطيني: قوات الاحتلال تمنع طواقمنا من الوصول إلى المصاب…]]></title>
-            <link>https://t.me/aljazeeraBrk/250737</link>
-            <guid isPermaLink="false">7ba3f8dc75dad55a7897f87e2d5e218b0cc17bef29bccb2ca2b463aabda8ca29</guid>
-            <pubDate>Tue, 22 Dec 2026 07:49:02 GMT</pubDate>
-            <description><![CDATA[الهلال الأحمر الفلسطيني: قوات الاحتلال تمنع طواقمنا من الوصول إلى المصاب الفلسطيني في مخيم بلاطة]]></description>
-            <content:encoded><![CDATA[الهلال الأحمر الفلسطيني: قوات الاحتلال تمنع طواقمنا من الوصول إلى المصاب الفلسطيني في مخيم بلاطة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
