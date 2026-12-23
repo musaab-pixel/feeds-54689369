@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 10:03:24 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 10:14:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[إذاعة الجيش الإسرائيلي: سلاح الجو استهدف منشأة صاروخية كبيرة لحزب الله في…]]></title>
+            <link>https://t.me/aljazeeraBrk/250998</link>
+            <guid isPermaLink="false">42fc5d5166cffd3e34e73982fca186a93209d364285ddd5c2f054c28e7dc18d4</guid>
+            <pubDate>Wed, 23 Dec 2026 10:13:02 GMT</pubDate>
+            <description><![CDATA[إذاعة الجيش الإسرائيلي: سلاح الجو استهدف منشأة صاروخية كبيرة لحزب الله في البقاع اللبناني للمرة الثامنة]]></description>
+            <content:encoded><![CDATA[إذاعة الجيش الإسرائيلي: سلاح الجو استهدف منشأة صاروخية كبيرة لحزب الله في البقاع اللبناني للمرة الثامنة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[هيئة البث الإسرائيلية: سلاح الجو قصف منشأة لصنع وسائل قتالية تابعة لحزب الله…]]></title>
             <link>https://t.me/aljazeeraBrk/250997</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 22 Dec 2026 11:53:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: الاحتلال الإسرائيلي يدهم عددا من المنازل خلال توغل قواته في قرية الصمدانية جنوب غربي سوريا]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: الاحتلال الإسرائيلي يدهم عددا من المنازل خلال توغل قواته في قرية الصمدانية جنوب غربي سوريا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصادر في مستشفيات غزة: شهيدان و13 مصابا بنيران قوات الاحتلال في مناطق عدة…]]></title>
-            <link>https://t.me/aljazeeraBrk/250782</link>
-            <guid isPermaLink="false">d90c5152f216859ab8bdcca1bebfa011996fefbbd8cd234bec00bdd37b4c6f2d</guid>
-            <pubDate>Tue, 22 Dec 2026 11:49:02 GMT</pubDate>
-            <description><![CDATA[مصادر في مستشفيات غزة: شهيدان و13 مصابا بنيران قوات الاحتلال في مناطق عدة بالقطاع منذ فجر اليوم]]></description>
-            <content:encoded><![CDATA[مصادر في مستشفيات غزة: شهيدان و13 مصابا بنيران قوات الاحتلال في مناطق عدة بالقطاع منذ فجر اليوم]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
