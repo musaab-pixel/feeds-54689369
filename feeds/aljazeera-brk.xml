@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 06:56:53 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 07:08:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجزيرة تواكب انطلاق أول رحلة تجارية من مطار رينيه معوض في القليعات شمالي لبنان]]></title>
+            <link>https://t.me/aljazeeraBrk/250959</link>
+            <guid isPermaLink="false">29cb30dcaf1d38f66fe9f01a64e3a9da755edacd7e0ea2c97bdc35932547fd6b</guid>
+            <pubDate>Wed, 23 Dec 2026 06:58:02 GMT</pubDate>
+            <description><![CDATA[الجزيرة تواكب انطلاق أول رحلة تجارية من مطار رينيه معوض في القليعات شمالي لبنان]]></description>
+            <content:encoded><![CDATA[الجزيرة تواكب انطلاق أول رحلة تجارية من مطار رينيه معوض في القليعات شمالي لبنان]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: مطار رينيه معوض في القليعات شمالي لبنان يشهد بعد قليل مغادرة أول…]]></title>
             <link>https://t.me/aljazeeraBrk/250958</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 22 Dec 2026 06:50:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: قوات الاحتلال تواصل إغلاق مداخل مخيم بلاطة شرق نابلس منذ منتصف الليل وتعتقل عددا من الفلسطينيين]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: قوات الاحتلال تواصل إغلاق مداخل مخيم بلاطة شرق نابلس منذ منتصف الليل وتعتقل عددا من الفلسطينيين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[هيئة بحرية بريطانية: بلاغ عن تعرض ناقلة لهجوم بمقذوفين على بعد 32 ميلا بحريا…]]></title>
-            <link>https://t.me/aljazeeraBrk/250725</link>
-            <guid isPermaLink="false">5e1e9097da0113beff6ccf276d6bb226883183dafd6ff01305a0787d528999fd</guid>
-            <pubDate>Tue, 22 Dec 2026 06:22:01 GMT</pubDate>
-            <description><![CDATA[هيئة بحرية بريطانية: بلاغ عن تعرض ناقلة لهجوم بمقذوفين على بعد 32 ميلا بحريا جنوب شرقي الفاو بالعراق]]></description>
-            <content:encoded><![CDATA[هيئة بحرية بريطانية: بلاغ عن تعرض ناقلة لهجوم بمقذوفين على بعد 32 ميلا بحريا جنوب شرقي الفاو بالعراق]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
