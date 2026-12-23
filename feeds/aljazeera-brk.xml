@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 10:14:57 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 10:26:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: الجيش اللبناني يفتح طرقات أغلقها مناصرو حزب الله في بيروت]]></title>
+            <link>https://t.me/aljazeeraBrk/250999</link>
+            <guid isPermaLink="false">4b6fc7c65a6487bf01f261e174fd2961c449d70d948f210b24b5327cda604723</guid>
+            <pubDate>Wed, 23 Dec 2026 10:24:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: الجيش اللبناني يفتح طرقات أغلقها مناصرو حزب الله في بيروت]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: الجيش اللبناني يفتح طرقات أغلقها مناصرو حزب الله في بيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[إذاعة الجيش الإسرائيلي: سلاح الجو استهدف منشأة صاروخية كبيرة لحزب الله في…]]></title>
             <link>https://t.me/aljazeeraBrk/250998</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 22 Dec 2026 11:59:02 GMT</pubDate>
             <description><![CDATA[مصدر أمني عراقي للجزيرة: ناقلة النفط المستهدفة في الموانئ العراقية تعرضت لهجوم بمسيرتين]]></description>
             <content:encoded><![CDATA[مصدر أمني عراقي للجزيرة: ناقلة النفط المستهدفة في الموانئ العراقية تعرضت لهجوم بمسيرتين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: الاحتلال الإسرائيلي يدهم عددا من المنازل خلال توغل قواته في قرية…]]></title>
-            <link>https://t.me/aljazeeraBrk/250783</link>
-            <guid isPermaLink="false">50cd3657898c50373869519e4b6b09e61e419b0ba0e61d6f5a6d750684d62f46</guid>
-            <pubDate>Tue, 22 Dec 2026 11:53:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: الاحتلال الإسرائيلي يدهم عددا من المنازل خلال توغل قواته في قرية الصمدانية جنوب غربي سوريا]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: الاحتلال الإسرائيلي يدهم عددا من المنازل خلال توغل قواته في قرية الصمدانية جنوب غربي سوريا]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
