@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 14:23:57 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 14:35:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تحتجز 5 أشخاص في قرية رويحينة بريف…]]></title>
+            <link>https://t.me/aljazeeraBrk/251031</link>
+            <guid isPermaLink="false">7011ed8000b41d516ee8d7cabdfea9367ee79b43bfe63fdc5c15de40817586b9</guid>
+            <pubDate>Wed, 23 Dec 2026 14:26:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تحتجز 5 أشخاص في قرية رويحينة بريف القنيطرة]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: قوات الاحتلال الإسرائيلي تحتجز 5 أشخاص في قرية رويحينة بريف القنيطرة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الجيش الإيراني: حريق في سفينة مخالفة تحمل الغاز إثر اصطدامها بلغم بحري أقصى…]]></title>
             <link>https://t.me/aljazeeraBrk/251030</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 22 Dec 2026 14:59:02 GMT</pubDate>
             <description><![CDATA[ماكرون: ينبغي أن يكون هناك ضمان للأمن في جنوب لبنان فلا يمكن أن يذهب الجيش إلى هناك للعمل وحده لذلك يجب دعمه]]></description>
             <content:encoded><![CDATA[ماكرون: ينبغي أن يكون هناك ضمان للأمن في جنوب لبنان فلا يمكن أن يذهب الجيش إلى هناك للعمل وحده لذلك يجب دعمه]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[ماكرون: فرنسا تحاول أن تكون هناك فعالية في عمل اليونيفيل]]></title>
-            <link>https://t.me/aljazeeraBrk/250815</link>
-            <guid isPermaLink="false">de0760bb0ac88746640e7d1186dac84e39602360fa6d557a554393277e79b32a</guid>
-            <pubDate>Tue, 22 Dec 2026 14:56:03 GMT</pubDate>
-            <description><![CDATA[ماكرون: فرنسا تحاول أن تكون هناك فعالية في عمل اليونيفيل]]></description>
-            <content:encoded><![CDATA[ماكرون: فرنسا تحاول أن تكون هناك فعالية في عمل اليونيفيل]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
