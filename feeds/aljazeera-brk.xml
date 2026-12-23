@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 03:28:01 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 03:39:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيد ومصابون فى غارة إسرائيلية استهدفت مخيم…]]></title>
+            <link>https://t.me/aljazeeraBrk/250942</link>
+            <guid isPermaLink="false">576760a89315c2fc0928a6ba313accad423b4c3009105f49573fa4363e2aa6ee</guid>
+            <pubDate>Wed, 23 Dec 2026 03:30:02 GMT</pubDate>
+            <description><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيد ومصابون فى غارة إسرائيلية استهدفت مخيم المغازي وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مصدر طبي بمستشفى شهداء الأقصى: شهيد ومصابون فى غارة إسرائيلية استهدفت مخيم المغازي وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصادر مستشفى العودة: شهيد ومصابون في غارة من مسيرة إسرائيلية استهدفت مخيم…]]></title>
             <link>https://t.me/aljazeeraBrk/250941</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 21 Dec 2026 22:41:02 GMT</pubDate>
             <description><![CDATA[التحالف: اعتراض وتدمير مسيرتين أطلقتهما المليشيا الحوثية الإرهابية باتجاه منطقة الرياض فجر اليوم الثلاثاء]]></description>
             <content:encoded><![CDATA[التحالف: اعتراض وتدمير مسيرتين أطلقتهما المليشيا الحوثية الإرهابية باتجاه منطقة الرياض فجر اليوم الثلاثاء]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[التحالف: اعتراض وتدمير صاروخ باليستي أطلقته المليشيا الحوثية الإرهابية باتجاه…]]></title>
-            <link>https://t.me/aljazeeraBrk/250708</link>
-            <guid isPermaLink="false">663533ccd0efa24bbc62a475545ef425d7dc3778fa78375d00a638868d72ee0c</guid>
-            <pubDate>Mon, 21 Dec 2026 22:37:02 GMT</pubDate>
-            <description><![CDATA[التحالف: اعتراض وتدمير صاروخ باليستي أطلقته المليشيا الحوثية الإرهابية باتجاه شرق المملكة فجر اليوم الثلاثاء]]></description>
-            <content:encoded><![CDATA[التحالف: اعتراض وتدمير صاروخ باليستي أطلقته المليشيا الحوثية الإرهابية باتجاه شرق المملكة فجر اليوم الثلاثاء]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
