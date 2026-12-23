@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 18:17:56 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 18:29:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[رويترز عن مصادر بقطاعي النفط والموانئ بالعراق: تصدير النفط عبر موانئ الجنوب…]]></title>
+            <link>https://t.me/aljazeeraBrk/251082</link>
+            <guid isPermaLink="false">1e86a89bcd507b5ca84b5385425ca48c3d399abfa2b6e14d4d493adb36793001</guid>
+            <pubDate>Wed, 23 Dec 2026 18:26:02 GMT</pubDate>
+            <description><![CDATA[رويترز عن مصادر بقطاعي النفط والموانئ بالعراق: تصدير النفط عبر موانئ الجنوب مستمر رغم الهجمات على الناقلات]]></description>
+            <content:encoded><![CDATA[رويترز عن مصادر بقطاعي النفط والموانئ بالعراق: تصدير النفط عبر موانئ الجنوب مستمر رغم الهجمات على الناقلات]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[آيزنكوت للقناة 12 الإسرائيلية: سنحيد السلاح غير التقليدي وإذا أقدم أحد على…]]></title>
             <link>https://t.me/aljazeeraBrk/251081</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Tue, 22 Dec 2026 22:50:02 GMT</pubDate>
             <description><![CDATA[هيئة البث الإسرائيلية: بدء اجتماع مصغر بين وفود أمريكية وإسرائيلية بمشاركة ترمب وآيزنكوت]]></description>
             <content:encoded><![CDATA[هيئة البث الإسرائيلية: بدء اجتماع مصغر بين وفود أمريكية وإسرائيلية بمشاركة ترمب وآيزنكوت]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: الجيش الإسرائيلي ينسف مباني سكنية داخل مناطق سيطرته شرقي مدينة…]]></title>
-            <link>https://t.me/aljazeeraBrk/250882</link>
-            <guid isPermaLink="false">b9de8952d1a1ab1318c4da5825b0996fbe73efd24f60ac3a3bcbcac0e28d9a12</guid>
-            <pubDate>Tue, 22 Dec 2026 22:49:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: الجيش الإسرائيلي ينسف مباني سكنية داخل مناطق سيطرته شرقي مدينة غزة]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: الجيش الإسرائيلي ينسف مباني سكنية داخل مناطق سيطرته شرقي مدينة غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
