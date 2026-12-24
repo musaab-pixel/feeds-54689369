@@ -5,6 +5,18 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "2c35a0ea88c6ca3c497704de9667f8a2a079b8e3936ed511ab5650c07077ed2f",
+            "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">مشاهد افتراضية لمشروع \"بوابة دمشق\" من جهة باب شرقي<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
+            "url": "https://t.me/HalabTodayTV/144374",
+            "title": "مشاهد افتراضية لمشروع \"بوابة دمشق\" من جهة باب شرقي لمتابعة أحدث الأخبار…",
+            "summary": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">مشاهد افتراضية لمشروع \"بوابة دمشق\" من جهة باب شرقي<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
+            "image": "https://cdn4.telesco.pe/file/B6t3LONEIPnFSZ2Tyg9hwlaokAc1hWd2kvHk_zmyDXhMk2ZBaLv9oEHjARy5TrlE7UAa10KYBt2XE8UYQ49AtIla2cWK7Lyj1w4OfdN0MAji6O0FI2XRcL4nr-oIMdo3k7GkK4stqqXJ2w5fh3nSNOkKRZFVsuVoVDYeincZ7RXoeuUFJ9gDk4cZRby2iEeWyjPWrDsJ-lQhdr9fGZJMCqM79gyi0RqMeveH4ViVnG7bBtCb9mmLlVUV6uibeT0du53wSpdsDX6isExYr3R8YflpeExrlc41paPuMKJnWJAKyHj6zW6gnROgJIzLHgErksEulSiHSB9HiQHahqnfVQ.jpg",
+            "date_modified": "2026-12-24T21:44:55.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
             "id": "5f6571e57819fa8155eb1eb6ebb8f0753a5a9287504ae929a0b58d06a464029d",
             "content_html": "الإعلام الأمني العراقي: ما يتم تداوله عن استهداف الجرف لا يعدو كونه مقاطع فيديو مجهولة المصدر وغير صحيحة",
             "url": "https://t.me/aljazeeraBrk/251262",
@@ -1611,17 +1623,6 @@
             "title": "مدير الإغاثة الطبية في غزة للجزيرة: مستشفى الرنتيسي يعمل الآن بمولد الطوارئ…",
             "summary": "مدير الإغاثة الطبية في غزة للجزيرة: مستشفى الرنتيسي يعمل الآن بمولد الطوارئ وطاقته بسيطة وستحدث كارثة إن توقف",
             "date_modified": "2026-12-24T08:15:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "0a5989181e93ab2720742b972e5a8885cd815970ef7790a40f4329a409189818",
-            "content_html": "سلطات إقليم خيبر في باكستان: ارتفاع عدد الضحايا إلى 14 قتيلا و32 مصابا في تفجير استهدف مشاركين في صلاة جنازة",
-            "url": "https://t.me/aljazeeraBrk/251158",
-            "title": "سلطات إقليم خيبر في باكستان: ارتفاع عدد الضحايا إلى 14 قتيلا و32 مصابا في تفجير…",
-            "summary": "سلطات إقليم خيبر في باكستان: ارتفاع عدد الضحايا إلى 14 قتيلا و32 مصابا في تفجير استهدف مشاركين في صلاة جنازة",
-            "date_modified": "2026-12-24T08:13:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
             }
