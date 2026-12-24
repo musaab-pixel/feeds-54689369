@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 08:27:51 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 08:39:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[بحرية الحرس الثوري الإيراني: انفجار 3 ناقلات نفط مخالفة إثر اصطدامها بألغام…]]></title>
+            <link>https://t.me/aljazeeraBrk/251163</link>
+            <guid isPermaLink="false">94957b5eeb1d768cbef85569dade882f9d31d52e8f5dc6622c4aec2dde692375</guid>
+            <pubDate>Thu, 24 Dec 2026 08:32:02 GMT</pubDate>
+            <description><![CDATA[بحرية الحرس الثوري الإيراني: انفجار 3 ناقلات نفط مخالفة إثر اصطدامها بألغام بحرية شرق وغرب مضيق هرمز]]></description>
+            <content:encoded><![CDATA[بحرية الحرس الثوري الإيراني: انفجار 3 ناقلات نفط مخالفة إثر اصطدامها بألغام بحرية شرق وغرب مضيق هرمز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مدير الإغاثة الطبية في غزة للجزيرة: الخدمة الصحية في غزة تحتاج لمقومات لتقديمها…]]></title>
             <link>https://t.me/aljazeeraBrk/251162</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 07:46:02 GMT</pubDate>
             <description><![CDATA[الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية شمال خصب وشرق مسندم]]></description>
             <content:encoded><![CDATA[الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية شمال خصب وشرق مسندم]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصادر في مستشفيات غزة: 3 شهداء بنيران قوات الاحتلال الإسرائيلي في القطاع منذ…]]></title>
-            <link>https://t.me/aljazeeraBrk/250963</link>
-            <guid isPermaLink="false">ce22838e875f819b65ad94cb8caea2af0452339e3da12d5b01bf48891fa4de71</guid>
-            <pubDate>Wed, 23 Dec 2026 07:45:02 GMT</pubDate>
-            <description><![CDATA[مصادر في مستشفيات غزة: 3 شهداء بنيران قوات الاحتلال الإسرائيلي في القطاع منذ فجر اليوم]]></description>
-            <content:encoded><![CDATA[مصادر في مستشفيات غزة: 3 شهداء بنيران قوات الاحتلال الإسرائيلي في القطاع منذ فجر اليوم]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
