@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 01:27:36 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 01:51:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[التحالف: تدمير صاروخ باليستي أطلقته المليشيا الحوثية الإرهابية باتجاه شرق…]]></title>
+            <link>https://t.me/aljazeeraBrk/251130</link>
+            <guid isPermaLink="false">26ca816481ffd9eed7292fc8d66e78d9c1f52fbb10bda678bc500ba472b6d102</guid>
+            <pubDate>Thu, 24 Dec 2026 01:50:01 GMT</pubDate>
+            <description><![CDATA[التحالف: تدمير صاروخ باليستي أطلقته المليشيا الحوثية الإرهابية باتجاه شرق المملكة وسقوط شظايا دون إصابات]]></description>
+            <content:encoded><![CDATA[التحالف: تدمير صاروخ باليستي أطلقته المليشيا الحوثية الإرهابية باتجاه شرق المملكة وسقوط شظايا دون إصابات]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارة تستهدف منطقة قاع القيضي…]]></title>
             <link>https://t.me/aljazeeraBrk/251129</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 01:22:03 GMT</pubDate>
             <description><![CDATA[السفير الأمريكي لدى إسرائيل: في اجتماع ترمب وآيزنكوت توطدت العلاقات وظهرت آفاق لاستمرار الشراكة بين الطرفين]]></description>
             <content:encoded><![CDATA[السفير الأمريكي لدى إسرائيل: في اجتماع ترمب وآيزنكوت توطدت العلاقات وظهرت آفاق لاستمرار الشراكة بين الطرفين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[ترمب لبوليتيكو: لا يوجد وضع طارئ ووشيك يستدعي تدخلا عسكريا في كوبا]]></title>
-            <link>https://t.me/aljazeeraBrk/250930</link>
-            <guid isPermaLink="false">1432db4e6e656cd15ae6acf85e2505362ce1180287e11860e9531888fc893035</guid>
-            <pubDate>Wed, 23 Dec 2026 01:22:03 GMT</pubDate>
-            <description><![CDATA[ترمب لبوليتيكو: لا يوجد وضع طارئ ووشيك يستدعي تدخلا عسكريا في كوبا]]></description>
-            <content:encoded><![CDATA[ترمب لبوليتيكو: لا يوجد وضع طارئ ووشيك يستدعي تدخلا عسكريا في كوبا]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
