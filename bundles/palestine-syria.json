@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "78a27c4902abbc3254c5b250e48be11dfbf9a5c98a191952d30d0a4610b7eac3",
+            "content_html": "مجمع ناصر الطبي: مصابون في قصف إسرائيلي على مواصي مدينة خان يونس جنوبي قطاع غزة",
+            "url": "https://t.me/aljazeeraBrk/251137",
+            "title": "مجمع ناصر الطبي: مصابون في قصف إسرائيلي على مواصي مدينة خان يونس جنوبي قطاع غزة",
+            "summary": "مجمع ناصر الطبي: مصابون في قصف إسرائيلي على مواصي مدينة خان يونس جنوبي قطاع غزة",
+            "date_modified": "2026-12-24T04:25:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "61d45de88c4b86c5d615f9e45f667437f8595ae5875d46a782fb8f2651856a93",
             "content_html": "وول ستريت جورنال عن مصادر: الخيارات المطروحة تشمل قتل أو اعتقال مسؤولين كبار في الحكومة الكوبية",
             "url": "https://t.me/aljazeeraBrk/251136",
@@ -1629,18 +1640,6 @@
             "date_modified": "2026-12-23T12:09:03.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "17a761b063441a5a889bb76dc78be2d55bbeeaa84f4d8154a52e398979639161",
-            "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">وزير الخارجية أسعد الشيباني يشارك في أعمال الدورة السابعة لمنتدى التعاون العربي الروسي على المستوى الوزاري التي تستضيفها العاصمة الروسية موسكو<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
-            "url": "https://t.me/HalabTodayTV/144285",
-            "title": "وزير الخارجية أسعد الشيباني يشارك في أعمال الدورة السابعة لمنتدى التعاون العربي…",
-            "summary": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">وزير الخارجية أسعد الشيباني يشارك في أعمال الدورة السابعة لمنتدى التعاون العربي الروسي على المستوى الوزاري التي تستضيفها العاصمة الروسية موسكو<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
-            "image": "https://cdn4.telesco.pe/file/E3pb3n9dyO5OO2TiznBbACob4l6yfeFrRKhOyFlYWG1Ai4yp4kFtugn9qF86M5Cy_3Swm-bO8P_63IuCGoB1byY1ULlCmCLTOfutoWWWh5kambXanuLHNkwPRVJ2XxZ5wKnv1EVGva1Y2NbfweL_xvV3_a0sx7c-cwZljFebDLu6X1LzEWUw_ByDoTceuS3wXuYbeHK0WczF5AenZk-xLV3auPUVKYb564wTWgh7X_6dAvIw-pETMViBD7jTUfIOQDF4hDf_018uHbmQvRCpdfDGJzjFDYXAx-UfNxo09Hqun5SrXPcoheJyUzc1ZOE3OxNxEyE8pdmVWg4ziH7LSA.jpg",
-            "date_modified": "2026-12-23T12:06:03.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
             }
         }
     ]
