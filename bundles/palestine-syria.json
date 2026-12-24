@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "f61217157efd1133eeb67a9d080f8da0671455ed658cf47a3c3e1fdd4724636c",
+            "content_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9B91.png')\"><b>🛑</b></i> </b><a href=\"https://t.me/?q=%23%D8%B9%D8%A7%D8%AC%D9%84\"><b>#عاجل</b></a><b> | الإخبارية: </b>قوات الاحتلال الإسرائيلي تختطف راعي أغنام خلال توغلها في بلدة الحميدية بريف القنيطرة الشمالي<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "url": "https://t.me/HalabTodayTV/144311",
+            "title": "🛑 #عاجل | الإخبارية: قوات الاحتلال الإسرائيلي تختطف راعي أغنام خلال توغلها في…",
+            "summary": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9B91.png')\"><b>🛑</b></i> </b><a href=\"https://t.me/?q=%23%D8%B9%D8%A7%D8%AC%D9%84\"><b>#عاجل</b></a><b> | الإخبارية: </b>قوات الاحتلال الإسرائيلي تختطف راعي أغنام خلال توغلها في بلدة الحميدية بريف القنيطرة الشمالي<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "date_modified": "2026-12-24T08:44:54.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
             "id": "94957b5eeb1d768cbef85569dade882f9d31d52e8f5dc6622c4aec2dde692375",
             "content_html": "بحرية الحرس الثوري الإيراني: انفجار 3 ناقلات نفط مخالفة إثر اصطدامها بألغام بحرية شرق وغرب مضيق هرمز",
             "url": "https://t.me/aljazeeraBrk/251163",
@@ -1630,17 +1641,6 @@
             "title": "الخارجية اللبنانية: أعمال الشغب التي يقوم بها حزب_الله لن تثني الحكومة عن المضي…",
             "summary": "الخارجية اللبنانية: أعمال الشغب التي يقوم بها حزب_الله لن تثني الحكومة عن المضي في تنفيذ قراراتها",
             "date_modified": "2026-12-23T15:23:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "19a7d726f3fbad364cda463fa548ccd6200c14c1d7e1fb92766e44ebb58480af",
-            "content_html": "الإسعاف والطوارئ بغزة: مصابون في قصف من مسيرة إسرائيلية على مواصي مدينة رفح جنوبي قطاع غزة",
-            "url": "https://t.me/aljazeeraBrk/251037",
-            "title": "الإسعاف والطوارئ بغزة: مصابون في قصف من مسيرة إسرائيلية على مواصي مدينة رفح…",
-            "summary": "الإسعاف والطوارئ بغزة: مصابون في قصف من مسيرة إسرائيلية على مواصي مدينة رفح جنوبي قطاع غزة",
-            "date_modified": "2026-12-23T15:15:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
             }
