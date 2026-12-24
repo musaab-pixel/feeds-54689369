@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 09:49:45 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 10:01:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مسؤول في إقليم خيبر شمال غربي باكستان: ارتفاع عدد القتلى إلى 27 في تفجير استهدف…]]></title>
+            <link>https://t.me/aljazeeraBrk/251176</link>
+            <guid isPermaLink="false">e85ac4a900e73d4e0663d348715cce53fb73dacdd6eee08195eeca1540873a8d</guid>
+            <pubDate>Thu, 24 Dec 2026 10:00:02 GMT</pubDate>
+            <description><![CDATA[مسؤول في إقليم خيبر شمال غربي باكستان: ارتفاع عدد القتلى إلى 27 في تفجير استهدف مشاركين في صلاة جنازة]]></description>
+            <content:encoded><![CDATA[مسؤول في إقليم خيبر شمال غربي باكستان: ارتفاع عدد القتلى إلى 27 في تفجير استهدف مشاركين في صلاة جنازة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مسؤول بإقليم خيبر في باكستان: ارتفاع عدد الضحايا إلى 18 قتيلا و52 مصابا في…]]></title>
             <link>https://t.me/aljazeeraBrk/251175</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 09:24:02 GMT</pubDate>
             <description><![CDATA[النائب عن حزب_الله حسن عز الدين للجزيرة: المشكلة القائمة تنتهي بتراجع السلطة عن القرارات التي اتخذتها]]></description>
             <content:encoded><![CDATA[النائب عن حزب_الله حسن عز الدين للجزيرة: المشكلة القائمة تنتهي بتراجع السلطة عن القرارات التي اتخذتها]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: غارة إسرائيلية على مرتفعات النبي شيت في البقاع شرقي لبنان]]></title>
-            <link>https://t.me/aljazeeraBrk/250976</link>
-            <guid isPermaLink="false">48301c9b5720b3e31f4b769ab366a1edae7660dead9135f027fc7aaa0403725d</guid>
-            <pubDate>Wed, 23 Dec 2026 09:22:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: غارة إسرائيلية على مرتفعات النبي شيت في البقاع شرقي لبنان]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: غارة إسرائيلية على مرتفعات النبي شيت في البقاع شرقي لبنان]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
