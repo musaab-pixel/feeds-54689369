@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 08:39:30 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 09:14:28 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: توقف مولدي كهرباء مستشفى الرنتيسي يهدد…]]></title>
+            <link>https://t.me/aljazeeraBrk/251164</link>
+            <guid isPermaLink="false">6a6134fad3bf289f10b537c25e8d4c83f13c46b11bf7d32ceb14fc9ab1adc31f</guid>
+            <pubDate>Thu, 24 Dec 2026 09:13:02 GMT</pubDate>
+            <description><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: توقف مولدي كهرباء مستشفى الرنتيسي يهدد حياة عشرات الأطفال المرضى]]></description>
+            <content:encoded><![CDATA[المتحدث باسم وزارة الصحة بغزة للجزيرة: توقف مولدي كهرباء مستشفى الرنتيسي يهدد حياة عشرات الأطفال المرضى]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[بحرية الحرس الثوري الإيراني: انفجار 3 ناقلات نفط مخالفة إثر اصطدامها بألغام…]]></title>
             <link>https://t.me/aljazeeraBrk/251163</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 08:25:02 GMT</pubDate>
             <description><![CDATA[رئيس الوزراء اللبناني: إغلاق طرق بيروت لن يعيد إلينا شبرا محتلا بل يزرع بذور الفتنة]]></description>
             <content:encoded><![CDATA[رئيس الوزراء اللبناني: إغلاق طرق بيروت لن يعيد إلينا شبرا محتلا بل يزرع بذور الفتنة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية…]]></title>
-            <link>https://t.me/aljazeeraBrk/250964</link>
-            <guid isPermaLink="false">f3f2fdf467b0e5a4aab3d6ca0e5e54f5f50df55634c90fe84b3d10e79da14dc3</guid>
-            <pubDate>Wed, 23 Dec 2026 07:46:02 GMT</pubDate>
-            <description><![CDATA[الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية شمال خصب وشرق مسندم]]></description>
-            <content:encoded><![CDATA[الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية شمال خصب وشرق مسندم]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
