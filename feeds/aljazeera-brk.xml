@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 18:58:40 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 19:45:45 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الإعلام الأمني العراقي: انفجار عربتين ضمن قاطع اللواء 72 بالحشد الشعبي في الجرف…]]></title>
+            <link>https://t.me/aljazeeraBrk/251244</link>
+            <guid isPermaLink="false">0bcf5d311c7d56066969960d603580783365dab47e7cfa89d29df9e519b94751</guid>
+            <pubDate>Thu, 24 Dec 2026 19:33:02 GMT</pubDate>
+            <description><![CDATA[الإعلام الأمني العراقي: انفجار عربتين ضمن قاطع اللواء 72 بالحشد الشعبي في الجرف شمال بابل والأسباب مجهولة]]></description>
+            <content:encoded><![CDATA[الإعلام الأمني العراقي: انفجار عربتين ضمن قاطع اللواء 72 بالحشد الشعبي في الجرف شمال بابل والأسباب مجهولة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[رويترز عن مصادر أمنية: مقتل 5 في هجوم استهدف مركبتين تابعتين لكتائب حزب_الله في…]]></title>
             <link>https://t.me/aljazeeraBrk/251243</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 15:37:02 GMT</pubDate>
             <description><![CDATA[حماس: الاحتلال يفاقم الكارثة الإنسانية بغزة بمواصلة الحصار ومنع إدخال مواد الإيواء واستهداف خيام النازحين]]></description>
             <content:encoded><![CDATA[حماس: الاحتلال يفاقم الكارثة الإنسانية بغزة بمواصلة الحصار ومنع إدخال مواد الإيواء واستهداف خيام النازحين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مجلس الأمن: ندعو أطراف النزاع في الصومال لتسهيل وصول المساعدات لجميع المحتاجين…]]></title>
-            <link>https://t.me/aljazeeraBrk/251044</link>
-            <guid isPermaLink="false">b49fa10e80c5bf581a9b25715af140ca02af24572877d307878da990d877a628</guid>
-            <pubDate>Wed, 23 Dec 2026 15:35:02 GMT</pubDate>
-            <description><![CDATA[مجلس الأمن: ندعو أطراف النزاع في الصومال لتسهيل وصول المساعدات لجميع المحتاجين وحماية المدنيين وعاملي الإغاثة]]></description>
-            <content:encoded><![CDATA[مجلس الأمن: ندعو أطراف النزاع في الصومال لتسهيل وصول المساعدات لجميع المحتاجين وحماية المدنيين وعاملي الإغاثة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
