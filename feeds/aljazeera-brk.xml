@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 02:25:54 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 03:00:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر طبي بمستشفى ناصر: استشهاد فلسطيني وزوجته وإصابة أطفالهما في قصف منزل بمخيم…]]></title>
+            <link>https://t.me/aljazeeraBrk/251134</link>
+            <guid isPermaLink="false">ce4b356855e2612ba301f3bb8031477e6a03235e5e74da5fe507853acc38d831</guid>
+            <pubDate>Thu, 24 Dec 2026 02:56:02 GMT</pubDate>
+            <description><![CDATA[مصدر طبي بمستشفى ناصر: استشهاد فلسطيني وزوجته وإصابة أطفالهما في قصف منزل بمخيم خان يونس جنوب قطاع غزة]]></description>
+            <content:encoded><![CDATA[مصدر طبي بمستشفى ناصر: استشهاد فلسطيني وزوجته وإصابة أطفالهما في قصف منزل بمخيم خان يونس جنوب قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وول ستريت جورنال عن مسؤولين أمريكيين: لدى إدارة ترمب شكوك عميقة حول إمكانية…]]></title>
             <link>https://t.me/aljazeeraBrk/251133</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 01:36:02 GMT</pubDate>
             <description><![CDATA[مجلس السلام بشأن غزة: سكان غزة عانوا بما فيه الكفاية وهم يستحقون مستقبلا يسوده السلام]]></description>
             <content:encoded><![CDATA[مجلس السلام بشأن غزة: سكان غزة عانوا بما فيه الكفاية وهم يستحقون مستقبلا يسوده السلام]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مجلس السلام بشأن غزة: على حماس نزع سلاحها بشكل كامل والرئيس ترمب أوضح ذلك خلال…]]></title>
-            <link>https://t.me/aljazeeraBrk/250934</link>
-            <guid isPermaLink="false">e9ef394f4f90a5389cf5c41c5d66ba672993c8c399f175bafaa786ec50fb12bf</guid>
-            <pubDate>Wed, 23 Dec 2026 01:35:02 GMT</pubDate>
-            <description><![CDATA[مجلس السلام بشأن غزة: على حماس نزع سلاحها بشكل كامل والرئيس ترمب أوضح ذلك خلال لقائه آيزنكوت]]></description>
-            <content:encoded><![CDATA[مجلس السلام بشأن غزة: على حماس نزع سلاحها بشكل كامل والرئيس ترمب أوضح ذلك خلال لقائه آيزنكوت]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
