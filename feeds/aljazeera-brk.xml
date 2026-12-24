@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 18:00:05 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 18:23:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: قصف إسرائيلي يستهدف بناية سكنية بعد إخلائها في حي الدرج بمدينة…]]></title>
+            <link>https://t.me/aljazeeraBrk/251237</link>
+            <guid isPermaLink="false">02a741e3429c7c7c5e60bca7db1526e5f17f6f9d77d695b436bfcf2588e14ed1</guid>
+            <pubDate>Thu, 24 Dec 2026 18:17:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: قصف إسرائيلي يستهدف بناية سكنية بعد إخلائها في حي الدرج بمدينة غزة]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: قصف إسرائيلي يستهدف بناية سكنية بعد إخلائها في حي الدرج بمدينة غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[بحرية الجيش الإيراني: انفجار ناقلة نفط شرقي مضيق هرمز]]></title>
             <link>https://t.me/aljazeeraBrk/251236</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 15:15:02 GMT</pubDate>
             <description><![CDATA[الإسعاف والطوارئ بغزة: مصابون في قصف من مسيرة إسرائيلية على مواصي مدينة رفح جنوبي قطاع غزة]]></description>
             <content:encoded><![CDATA[الإسعاف والطوارئ بغزة: مصابون في قصف من مسيرة إسرائيلية على مواصي مدينة رفح جنوبي قطاع غزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[تاس عن وزارة الدفاع الروسية: استهدفنا جسرين في العاصمة الأوكرانية كييف]]></title>
-            <link>https://t.me/aljazeeraBrk/251038</link>
-            <guid isPermaLink="false">34b462abe76e7a4463ec201ee4f33352de88c23540a0c875172ae3d2ef9523f5</guid>
-            <pubDate>Wed, 23 Dec 2026 15:15:02 GMT</pubDate>
-            <description><![CDATA[تاس عن وزارة الدفاع الروسية: استهدفنا جسرين في العاصمة الأوكرانية كييف]]></description>
-            <content:encoded><![CDATA[تاس عن وزارة الدفاع الروسية: استهدفنا جسرين في العاصمة الأوكرانية كييف]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
