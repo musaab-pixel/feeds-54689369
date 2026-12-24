@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 11:34:48 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 11:46:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مستشفى شهداء الأقصى: مصابون في غارة من مسيرة إسرائيلية على مدينة دير البلح وسط…]]></title>
+            <link>https://t.me/aljazeeraBrk/251187</link>
+            <guid isPermaLink="false">49d12d34c6df436340f60feb83cce47580912e5b3cd9a0f6f8fbbe16a059b11f</guid>
+            <pubDate>Thu, 24 Dec 2026 11:36:02 GMT</pubDate>
+            <description><![CDATA[مستشفى شهداء الأقصى: مصابون في غارة من مسيرة إسرائيلية على مدينة دير البلح وسط قطاع غزة]]></description>
+            <content:encoded><![CDATA[مستشفى شهداء الأقصى: مصابون في غارة من مسيرة إسرائيلية على مدينة دير البلح وسط قطاع غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: غارة من مسيرة إسرائيلية جنوبي مدينة دير البلح وسط قطاع غزة]]></title>
             <link>https://t.me/aljazeeraBrk/251186</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 09:38:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: غارة من مسيرة إسرائيلية على جنوب مدينة دير البلح وسط قطاع غزة]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: غارة من مسيرة إسرائيلية على جنوب مدينة دير البلح وسط قطاع غزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصادر في مستشفيات غزة: 5 شهداء بنيران الاحتلال الإسرائيلي في قطاع غزة منذ فجر…]]></title>
-            <link>https://t.me/aljazeeraBrk/250988</link>
-            <guid isPermaLink="false">72af3ed26e83a77dfbefa83717b1dc7aa379f1f40fd40317f8bbff5e7bd267f5</guid>
-            <pubDate>Wed, 23 Dec 2026 09:38:02 GMT</pubDate>
-            <description><![CDATA[مصادر في مستشفيات غزة: 5 شهداء بنيران الاحتلال الإسرائيلي في قطاع غزة منذ فجر اليوم]]></description>
-            <content:encoded><![CDATA[مصادر في مستشفيات غزة: 5 شهداء بنيران الاحتلال الإسرائيلي في قطاع غزة منذ فجر اليوم]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
