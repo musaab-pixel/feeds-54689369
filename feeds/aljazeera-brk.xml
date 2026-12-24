@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 05:20:19 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 05:31:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[غوتيريش: مليون شخص في مدينة تعز محاصرون فعليا بسبب القتال ومعزولون عن الإمدادات…]]></title>
+            <link>https://t.me/aljazeeraBrk/251139</link>
+            <guid isPermaLink="false">ae8f87e147298d2704f47ab8b541e2b170154c37cf574bf7fbbfa9bdd1571cf1</guid>
+            <pubDate>Thu, 24 Dec 2026 05:23:02 GMT</pubDate>
+            <description><![CDATA[غوتيريش: مليون شخص في مدينة تعز محاصرون فعليا بسبب القتال ومعزولون عن الإمدادات الأساسية]]></description>
+            <content:encoded><![CDATA[غوتيريش: مليون شخص في مدينة تعز محاصرون فعليا بسبب القتال ومعزولون عن الإمدادات الأساسية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[سلطات زابوروجيا الأوكرانية: مقتل 4 أشخاص وإصابة 46 منهم 4 أطفال في هجمات روسية…]]></title>
             <link>https://t.me/aljazeeraBrk/251138</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 03:23:02 GMT</pubDate>
             <description><![CDATA[القيادة الجنوبية الأمريكية: نفذنا الثلاثاء ضربة استهدفت قاربا في البحر الكاريبي ما أسفر عن مقتل شخصين]]></description>
             <content:encoded><![CDATA[القيادة الجنوبية الأمريكية: نفذنا الثلاثاء ضربة استهدفت قاربا في البحر الكاريبي ما أسفر عن مقتل شخصين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مسؤول حكومي أفغاني للجزيرة: قتلى وجرحى مدنيين في قصف باكستاني استهدف ولاية…]]></title>
-            <link>https://t.me/aljazeeraBrk/250939</link>
-            <guid isPermaLink="false">28f277943882ee7c9a41089de72a886fb67666955bce37356c05a2940ec18e30</guid>
-            <pubDate>Wed, 23 Dec 2026 03:20:02 GMT</pubDate>
-            <description><![CDATA[مسؤول حكومي أفغاني للجزيرة: قتلى وجرحى مدنيين في قصف باكستاني استهدف ولاية بكتيكا جنوب شرقي أفغانستان]]></description>
-            <content:encoded><![CDATA[مسؤول حكومي أفغاني للجزيرة: قتلى وجرحى مدنيين في قصف باكستاني استهدف ولاية بكتيكا جنوب شرقي أفغانستان]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
