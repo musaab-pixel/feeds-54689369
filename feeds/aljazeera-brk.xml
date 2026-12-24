@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 11:46:27 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 11:58:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[غوتيريش: القتال المتواصل والهجمات الفتاكة بالمسيرات في السودان تعمق الأزمة…]]></title>
+            <link>https://t.me/aljazeeraBrk/251188</link>
+            <guid isPermaLink="false">95247ce04429ed0c6bd3437c09e926f96a6248c242e1349b0c68f2b74c95c99c</guid>
+            <pubDate>Thu, 24 Dec 2026 11:54:02 GMT</pubDate>
+            <description><![CDATA[غوتيريش: القتال المتواصل والهجمات الفتاكة بالمسيرات في السودان تعمق الأزمة الإنسانية وتردي الأوضاع الاقتصادية]]></description>
+            <content:encoded><![CDATA[غوتيريش: القتال المتواصل والهجمات الفتاكة بالمسيرات في السودان تعمق الأزمة الإنسانية وتردي الأوضاع الاقتصادية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مستشفى شهداء الأقصى: مصابون في غارة من مسيرة إسرائيلية على مدينة دير البلح وسط…]]></title>
             <link>https://t.me/aljazeeraBrk/251187</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 09:40:02 GMT</pubDate>
             <description><![CDATA[رئيس حزب القوات اللبنانية سمير جعجع: الأحداث في منطقتي ساحل المتن الشمالي وأطراف الأشرفية مرفوضة بكل المقاييس]]></description>
             <content:encoded><![CDATA[رئيس حزب القوات اللبنانية سمير جعجع: الأحداث في منطقتي ساحل المتن الشمالي وأطراف الأشرفية مرفوضة بكل المقاييس]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: غارة من مسيرة إسرائيلية على جنوب مدينة دير البلح وسط قطاع غزة]]></title>
-            <link>https://t.me/aljazeeraBrk/250987</link>
-            <guid isPermaLink="false">b08021386618b8aba0db2195278b8003afa9c7b0659fa6f9f824ac456f2422b9</guid>
-            <pubDate>Wed, 23 Dec 2026 09:38:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: غارة من مسيرة إسرائيلية على جنوب مدينة دير البلح وسط قطاع غزة]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: غارة من مسيرة إسرائيلية على جنوب مدينة دير البلح وسط قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
