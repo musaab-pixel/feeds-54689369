@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 22:45:16 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 00:41:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الداخلية البحرينية: تنبيه بوجود خطر وندعو المواطنين والمقيمين إلى التزام الهدوء…]]></title>
+            <link>https://t.me/aljazeeraBrk/251128</link>
+            <guid isPermaLink="false">2a0fe69b0753d9123998b93700182f3ddfd56282f8a13fa56c42c6b0bf3b0d90</guid>
+            <pubDate>Thu, 24 Dec 2026 00:31:01 GMT</pubDate>
+            <description><![CDATA[الداخلية البحرينية: تنبيه بوجود خطر وندعو المواطنين والمقيمين إلى التزام الهدوء والتوجه إلى أقرب مكان آمن]]></description>
+            <content:encoded><![CDATA[الداخلية البحرينية: تنبيه بوجود خطر وندعو المواطنين والمقيمين إلى التزام الهدوء والتوجه إلى أقرب مكان آمن]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الحكومية اليمنية: غارات تستهدف مواقع وتعزيزات للحوثيين على الجبهتين…]]></title>
             <link>https://t.me/aljazeeraBrk/251127</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 01:22:03 GMT</pubDate>
             <description><![CDATA[ترمب لبوليتيكو: قد نتخذ إجراء عسكريا في كوبا إذا تبين أنها تصنع أسلحة]]></description>
             <content:encoded><![CDATA[ترمب لبوليتيكو: قد نتخذ إجراء عسكريا في كوبا إذا تبين أنها تصنع أسلحة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[ترمب: بحثت مع آيزنكوت ملفات إيران وحزب الله وحماس وسوريا]]></title>
-            <link>https://t.me/aljazeeraBrk/250928</link>
-            <guid isPermaLink="false">03499649ce9f9e7d7942d7e506a8a1bec9af84f93454968cb050429e7cf564b0</guid>
-            <pubDate>Wed, 23 Dec 2026 00:11:02 GMT</pubDate>
-            <description><![CDATA[ترمب: بحثت مع آيزنكوت ملفات إيران وحزب الله وحماس وسوريا]]></description>
-            <content:encoded><![CDATA[ترمب: بحثت مع آيزنكوت ملفات إيران وحزب الله وحماس وسوريا]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
