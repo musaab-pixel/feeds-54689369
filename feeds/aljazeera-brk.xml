@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Thu, 24 Dec 2026 20:56:13 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 21:31:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وكالة فارس عن الجيش الإيراني: اندلاع حريق في ناقلتي نفط مخالفتين شرقي مضيق هرمز…]]></title>
+            <link>https://t.me/aljazeeraBrk/251260</link>
+            <guid isPermaLink="false">121e6c40c993f8e04d7962a64c336d6b25c210685a4a7e6139f1bbefcbfefb39</guid>
+            <pubDate>Thu, 24 Dec 2026 21:20:02 GMT</pubDate>
+            <description><![CDATA[وكالة فارس عن الجيش الإيراني: اندلاع حريق في ناقلتي نفط مخالفتين شرقي مضيق هرمز بعد اصطدامهما بألغام بحرية]]></description>
+            <content:encoded><![CDATA[وكالة فارس عن الجيش الإيراني: اندلاع حريق في ناقلتي نفط مخالفتين شرقي مضيق هرمز بعد اصطدامهما بألغام بحرية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[الحكومة العراقية: استهداف الناقلات النفطية في المياه الإقليمية العراقية انطلق…]]></title>
             <link>https://t.me/aljazeeraBrk/251259</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 16:39:03 GMT</pubDate>
             <description><![CDATA[مصدر أمني عراقي للجزيرة: العراق لم يتمكن من تصدير النفط اليوم نتيجة استهداف ناقلات النفط]]></description>
             <content:encoded><![CDATA[مصدر أمني عراقي للجزيرة: العراق لم يتمكن من تصدير النفط اليوم نتيجة استهداف ناقلات النفط]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر أمني عراقي للجزيرة: استهداف ناقلة نفط ثالثة بمسيرة قبالة ميناء البصرة…]]></title>
-            <link>https://t.me/aljazeeraBrk/251060</link>
-            <guid isPermaLink="false">e3e7dc88d2f8be4f40f7d523cbaaef692e84a4ecf16669c27b5d4dbf0eba6997</guid>
-            <pubDate>Wed, 23 Dec 2026 16:38:02 GMT</pubDate>
-            <description><![CDATA[مصدر أمني عراقي للجزيرة: استهداف ناقلة نفط ثالثة بمسيرة قبالة ميناء البصرة جنوبي البلاد]]></description>
-            <content:encoded><![CDATA[مصدر أمني عراقي للجزيرة: استهداف ناقلة نفط ثالثة بمسيرة قبالة ميناء البصرة جنوبي البلاد]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
