@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 25 Dec 2026 03:33:53 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 03:57:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر عسكري بالجيش السوداني للجزيرة: مسيرات تستهدف ولاية القضارف والمضادات…]]></title>
+            <link>https://t.me/aljazeeraBrk/251309</link>
+            <guid isPermaLink="false">d88f6ca253bf355c879eb5ceb11ac2829af91878aa5ec0080373723f14278bfd</guid>
+            <pubDate>Fri, 25 Dec 2026 03:54:02 GMT</pubDate>
+            <description><![CDATA[مصدر عسكري بالجيش السوداني للجزيرة: مسيرات تستهدف ولاية القضارف والمضادات الأرضية تتصدى لها]]></description>
+            <content:encoded><![CDATA[مصدر عسكري بالجيش السوداني للجزيرة: مسيرات تستهدف ولاية القضارف والمضادات الأرضية تتصدى لها]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: غارة جوية استهدفت منطقة ظمران بمديرية…]]></title>
             <link>https://t.me/aljazeeraBrk/251308</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Wed, 23 Dec 2026 20:15:02 GMT</pubDate>
             <description><![CDATA[مدير  وزارة الصحة بغزة للجزيرة: توقف محطة الأوكسجين المركزية يهدد خدمة العناية الفائقة لحديثي الولادة]]></description>
             <content:encoded><![CDATA[مدير  وزارة الصحة بغزة للجزيرة: توقف محطة الأوكسجين المركزية يهدد خدمة العناية الفائقة لحديثي الولادة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المدير العام لوزارة الصحة في غزة للجزيرة: ما يجري في مستشفى الرنتيسي كارثة ولا…]]></title>
-            <link>https://t.me/aljazeeraBrk/251109</link>
-            <guid isPermaLink="false">a22fa689719032598e213afe5844e9445f2aaf379a2de060b9ca07f5d50a35d8</guid>
-            <pubDate>Wed, 23 Dec 2026 20:12:02 GMT</pubDate>
-            <description><![CDATA[المدير العام لوزارة الصحة في غزة للجزيرة: ما يجري في مستشفى الرنتيسي كارثة ولا يوجد أي بدائل لخدماته]]></description>
-            <content:encoded><![CDATA[المدير العام لوزارة الصحة في غزة للجزيرة: ما يجري في مستشفى الرنتيسي كارثة ولا يوجد أي بدائل لخدماته]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
