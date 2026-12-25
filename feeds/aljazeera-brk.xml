@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 25 Dec 2026 08:01:28 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 08:13:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[بحرية الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين شرقي مضيق هرمز وشمال…]]></title>
+            <link>https://t.me/aljazeeraBrk/251346</link>
+            <guid isPermaLink="false">bdea3e840a10fdb7982012ad8f0e1e85d271ef8f172f7062858bdec62aebb5f3</guid>
+            <pubDate>Fri, 25 Dec 2026 08:04:02 GMT</pubDate>
+            <description><![CDATA[بحرية الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين شرقي مضيق هرمز وشمال جزيرة غنم]]></description>
+            <content:encoded><![CDATA[بحرية الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين شرقي مضيق هرمز وشمال جزيرة غنم]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مستشار رئيس الوزراء الإثيوبي: قوات البرهان هاجمت أراضينا مرات عدة وتكتمنا على…]]></title>
             <link>https://t.me/aljazeeraBrk/251344</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 24 Dec 2026 07:12:02 GMT</pubDate>
             <description><![CDATA[مدير مستشفى الرنتيسي للأطفال بغزة للجزيرة: حذرنا مسبقا من الأزمة التي نعانيها اليوم تجنبا لتوقف المولدات كليا]]></description>
             <content:encoded><![CDATA[مدير مستشفى الرنتيسي للأطفال بغزة للجزيرة: حذرنا مسبقا من الأزمة التي نعانيها اليوم تجنبا لتوقف المولدات كليا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الإسعاف والطوارئ: مصاب برصاص قوات الاحتلال خارج مناطق سيطرتها في مواصي رفح…]]></title>
-            <link>https://t.me/aljazeeraBrk/251146</link>
-            <guid isPermaLink="false">14107f251875b785d4723a05c5fd6ab4e7630a50e926a38a0db912a8172b48cf</guid>
-            <pubDate>Thu, 24 Dec 2026 06:30:02 GMT</pubDate>
-            <description><![CDATA[الإسعاف والطوارئ: مصاب برصاص قوات الاحتلال خارج مناطق سيطرتها في مواصي رفح جنوبي قطاع غزة]]></description>
-            <content:encoded><![CDATA[الإسعاف والطوارئ: مصاب برصاص قوات الاحتلال خارج مناطق سيطرتها في مواصي رفح جنوبي قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
