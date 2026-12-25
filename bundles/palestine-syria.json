@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "3e971dd13dba52cbf43cad5a693ea332e7ba0f9cc6a7a131b509b6eabfac8229",
+            "content_html": "<a href=\"https://t.me/?q=%23%D8%B9%D8%A7%D8%AC%D9%84\"><b>#عاجل</b></a><b> | الإخبارية: </b>قوات الاحتلال الإسرائيلي تختطف 3 أشخاص خلال توغلها في قرية عين البيضة بريف القنيطرة الشمالي<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "url": "https://t.me/HalabTodayTV/144407",
+            "title": "#عاجل | الإخبارية: قوات الاحتلال الإسرائيلي تختطف 3 أشخاص خلال توغلها في قرية…",
+            "summary": "<a href=\"https://t.me/?q=%23%D8%B9%D8%A7%D8%AC%D9%84\"><b>#عاجل</b></a><b> | الإخبارية: </b>قوات الاحتلال الإسرائيلي تختطف 3 أشخاص خلال توغلها في قرية عين البيضة بريف القنيطرة الشمالي<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "date_modified": "2026-12-25T15:53:04.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
             "id": "7e1eb2ff468b106bc02b67b6631bd98e14621c608a746534f76f55e7de7ef17e",
             "content_html": "الخارجية المصرية: نؤكد أهمية انعقاد مجلس الأمن لبحث التطورات الخطيرة على الجبهة الشرقية للسودان",
             "url": "https://t.me/aljazeeraBrk/251393",
@@ -1629,17 +1640,6 @@
             "title": "ترمب: سيطرنا على فنزويلا التي كانت تدعم كوبا ولم تعد تقدم لها الدعم",
             "summary": "ترمب: سيطرنا على فنزويلا التي كانت تدعم كوبا ولم تعد تقدم لها الدعم",
             "date_modified": "2026-12-24T22:43:03.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "95d2860c9888efbee28273251e855a8839100dac2a475ece94a19dbe27fe67f0",
-            "content_html": "ترمب: نسيطر على النفط في إيران وعلى مضيق هرمز وعلى كل شيء في إيران وسنرى ما سيحدث",
-            "url": "https://t.me/aljazeeraBrk/251273",
-            "title": "ترمب: نسيطر على النفط في إيران وعلى مضيق هرمز وعلى كل شيء في إيران وسنرى ما…",
-            "summary": "ترمب: نسيطر على النفط في إيران وعلى مضيق هرمز وعلى كل شيء في إيران وسنرى ما سيحدث",
-            "date_modified": "2026-12-24T22:43:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
             }
