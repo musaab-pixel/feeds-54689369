@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Fri, 25 Dec 2026 10:55:54 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 11:07:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: مقتل شخص وإصابة عشرة في غارات على ميناء…]]></title>
+            <link>https://t.me/aljazeeraBrk/251369</link>
+            <guid isPermaLink="false">896c75e4f4ddbd1fcccb592f93688ac57fcfd57060ad6679ec2399081649a44d</guid>
+            <pubDate>Fri, 25 Dec 2026 10:57:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: مقتل شخص وإصابة عشرة في غارات على ميناء راس عيسى بالحديدة غربي اليمن]]></description>
+            <content:encoded><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: مقتل شخص وإصابة عشرة في غارات على ميناء راس عيسى بالحديدة غربي اليمن]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: غارات على ميناء راس عيسى بمدينة الحديدة…]]></title>
             <link>https://t.me/aljazeeraBrk/251368</link>
@@ -1422,15 +1431,6 @@
             <pubDate>Thu, 24 Dec 2026 18:33:02 GMT</pubDate>
             <description><![CDATA[مصدر أمني عراقي: دوي انفجار داخل منطقة الجرف بمحافظة بابل]]></description>
             <content:encoded><![CDATA[مصدر أمني عراقي: دوي انفجار داخل منطقة الجرف بمحافظة بابل]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: غارة إسرائيلية تستهدف منشأة صناعية في حي الزيتون جنوب شرقي مدينة…]]></title>
-            <link>https://t.me/aljazeeraBrk/251238</link>
-            <guid isPermaLink="false">8bb761cb0348c54481c8999d7adc33475454e7f1f2c435b5a320c36e1d45faef</guid>
-            <pubDate>Thu, 24 Dec 2026 18:32:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: غارة إسرائيلية تستهدف منشأة صناعية في حي الزيتون جنوب شرقي مدينة غزة]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: غارة إسرائيلية تستهدف منشأة صناعية في حي الزيتون جنوب شرقي مدينة غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
