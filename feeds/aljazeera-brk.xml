@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 25 Dec 2026 10:44:14 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 10:55:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: غارات على ميناء راس عيسى بمدينة الحديدة…]]></title>
+            <link>https://t.me/aljazeeraBrk/251368</link>
+            <guid isPermaLink="false">4901871d7991b66127594649a64823f6f06719d8f609ac59863669de769aa9dc</guid>
+            <pubDate>Fri, 25 Dec 2026 10:51:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: غارات على ميناء راس عيسى بمدينة الحديدة غربي اليمن]]></description>
+            <content:encoded><![CDATA[وسائل إعلام تابعة لأنصار الله الحوثيين: غارات على ميناء راس عيسى بمدينة الحديدة غربي اليمن]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسلة الجزيرة: قوات الاحتلال تطلق قنابل صوت باتجاه محتجين على سيطرة مستوطنين…]]></title>
             <link>https://t.me/aljazeeraBrk/251367</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 24 Dec 2026 09:22:02 GMT</pubDate>
             <description><![CDATA[مصدر في الإسعاف والطوارئ: إصابة فلسطيني بجروح خطيرة في غارة إسرائيلية على حي الرمال غربي مدينة غزة]]></description>
             <content:encoded><![CDATA[مصدر في الإسعاف والطوارئ: إصابة فلسطيني بجروح خطيرة في غارة إسرائيلية على حي الرمال غربي مدينة غزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مستشفى شهداء الأقصى: إصابة فلسطيني برصاص قوات الاحتلال خارج مناطق سيطرتها شرقي…]]></title>
-            <link>https://t.me/aljazeeraBrk/251168</link>
-            <guid isPermaLink="false">4600a410266e53434352c55cd647f2bb330999de988bad37b6eb2008845dabe8</guid>
-            <pubDate>Thu, 24 Dec 2026 09:20:02 GMT</pubDate>
-            <description><![CDATA[مستشفى شهداء الأقصى: إصابة فلسطيني برصاص قوات الاحتلال خارج مناطق سيطرتها شرقي دير البلح جنوبي قطاع غزة]]></description>
-            <content:encoded><![CDATA[مستشفى شهداء الأقصى: إصابة فلسطيني برصاص قوات الاحتلال خارج مناطق سيطرتها شرقي دير البلح جنوبي قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
