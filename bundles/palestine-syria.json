@@ -5,6 +5,28 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "359032fca2696e536958ee2dd285269747d7faef9c5ce9a1b64811bbc8f7ba73",
+            "content_html": "وزير خارجية فنلندا: استدعينا سفير روسيا وطلبنا تفسيرا بشأن الانتهاك الخطير والاستثنائي لمجالنا الجوي",
+            "url": "https://t.me/aljazeeraBrk/251379",
+            "title": "وزير خارجية فنلندا: استدعينا سفير روسيا وطلبنا تفسيرا بشأن الانتهاك الخطير…",
+            "summary": "وزير خارجية فنلندا: استدعينا سفير روسيا وطلبنا تفسيرا بشأن الانتهاك الخطير والاستثنائي لمجالنا الجوي",
+            "date_modified": "2026-12-25T12:27:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
+            "id": "3770fe8f20a684a416d8cf3845b3603ed4d9e8bcbb26f103d6e3c81c938520bb",
+            "content_html": "القوات الحكومية اليمنية: تنفيذ 75 غارة على مواقع الحوثيين بجبهات تعز وإحباط هجوم على الجبهة الشرقية وجبهة صبر",
+            "url": "https://t.me/aljazeeraBrk/251378",
+            "title": "القوات الحكومية اليمنية: تنفيذ 75 غارة على مواقع الحوثيين بجبهات تعز وإحباط…",
+            "summary": "القوات الحكومية اليمنية: تنفيذ 75 غارة على مواقع الحوثيين بجبهات تعز وإحباط هجوم على الجبهة الشرقية وجبهة صبر",
+            "date_modified": "2026-12-25T12:21:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "55cf9be5f19a223d986c53c5a55d890dcf8af6d476c4f97177537779d3c01e7c",
             "content_html": "الإخبارية: الأصوات المسموعة في دمشق ناجمة عن تدريبات عسكرية في محيط العاصمة<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
             "url": "https://t.me/HalabTodayTV/144399",
@@ -1628,27 +1650,6 @@
             "date_modified": "2026-12-24T20:24:50.000Z",
             "author": {
                 "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "7a3f177108827ff2d660c5943858d90b265cc7cba513b617b35176fc2c01df11",
-            "url": "https://t.me/HalabTodayTV/144355",
-            "title": "Photo",
-            "image": "https://cdn4.telesco.pe/file/nfQVc_iwGU5Zk4Cw82hOM2A7ZB7UTdIJMT6JaeSBMTDsDMdOsa911ImynuJQ86hMHGh0xSprM31IuiTrNCBwnwAqGwSzfncoe3V8AKzxfGcKPjkwEN3wjE1ISUYj7wk2OJH_a0JU7cmbESsu1x4w_1FgeZzBvzoxLrRSgLQiYVmL26B5fE-i2HhmRhPK0J17kjFBW609qLdSU2g6nnm1Xu9qbaSp95mzuvh2q0BUT_QpHg0UKGBK86fNkfTxFy49YJfYTje3AERSge8-trV-UgPB5oQ44dOAmOpFVEnvhiQonjXLHDDn85A-4LGpFuLO-qBH3aSd5qfksKzMy6OwAw.jpg",
-            "date_modified": "2026-12-24T20:24:49.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "b849d720f9cd0c10581d1c83ebd51aa27786ef022f34b962e2d73c20b884b898",
-            "content_html": "وزير الخزانة الأمريكي: قيادة الحرس الثوري المتداعية تكذب حين تدعي أن ناقلات النفط تصطدم بألغام في مضيق هرمز",
-            "url": "https://t.me/aljazeeraBrk/251251",
-            "title": "وزير الخزانة الأمريكي: قيادة الحرس الثوري المتداعية تكذب حين تدعي أن ناقلات…",
-            "summary": "وزير الخزانة الأمريكي: قيادة الحرس الثوري المتداعية تكذب حين تدعي أن ناقلات النفط تصطدم بألغام في مضيق هرمز",
-            "date_modified": "2026-12-24T20:23:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
             }
         }
     ]
