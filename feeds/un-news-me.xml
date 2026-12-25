@@ -4,10 +4,19 @@
         <title>UN News — Middle East</title>
         <link>https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml</link>
         <description>RSS Factory feed "UN News — Middle East" (type: native)</description>
-        <lastBuildDate>Wed, 23 Dec 2026 14:11:44 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 15:19:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[Yemen: Women forced into roadside births amid funding cuts]]></title>
+            <link>https://news.un.org/feed/view/en/story/2026/12/1169056</link>
+            <guid isPermaLink="false">77304bc37ae8e4b023b60bf1ddc6cc947d58abb8209b6e5b3a478ff92f058880</guid>
+            <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.]]></description>
+            <content:encoded><![CDATA[As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.]]></content:encoded>
+            <enclosure url="https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Iran: Repression intensifies a year after protest crackdown]]></title>
             <link>https://news.un.org/feed/view/en/story/2026/12/1169062</link>
