@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 25 Dec 2026 07:26:35 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 07:49:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[التحالف: تدمير مسيرة أطلقتها المليشيا الحوثية الإرهابية باتجاه منطقة الرياض]]></title>
+            <link>https://t.me/aljazeeraBrk/251340</link>
+            <guid isPermaLink="false">1d16f4d940c4686fd84c26d27194fa1126e8f675cc3529f5f9161864058952c3</guid>
+            <pubDate>Fri, 25 Dec 2026 07:42:02 GMT</pubDate>
+            <description><![CDATA[التحالف: تدمير مسيرة أطلقتها المليشيا الحوثية الإرهابية باتجاه منطقة الرياض]]></description>
+            <content:encoded><![CDATA[التحالف: تدمير مسيرة أطلقتها المليشيا الحوثية الإرهابية باتجاه منطقة الرياض]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر في الإسعاف والطوارئ: إصابة فلسطيني في غارة من مسيرة اسرائيلية على حي النصر…]]></title>
             <link>https://t.me/aljazeeraBrk/251339</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 24 Dec 2026 06:16:02 GMT</pubDate>
             <description><![CDATA[المتحدث باسم مستشفى شهداء الأقصى للجزيرة: الاحتلال لا يزال يمنع إدخال المستلزمات الحيوية للمستشفيات بغزة]]></description>
             <content:encoded><![CDATA[المتحدث باسم مستشفى شهداء الأقصى للجزيرة: الاحتلال لا يزال يمنع إدخال المستلزمات الحيوية للمستشفيات بغزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[المتحدث باسم مستشفى شهداء الأقصى للجزيرة: لا نستطيع استقبال الجرحى والمرضى بسبب…]]></title>
-            <link>https://t.me/aljazeeraBrk/251140</link>
-            <guid isPermaLink="false">8098d1c4889f350f1c4d21b78be51eb44b5dbcd809e543ff11c266d9d8acd368</guid>
-            <pubDate>Thu, 24 Dec 2026 06:15:02 GMT</pubDate>
-            <description><![CDATA[المتحدث باسم مستشفى شهداء الأقصى للجزيرة: لا نستطيع استقبال الجرحى والمرضى بسبب شح الإمكانات في قطاع غزة]]></description>
-            <content:encoded><![CDATA[المتحدث باسم مستشفى شهداء الأقصى للجزيرة: لا نستطيع استقبال الجرحى والمرضى بسبب شح الإمكانات في قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
