@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Fri, 25 Dec 2026 09:22:59 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 09:34:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش السوداني: مقتل وإصابة العشرات في صفوف الدعم السريع و تدمير منظومتين…]]></title>
+            <link>https://t.me/aljazeeraBrk/251358</link>
+            <guid isPermaLink="false">749ca6a05dfc30c1e3dd78811b45d24047acf69119a8d695d0cb906a7e52a7ba</guid>
+            <pubDate>Fri, 25 Dec 2026 09:28:02 GMT</pubDate>
+            <description><![CDATA[الجيش السوداني: مقتل وإصابة العشرات في صفوف الدعم السريع و تدمير منظومتين للدفاع الجوي في القلابات]]></description>
+            <content:encoded><![CDATA[الجيش السوداني: مقتل وإصابة العشرات في صفوف الدعم السريع و تدمير منظومتين للدفاع الجوي في القلابات]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسلة الجزيرة: قوات الاحتلال تقتحم قرية دير ابزيع بالضفة وتقطع الطريق أمام…]]></title>
             <link>https://t.me/aljazeeraBrk/251357</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 24 Dec 2026 08:15:02 GMT</pubDate>
             <description><![CDATA[مدير الإغاثة الطبية في غزة للجزيرة: مستشفى الرنتيسي يعمل الآن بمولد الطوارئ وطاقته بسيطة وستحدث كارثة إن توقف]]></description>
             <content:encoded><![CDATA[مدير الإغاثة الطبية في غزة للجزيرة: مستشفى الرنتيسي يعمل الآن بمولد الطوارئ وطاقته بسيطة وستحدث كارثة إن توقف]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[سلطات إقليم خيبر في باكستان: ارتفاع عدد الضحايا إلى 14 قتيلا و32 مصابا في تفجير…]]></title>
-            <link>https://t.me/aljazeeraBrk/251158</link>
-            <guid isPermaLink="false">0a5989181e93ab2720742b972e5a8885cd815970ef7790a40f4329a409189818</guid>
-            <pubDate>Thu, 24 Dec 2026 08:13:02 GMT</pubDate>
-            <description><![CDATA[سلطات إقليم خيبر في باكستان: ارتفاع عدد الضحايا إلى 14 قتيلا و32 مصابا في تفجير استهدف مشاركين في صلاة جنازة]]></description>
-            <content:encoded><![CDATA[سلطات إقليم خيبر في باكستان: ارتفاع عدد الضحايا إلى 14 قتيلا و32 مصابا في تفجير استهدف مشاركين في صلاة جنازة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
