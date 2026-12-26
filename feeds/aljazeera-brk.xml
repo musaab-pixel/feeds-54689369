@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 26 Dec 2026 18:45:38 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 19:20:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[حماس: ننعى القائد والأسير المحرر شكيب العويوي الذي استشهد بغارة للاحتلال في حي…]]></title>
+            <link>https://t.me/aljazeeraBrk/251601</link>
+            <guid isPermaLink="false">45f758389b3cb5fba247b030293ea3e8c524b40a2f68beb247838d6770345be1</guid>
+            <pubDate>Sat, 26 Dec 2026 19:11:02 GMT</pubDate>
+            <description><![CDATA[حماس: ننعى القائد والأسير المحرر شكيب العويوي الذي استشهد بغارة للاحتلال في حي الرمال بمدينة غزة]]></description>
+            <content:encoded><![CDATA[حماس: ننعى القائد والأسير المحرر شكيب العويوي الذي استشهد بغارة للاحتلال في حي الرمال بمدينة غزة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزير الدفاع العراقي: نشدد على التنسيق مع أجهزة الأمن والتصدي لأي تهديد يستهدف…]]></title>
             <link>https://t.me/aljazeeraBrk/251600</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 25 Dec 2026 09:08:02 GMT</pubDate>
             <description><![CDATA[وزارة الدفاع الروسية: رصدنا 3556 خرقا للهدنة من جانب أوكرانيا بينها 3360 ضربة بمسيرات]]></description>
             <content:encoded><![CDATA[وزارة الدفاع الروسية: رصدنا 3556 خرقا للهدنة من جانب أوكرانيا بينها 3360 ضربة بمسيرات]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[والي القضارف: مسيرة استهدفت منزلا في مدينة الروصيرص شرقي الدمازين]]></title>
-            <link>https://t.me/aljazeeraBrk/251354</link>
-            <guid isPermaLink="false">ddf57930f8fab4f1ec343a7d7e1cdbf9b99bb424894e6b240786b2796be9cf0d</guid>
-            <pubDate>Fri, 25 Dec 2026 08:46:02 GMT</pubDate>
-            <description><![CDATA[والي القضارف: مسيرة استهدفت منزلا في مدينة الروصيرص شرقي الدمازين]]></description>
-            <content:encoded><![CDATA[والي القضارف: مسيرة استهدفت منزلا في مدينة الروصيرص شرقي الدمازين]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
