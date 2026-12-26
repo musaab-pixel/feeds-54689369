@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 26 Dec 2026 10:36:26 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 10:59:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طريق مطار رفيق الحريري في بيروت]]></title>
+            <link>https://t.me/aljazeeraBrk/251488</link>
+            <guid isPermaLink="false">31d59024faedd155a78d74fd6cd00cc9e8700cedf46102ae5fb58f82326e3b78</guid>
+            <pubDate>Sat, 26 Dec 2026 10:53:02 GMT</pubDate>
+            <description><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طريق مطار رفيق الحريري في بيروت]]></description>
+            <content:encoded><![CDATA[مراسل الجزيرة: مناصرو حزب الله يغلقون طريق مطار رفيق الحريري في بيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[بحرية الحرس الثوري الإيراني: انفجار ناقلتي نفط مخالفتين صباح اليوم إثر…]]></title>
             <link>https://t.me/aljazeeraBrk/251487</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 24 Dec 2026 18:49:02 GMT</pubDate>
             <description><![CDATA[مصدر أمني عراقي: قتلى وجرحى في استهداف سيارتين داخل منطقة الجرف شمال بابل]]></description>
             <content:encoded><![CDATA[مصدر أمني عراقي: قتلى وجرحى في استهداف سيارتين داخل منطقة الجرف شمال بابل]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر أمني عراقي: قصف جوي يستهدف سيارتين داخل منطقة الجرف شمالي بابل]]></title>
-            <link>https://t.me/aljazeeraBrk/251241</link>
-            <guid isPermaLink="false">e9de1e72c0671b5994484fcbd2c2d470e7ce7a7e1eef44d85b1897d2c00e9f9e</guid>
-            <pubDate>Thu, 24 Dec 2026 18:46:02 GMT</pubDate>
-            <description><![CDATA[مصدر أمني عراقي: قصف جوي يستهدف سيارتين داخل منطقة الجرف شمالي بابل]]></description>
-            <content:encoded><![CDATA[مصدر أمني عراقي: قصف جوي يستهدف سيارتين داخل منطقة الجرف شمالي بابل]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
