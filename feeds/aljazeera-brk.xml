@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 26 Dec 2026 10:00:46 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 10:12:28 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: الاحتلال يستهدف الفلسطينيين بشكل مباشر…]]></title>
+            <link>https://t.me/aljazeeraBrk/251484</link>
+            <guid isPermaLink="false">2cc2fd515d190f07b5bb2c21b60a7f5c3e70b080e394f1eb2f6c311b2b208004</guid>
+            <pubDate>Sat, 26 Dec 2026 10:11:02 GMT</pubDate>
+            <description><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: الاحتلال يستهدف الفلسطينيين بشكل مباشر يوميا بوتيرة متواصلة]]></description>
+            <content:encoded><![CDATA[المتحدث باسم الدفاع المدني بغزة للجزيرة: الاحتلال يستهدف الفلسطينيين بشكل مباشر يوميا بوتيرة متواصلة]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مصدر في الإسعاف والطوارئ: مصابون في غارة من مسيرة إسرائيلية على منطقة الجلاء…]]></title>
             <link>https://t.me/aljazeeraBrk/251483</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Thu, 24 Dec 2026 18:32:02 GMT</pubDate>
             <description><![CDATA[مراسل الجزيرة: غارة إسرائيلية تستهدف منشأة صناعية في حي الزيتون جنوب شرقي مدينة غزة]]></description>
             <content:encoded><![CDATA[مراسل الجزيرة: غارة إسرائيلية تستهدف منشأة صناعية في حي الزيتون جنوب شرقي مدينة غزة]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسل الجزيرة: قصف إسرائيلي يستهدف بناية سكنية بعد إخلائها في حي الدرج بمدينة…]]></title>
-            <link>https://t.me/aljazeeraBrk/251237</link>
-            <guid isPermaLink="false">02a741e3429c7c7c5e60bca7db1526e5f17f6f9d77d695b436bfcf2588e14ed1</guid>
-            <pubDate>Thu, 24 Dec 2026 18:17:02 GMT</pubDate>
-            <description><![CDATA[مراسل الجزيرة: قصف إسرائيلي يستهدف بناية سكنية بعد إخلائها في حي الدرج بمدينة غزة]]></description>
-            <content:encoded><![CDATA[مراسل الجزيرة: قصف إسرائيلي يستهدف بناية سكنية بعد إخلائها في حي الدرج بمدينة غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
