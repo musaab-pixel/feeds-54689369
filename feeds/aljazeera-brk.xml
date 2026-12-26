@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sat, 26 Dec 2026 22:51:24 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 23:26:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الشرطة الإسرائيلية: إصابة 31 شرطيا وتوقيف 29 محتجا في التظاهرات ضد الحكومة في…]]></title>
+            <link>https://t.me/aljazeeraBrk/251629</link>
+            <guid isPermaLink="false">98d7a98b951deefc608df1d794044e25481fae5f1c7d85b128ce8965b64be319</guid>
+            <pubDate>Sat, 26 Dec 2026 23:22:02 GMT</pubDate>
+            <description><![CDATA[الشرطة الإسرائيلية: إصابة 31 شرطيا وتوقيف 29 محتجا في التظاهرات ضد الحكومة في تل أبيب]]></description>
+            <content:encoded><![CDATA[الشرطة الإسرائيلية: إصابة 31 شرطيا وتوقيف 29 محتجا في التظاهرات ضد الحكومة في تل أبيب]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[التلفزيون السوري: الاحتلال الإسرائيلي في تل الأحمر الغربي يقصف بالمدفعية محيط…]]></title>
             <link>https://t.me/aljazeeraBrk/251628</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 25 Dec 2026 14:41:02 GMT</pubDate>
             <description><![CDATA[وزير الصحة بإقليم النيل الأزرق للجزيرة: مسيرة لقوات الدعم السريع استهدفت مخيم السلام للنازحين غربي الدمازين]]></description>
             <content:encoded><![CDATA[وزير الصحة بإقليم النيل الأزرق للجزيرة: مسيرة لقوات الدعم السريع استهدفت مخيم السلام للنازحين غربي الدمازين]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مصدر حكومي سوداني للجزيرة: سحب الطواقم المدنية وأفراد الشرطة من منطقة القلابات…]]></title>
-            <link>https://t.me/aljazeeraBrk/251382</link>
-            <guid isPermaLink="false">93edc6a75a253ce47541c652c8f0d9a30e4fb0360c5b83ef797ea9af8dece543</guid>
-            <pubDate>Fri, 25 Dec 2026 13:20:02 GMT</pubDate>
-            <description><![CDATA[مصدر حكومي سوداني للجزيرة: سحب الطواقم المدنية وأفراد الشرطة من منطقة القلابات بسبب ضراوة القتال]]></description>
-            <content:encoded><![CDATA[مصدر حكومي سوداني للجزيرة: سحب الطواقم المدنية وأفراد الشرطة من منطقة القلابات بسبب ضراوة القتال]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
