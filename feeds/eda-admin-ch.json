@@ -5,6 +5,13 @@
     "description": "RSS Factory feed \"eda.admin.ch\" (type: website)",
     "items": [
         {
+            "id": "e4d8ef67aefe788805e34360427fd9134d918a15a713a46dbee9c86be306195c",
+            "url": "https://www.eda.admin.ch/en/joint-statement-on-the-protection-of-humanitarian-personnel",
+            "title": "More about «Joint statement on the protection of humanitarian personnel»",
+            "image": "https://prod-edach-hcms-sdweb.imgix.net/dam/en/sd-web/mRBAG9Ghy67h/joint-statement-on-the-protection-of-humanitarian-personel_keystone.jpg?rect=0%2C0%2C1920%2C1080&w=1024&auto=format",
+            "date_modified": "2026-12-26T21:29:54.622Z"
+        },
+        {
             "id": "8b19d9b3f1d21c28f3c6cf2ed87e7f25c5cdce88dd2b895c94f87470177e2af4",
             "url": "https://www.eda.admin.ch/en/every-country-has-room-for-improvement",
             "title": "More about «“Every country has room for improvement”»",
