@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 27 Dec 2026 08:09:09 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 08:20:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وزارة الصحة اللبنانية: ٣ شهداء ومصابان في الغارة الإسرائيلية على دوحة الحص في…]]></title>
+            <link>https://t.me/aljazeeraBrk/251677</link>
+            <guid isPermaLink="false">26c84358bd8a4d36d49569d820a314e107668b08ad26963110097a243fd85113</guid>
+            <pubDate>Sun, 27 Dec 2026 08:14:02 GMT</pubDate>
+            <description><![CDATA[وزارة الصحة اللبنانية: ٣ شهداء ومصابان في الغارة الإسرائيلية على دوحة الحص في جبل لبنان]]></description>
+            <content:encoded><![CDATA[وزارة الصحة اللبنانية: ٣ شهداء ومصابان في الغارة الإسرائيلية على دوحة الحص في جبل لبنان]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: طائرات حربية إسرائيلية تشن غارتين على بلدة النبي شيت شرقي لبنان]]></title>
             <link>https://t.me/aljazeeraBrk/251676</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 26 Dec 2026 09:45:02 GMT</pubDate>
             <description><![CDATA[منظمة إيغاد: نتواصل مع حكومتي إثيوبيا والسودان عبر القنوات الدبلوماسية لخفض التصعيد وتهيئة الظروف لحوار بناء]]></description>
             <content:encoded><![CDATA[منظمة إيغاد: نتواصل مع حكومتي إثيوبيا والسودان عبر القنوات الدبلوماسية لخفض التصعيد وتهيئة الظروف لحوار بناء]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[حزب الله: السلطة تستسهل استخدام القضاء لتصفية حساباتها مع من لا يروق لها في…]]></title>
-            <link>https://t.me/aljazeeraBrk/251477</link>
-            <guid isPermaLink="false">c2ad23d3bbc53da599100a4d5b9510d785711c275e6ae16963e9cd34f755fa6e</guid>
-            <pubDate>Sat, 26 Dec 2026 09:44:03 GMT</pubDate>
-            <description><![CDATA[حزب الله: السلطة تستسهل استخدام القضاء لتصفية حساباتها مع من لا يروق لها في خياراته]]></description>
-            <content:encoded><![CDATA[حزب الله: السلطة تستسهل استخدام القضاء لتصفية حساباتها مع من لا يروق لها في خياراته]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
