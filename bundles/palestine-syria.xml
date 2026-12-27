@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Sun, 27 Dec 2026 05:49:08 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 06:00:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القوات الحكومية اليمنية: غارتان جويتان على مواقع تمركز مليشيا الحوثي شمال وشرق…]]></title>
+            <link>https://t.me/aljazeeraBrk/251653</link>
+            <guid isPermaLink="false">31d93aa7605f85d7af98c05fcf824cf0aca1f4415ef9fc51f6abc02ece199879</guid>
+            <pubDate>Sun, 27 Dec 2026 05:59:02 GMT</pubDate>
+            <description><![CDATA[القوات الحكومية اليمنية: غارتان جويتان على مواقع تمركز مليشيا الحوثي شمال وشرق مدينة تعز]]></description>
+            <content:encoded><![CDATA[القوات الحكومية اليمنية: غارتان جويتان على مواقع تمركز مليشيا الحوثي شمال وشرق مدينة تعز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: غارتان إسرائيليتان على محيط بلدتي القنطرة وأرنون جنوبي لبنان]]></title>
             <link>https://t.me/aljazeeraBrk/251652</link>
@@ -1431,15 +1440,6 @@
             <pubDate>Sat, 26 Dec 2026 13:30:02 GMT</pubDate>
             <description><![CDATA[الإسعاف والطوارئ: مصابون بنيران قوات الاحتلال خارج مناطق سيطرتها في مواصي مدينة خان يونس]]></description>
             <content:encoded><![CDATA[الإسعاف والطوارئ: مصابون بنيران قوات الاحتلال خارج مناطق سيطرتها في مواصي مدينة خان يونس]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مجمع الشفاء الطبي: استشهاد فلسطيني متأثرا بإصابته في قصف إسرائيلي على منطقة…]]></title>
-            <link>https://t.me/aljazeeraBrk/251520</link>
-            <guid isPermaLink="false">1598867a78f38da2eec4b091df6be91e96933e414579a0a2c05490b85b29bea0</guid>
-            <pubDate>Sat, 26 Dec 2026 13:28:02 GMT</pubDate>
-            <description><![CDATA[مجمع الشفاء الطبي: استشهاد فلسطيني متأثرا بإصابته في قصف إسرائيلي على منطقة الصفطاوي شمالي غزة]]></description>
-            <content:encoded><![CDATA[مجمع الشفاء الطبي: استشهاد فلسطيني متأثرا بإصابته في قصف إسرائيلي على منطقة الصفطاوي شمالي غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

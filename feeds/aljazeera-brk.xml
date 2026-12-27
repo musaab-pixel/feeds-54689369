@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 27 Dec 2026 05:49:08 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 06:00:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[القوات الحكومية اليمنية: غارتان جويتان على مواقع تمركز مليشيا الحوثي شمال وشرق…]]></title>
+            <link>https://t.me/aljazeeraBrk/251653</link>
+            <guid isPermaLink="false">31d93aa7605f85d7af98c05fcf824cf0aca1f4415ef9fc51f6abc02ece199879</guid>
+            <pubDate>Sun, 27 Dec 2026 05:59:02 GMT</pubDate>
+            <description><![CDATA[القوات الحكومية اليمنية: غارتان جويتان على مواقع تمركز مليشيا الحوثي شمال وشرق مدينة تعز]]></description>
+            <content:encoded><![CDATA[القوات الحكومية اليمنية: غارتان جويتان على مواقع تمركز مليشيا الحوثي شمال وشرق مدينة تعز]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مراسل الجزيرة: غارتان إسرائيليتان على محيط بلدتي القنطرة وأرنون جنوبي لبنان]]></title>
             <link>https://t.me/aljazeeraBrk/251652</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 26 Dec 2026 05:53:02 GMT</pubDate>
             <description><![CDATA[وزارة الدفاع الروسية: استهدفنا محطة دارنيتسكايا للطاقة الحرارية في كييف وسفينة تنقل معدات عسكرية بالبحر الأسود]]></description>
             <content:encoded><![CDATA[وزارة الدفاع الروسية: استهدفنا محطة دارنيتسكايا للطاقة الحرارية في كييف وسفينة تنقل معدات عسكرية بالبحر الأسود]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[وزارة الدفاع الروسية: نفذنا عقب انتهاء الهدنة ضربة جماعية بأسلحة عالية الدقة…]]></title>
-            <link>https://t.me/aljazeeraBrk/251453</link>
-            <guid isPermaLink="false">e90a75ff0bb61f416de6d5ab7776f8b4c7fee1dc799c4d25eef167cb6ba3a723</guid>
-            <pubDate>Sat, 26 Dec 2026 05:51:02 GMT</pubDate>
-            <description><![CDATA[وزارة الدفاع الروسية: نفذنا عقب انتهاء الهدنة ضربة جماعية بأسلحة عالية الدقة على أهداف في أوكرانيا]]></description>
-            <content:encoded><![CDATA[وزارة الدفاع الروسية: نفذنا عقب انتهاء الهدنة ضربة جماعية بأسلحة عالية الدقة على أهداف في أوكرانيا]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
