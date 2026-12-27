@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"حلب اليوم — Halab Today TV (Telegram)\" (type: telegram)",
     "items": [
         {
+            "id": "0ea86123f96e0abea7208e0fbde6ecd25c5857fa54bf420dd1299a260e2bc579",
+            "content_html": "الإخبارية: قوات الاحتلال الإسرائيلي تمنع أهالي قرية مزرعة الفتيان بريف القنيطرة الجنوبي من مغادرتها عقب توغلها في المنطقة وإطلاق النار على الطريق المؤدي إليها<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "url": "https://t.me/HalabTodayTV/144457",
+            "title": "الإخبارية: قوات الاحتلال الإسرائيلي تمنع أهالي قرية مزرعة الفتيان بريف القنيطرة…",
+            "summary": "الإخبارية: قوات الاحتلال الإسرائيلي تمنع أهالي قرية مزرعة الفتيان بريف القنيطرة الجنوبي من مغادرتها عقب توغلها في المنطقة وإطلاق النار على الطريق المؤدي إليها<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "date_modified": "2026-12-27T10:04:24.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
             "id": "78b844fbf6996043a7c6cbbfe318845cb9cbb04a6546fd6b5fef28835243bba5",
             "content_html": "<b>وزارة الطاقة:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>توقف محطة ضخ مياه الأصبح في ريف القنيطرة الجنوبي عن العمل مؤقتًا جراء قصف مدفعي إسرائيلي استهدفها فجر اليوم<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>القصف أدى إلى تضرر أجزاء من منشآت المحطة ومنظومات الطاقة الشمسية والتغذية الكهربائية<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>كانت وزارة الطاقة قد أعادت تأهيل المحطة وأدخلتها الخدمة قبل نحو 20 يومًا لتأمين مياه الشرب لنحو 15 ألف نسمة<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>القصف أسفر عن تضرر الشبكة الكهربائية وانقطاع التيار الكهربائي عن قرى الأصبح والعشة ومزرعة الفتيان<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>تعذّر وصول ورش الصيانة التابعة لشركتي المياه والكهرباء لتقييم الأضرار ومباشرة أعمال الإصلاح نتيجة إطلاق قوات الاحتلال الإسرائيلي الرصاص في محيط الورش<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
             "url": "https://t.me/HalabTodayTV/144456",
@@ -2286,18 +2297,6 @@
             "summary": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">الرئيس أحمد الشرع يصدر مرسومًا يقضي بإحداث \"المجلس الأعلى للصحة\" بحيث يكون المرجعية الوطنية العليا للتوجيه الاستراتيجي والتنسيق بين الجهات العامة والخاصة<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
             "image": "https://cdn4.telesco.pe/file/vt-aioEyzKttnXVFl3cGAykLFaFVPW3D5W-BlPPPXW0cfZ83GWpdMvr3ter9o_VFnixRKeiLXzEWqoJIqU93cK1JS5K5J8Mh0YlzRDi7Bgp4M72lRdXXpsAtxyE6TzxdJzaYz1LwKujLtkKV4oLY4bzy4wgAWSfcNfuUnPF-iTfkqJWR2agY0j6ovA6X_7ldID5qNXZpZ4fEY1DNG7fluFT6XSK9OPiO34zRPURUmh8KspBBHFVnssDPcZypjAkDLB4Gv16z0runoK1so-6NnllCUQ98OmlGgrfUJ0pEio3KNOrxERIL7QI80adEray4OERxas7DDpzCrtlV-gJU-w.jpg",
             "date_modified": "2026-12-20T16:07:28.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "04cca223ef105c641c06bcdb16cbd9f3e47cd8e4b6839e09f61d7684b44b8c8a",
-            "content_html": "<b>الهيئة العامة للمنافذ والجمارك:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>افتتاح منفذ العريضة الحدودي مع لبنان بعد استكمال أعمال إعادة تأهيله وتجهيزه وإعادة بناء الجسر الحدودي<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>منفذ العريضة يعد الخامس والأخير ضمن المنافذ الحدودية مع لبنان التي أُعيد تأهيلها وإعادتها إلى الخدمة وشكّل شريانًا حيويًا يربط محافظات الساحل السوري بمدينة طرابلس ومناطق شمال لبنان<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "url": "https://t.me/HalabTodayTV/144178",
-            "title": "الهيئة العامة للمنافذ والجمارك: 📌افتتاح منفذ العريضة الحدودي مع لبنان بعد…",
-            "summary": "<b>الهيئة العامة للمنافذ والجمارك:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>افتتاح منفذ العريضة الحدودي مع لبنان بعد استكمال أعمال إعادة تأهيله وتجهيزه وإعادة بناء الجسر الحدودي<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>منفذ العريضة يعد الخامس والأخير ضمن المنافذ الحدودية مع لبنان التي أُعيد تأهيلها وإعادتها إلى الخدمة وشكّل شريانًا حيويًا يربط محافظات الساحل السوري بمدينة طرابلس ومناطق شمال لبنان<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
-            "image": "https://cdn4.telesco.pe/file/RO2h3L-E5nfdo9U3Bc-onVk68Jm3AqN0rKRjlK4ERKM2z_tpI4pl78ucOcUy69BXVUKawzRixpfkLMFIDVDKINXmZdFEcvw8zGxvSBJd6wyGvq8uSC3aOXSRt9EDGvSjvMOJgKZZK42uSzyK2lhIgkRmtjzkVsuK-2z6VF9iqyvrQlGuyBYzdYc8rd0e5KhTkO0Yo7QwY9xb6M53ao4cXRou3EiUi1i8y70F6Op-YB3X4J8W6o2EBrdFq_pyqf5SXGVE5KiJnBmPcCzo8tyGcMHvuoLZ3fwp9TiUcnzXl9n6tSFiZfBspd-8mRQAozBJZXet6gC5S3sQGYbxqyFN3Q.jpg",
-            "date_modified": "2026-12-20T15:42:59.000Z",
             "author": {
                 "name": "Halab Today TV قناة حلب اليوم"
             }
