@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 27 Dec 2026 06:24:16 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 06:47:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الجيش الإسرائيلي: إنذار بالإخلاء لسكان مبنى في قرية النبي شيت في البقاع شرقي…]]></title>
+            <link>https://t.me/aljazeeraBrk/251657</link>
+            <guid isPermaLink="false">3643db6b1303920ccdb2a7138f6db80ed15b0f308a3f39ac2284955f8b38586d</guid>
+            <pubDate>Sun, 27 Dec 2026 06:36:02 GMT</pubDate>
+            <description><![CDATA[الجيش الإسرائيلي: إنذار بالإخلاء لسكان مبنى في قرية النبي شيت في البقاع شرقي لبنان]]></description>
+            <content:encoded><![CDATA[الجيش الإسرائيلي: إنذار بالإخلاء لسكان مبنى في قرية النبي شيت في البقاع شرقي لبنان]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[إذاعة الجيش الإسرائيلي: أوامر لقواتنا في جنوب لبنان بالاستعداد والاستنفار تحسبا…]]></title>
             <link>https://t.me/aljazeeraBrk/251656</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 26 Dec 2026 06:22:02 GMT</pubDate>
             <description><![CDATA[وزير الخارجية السوداني للجزيرة: العدوان الإثيوبي على أراضينا باستخدام المليشيا الإرهابية إعلان حرب على السودان]]></description>
             <content:encoded><![CDATA[وزير الخارجية السوداني للجزيرة: العدوان الإثيوبي على أراضينا باستخدام المليشيا الإرهابية إعلان حرب على السودان]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مستشفى شهداء الأقصى: إصابة امرأة مسنة برصاص قوات الاحتلال شرقي مدينة دير البلح…]]></title>
-            <link>https://t.me/aljazeeraBrk/251457</link>
-            <guid isPermaLink="false">29bd93e171b16fe3a932fc4511a3a3b5469fdeca35f0cd952efb4dd65ed79a7d</guid>
-            <pubDate>Sat, 26 Dec 2026 05:56:02 GMT</pubDate>
-            <description><![CDATA[مستشفى شهداء الأقصى: إصابة امرأة مسنة برصاص قوات الاحتلال شرقي مدينة دير البلح وسط قطاع غزة]]></description>
-            <content:encoded><![CDATA[مستشفى شهداء الأقصى: إصابة امرأة مسنة برصاص قوات الاحتلال شرقي مدينة دير البلح وسط قطاع غزة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
