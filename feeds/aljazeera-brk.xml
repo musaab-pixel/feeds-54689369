@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 27 Dec 2026 10:51:20 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 11:02:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مصدر في الجيش السوداني للجزيرة: دمرنا منظومة رادار في محور النيل الأزرق بضربة…]]></title>
+            <link>https://t.me/aljazeeraBrk/251706</link>
+            <guid isPermaLink="false">868aaf05c77cfc4b70be97fde4f58abea3fd49a3ec8fef6de22d479f7fb584cf</guid>
+            <pubDate>Sun, 27 Dec 2026 10:57:02 GMT</pubDate>
+            <description><![CDATA[مصدر في الجيش السوداني للجزيرة: دمرنا منظومة رادار في محور النيل الأزرق بضربة جوية]]></description>
+            <content:encoded><![CDATA[مصدر في الجيش السوداني للجزيرة: دمرنا منظومة رادار في محور النيل الأزرق بضربة جوية]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وزير الخارجية الأفغاني للجزيرة: عودة ملايين اللاجئين عبء ثقيل على أفغانستان…]]></title>
             <link>https://t.me/aljazeeraBrk/251704</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 26 Dec 2026 12:32:02 GMT</pubDate>
             <description><![CDATA[النائبة اللبنانية بولا يعقوبيان للجزيرة: لا يمكن لأي بلد أن يحتمل وجود سلاح خارج سيطرة حكومته]]></description>
             <content:encoded><![CDATA[النائبة اللبنانية بولا يعقوبيان للجزيرة: لا يمكن لأي بلد أن يحتمل وجود سلاح خارج سيطرة حكومته]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[النائبة اللبنانية بولا يعقوبيان للجزيرة: ما يشهده الشارع اللبناني اليوم مرتبط…]]></title>
-            <link>https://t.me/aljazeeraBrk/251506</link>
-            <guid isPermaLink="false">16273b9e5b85230064a2023ec4a58985b8b054ffb37513bace1622e8b3e2548a</guid>
-            <pubDate>Sat, 26 Dec 2026 12:30:02 GMT</pubDate>
-            <description><![CDATA[النائبة اللبنانية بولا يعقوبيان للجزيرة: ما يشهده الشارع اللبناني اليوم مرتبط بالأجندة الإيرانية]]></description>
-            <content:encoded><![CDATA[النائبة اللبنانية بولا يعقوبيان للجزيرة: ما يشهده الشارع اللبناني اليوم مرتبط بالأجندة الإيرانية]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
