@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Sun, 27 Dec 2026 03:41:58 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 03:53:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مستشفى المعمداني: استشهاد طفل ومصابون في قصف إسرائيلي على حي الزيتون شرقي غزة…]]></title>
+            <link>https://t.me/aljazeeraBrk/251645</link>
+            <guid isPermaLink="false">0fa60bfb132b28a1423930e0071dea8d6380da2e5506305e59378494841681c3</guid>
+            <pubDate>Sun, 27 Dec 2026 03:44:02 GMT</pubDate>
+            <description><![CDATA[مستشفى المعمداني: استشهاد طفل ومصابون في قصف إسرائيلي على حي الزيتون شرقي غزة فجر اليوم الأحد]]></description>
+            <content:encoded><![CDATA[مستشفى المعمداني: استشهاد طفل ومصابون في قصف إسرائيلي على حي الزيتون شرقي غزة فجر اليوم الأحد]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القوات الحكومية اليمنية: غارات على مواقع الحوثيين في جبهات تعز ويعطب وتدمير…]]></title>
             <link>https://t.me/aljazeeraBrk/251643</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Fri, 25 Dec 2026 16:26:02 GMT</pubDate>
             <description><![CDATA[الخارجية الكويتية: الاعتداءات باستخدام طائرات مسيرة من الأراضي العراقية انتهاك صارخ لسيادة الكويت]]></description>
             <content:encoded><![CDATA[الخارجية الكويتية: الاعتداءات باستخدام طائرات مسيرة من الأراضي العراقية انتهاك صارخ لسيادة الكويت]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الخارجية الكويتية: ندين الاعتداءات التي شنتها جماعات مسلحة من الأراضي العراقية…]]></title>
-            <link>https://t.me/aljazeeraBrk/251398</link>
-            <guid isPermaLink="false">1224fa27a4352dc38a8069cccbb31c3fd1014994dc6ccf7cd4ef6dcb3a4844ee</guid>
-            <pubDate>Fri, 25 Dec 2026 16:25:02 GMT</pubDate>
-            <description><![CDATA[الخارجية الكويتية: ندين الاعتداءات التي شنتها جماعات مسلحة من الأراضي العراقية على البلاد مساء أمس]]></description>
-            <content:encoded><![CDATA[الخارجية الكويتية: ندين الاعتداءات التي شنتها جماعات مسلحة من الأراضي العراقية على البلاد مساء أمس]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
