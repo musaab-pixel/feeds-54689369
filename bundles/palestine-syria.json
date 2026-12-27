@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "61e756aa7e521f7d9214d2dc05c08ee9613a84de2269c42c95dfc0d3f93ab57f",
+            "content_html": "الجيش اللبناني: أعدنا فتح طريق المطار بعدما قطعه المحتجون بالإطارات المشتعلة",
+            "url": "https://t.me/aljazeeraBrk/251756",
+            "title": "الجيش اللبناني: أعدنا فتح طريق المطار بعدما قطعه المحتجون بالإطارات المشتعلة",
+            "summary": "الجيش اللبناني: أعدنا فتح طريق المطار بعدما قطعه المحتجون بالإطارات المشتعلة",
+            "date_modified": "2026-12-27T17:40:02.000Z",
+            "author": {
+                "name": "الجزيرة عاجل"
+            }
+        },
+        {
             "id": "03225f87adac4f7be45304ab0512feb1790136489f41583f61e73405d0bf95b2",
             "content_html": "الناطق باسم القائد العام للقوات المسلحة العراقية: لن نسمح بعرقلة المسار الإصلاحي الذي يتبناه رئيس الوزراء",
             "url": "https://t.me/aljazeeraBrk/251755",
@@ -1626,18 +1637,6 @@
             "summary": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29B88.png')\"><b>⛈</b></i>حالة الطقس في سوريا 27-12-2026<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
             "image": "https://cdn4.telesco.pe/file/trj5zFNFfaNTL8UGtZ0gkDCaLlQNnEDvbchSt5wqbYW3GWZjp-gCBgWhNkYVypRol6NSBIwpntG-L_-gOkVuIgyx7d0AgWP6SMMA5LlR3XLxM3e1lfDzcLp4Rwy9ysJ8AvDw06-tsTH4HrWSu_mol0FG4XOP6UcoN0vgUiskbA7Tx7KUWKrQAdNd773aLvkaoReJWGaTvJ4kCvJBroxw4Gw3iBJlcPTNOU6OZ_s1pnLQGpq_ASQkiBk9GJG2PwUZ0so0KnhGB1xO1hihpVgoa0iv3XqhYZJcF9J51zAbJTCbVGQ6ajjwS7ZZK3FFHQmv-34ixiwQkY9vTF9bC1cD4Q.jpg",
             "date_modified": "2026-12-27T05:28:57.000Z",
-            "author": {
-                "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "44b7e163a7426cd1f7b947fb3d496be79ea5408d431027f3f6ca613d574d63cf",
-            "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b>وزارة الدفاع:</b><br><br>مديرية شؤون الجرحى تسيّر رحلة عمرة جديدة لـ 120 مصابًا من جرحى الجيش العربي السوري وذلك استمراراً لحملة \"أهل الوفاء\" ضمن برامج الرعاية والدعم المقدمة لهم وفاء لتضحياتهم<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
-            "url": "https://t.me/HalabTodayTV/144439",
-            "title": "وزارة الدفاع: مديرية شؤون الجرحى تسيّر رحلة عمرة جديدة لـ 120 مصابًا من جرحى…",
-            "summary": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b>وزارة الدفاع:</b><br><br>مديرية شؤون الجرحى تسيّر رحلة عمرة جديدة لـ 120 مصابًا من جرحى الجيش العربي السوري وذلك استمراراً لحملة \"أهل الوفاء\" ضمن برامج الرعاية والدعم المقدمة لهم وفاء لتضحياتهم<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a></div>",
-            "image": "https://cdn4.telesco.pe/file/I-uSBEZ4gCS3yA9YlqKr9xgj5UQF86CIrWsVzJon7wLP8JbMvF0zjBtF8ga6pSEbyKDFWqARbV29vRDQGqI8VhQget4cSaXfVVHiubAKT1-1dJZuPpCAcWrdkTZOqp7Rq58x45Se1eSTsWsfjBSfTBmcCILYxO5ijpP7l7_aEbt9iwZazQPGZTlWHYCBL0I7JXq4g_zloIKRbuU9GAQ3kQkgSSl86_m2F4GBmKiChWmpfdTOKM4uRXfBodPLaIddpDpBA8yWkZFPF5qzCfmUfKo1wVqE_5Wa_Z_3T9hJ2Le2tgbVUxdIFD3pF9qKYDGPmh3kxmjij6Jvh9v9o1sd8w.jpg",
-            "date_modified": "2026-12-27T05:18:14.000Z",
             "author": {
                 "name": "Halab Today TV قناة حلب اليوم"
             }
