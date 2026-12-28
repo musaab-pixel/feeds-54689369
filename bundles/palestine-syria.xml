@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Mon, 28 Dec 2026 21:10:32 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 21:37:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الصحة الفلسطينية: استشهاد فتى برصاص الاحتلال خلال اقتحام طوباس شمال الضفة…]]></title>
+            <link>https://t.me/aljazeeraBrk/252062</link>
+            <guid isPermaLink="false">21d8f9f2090d93d3f2ac20cdd1dcf1284aed968f93124b8783fdebd452c0e695</guid>
+            <pubDate>Mon, 28 Dec 2026 21:25:02 GMT</pubDate>
+            <description><![CDATA[الصحة الفلسطينية: استشهاد فتى برصاص الاحتلال خلال اقتحام طوباس شمال الضفة الغربية واحتجاز جثمانه]]></description>
+            <content:encoded><![CDATA[الصحة الفلسطينية: استشهاد فتى برصاص الاحتلال خلال اقتحام طوباس شمال الضفة الغربية واحتجاز جثمانه]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مندوب السودان بالأمم المتحدة: طلبنا اجتماع مجلس الأمن للفت الانتباه إلى…]]></title>
             <link>https://t.me/aljazeeraBrk/252061</link>
@@ -1383,15 +1392,6 @@
             <pubDate>Mon, 28 Dec 2026 13:16:02 GMT</pubDate>
             <description><![CDATA[زعيم الديمقراطيين بمجلس الشيوخ الأمريكي: لم تتم استشارتي ولا استشارة الكونغرس قبل شن الضربات على كوبا]]></description>
             <content:encoded><![CDATA[زعيم الديمقراطيين بمجلس الشيوخ الأمريكي: لم تتم استشارتي ولا استشارة الكونغرس قبل شن الضربات على كوبا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[زعيم الديمقراطيين بمجلس الشيوخ الأمريكي: مغامرات ترمب العسكرية أوصلتنا إلى…]]></title>
-            <link>https://t.me/aljazeeraBrk/251933</link>
-            <guid isPermaLink="false">606844b59c92bbca745b4912fd0825d1772eda3a529dfefee4803b786d59832f</guid>
-            <pubDate>Mon, 28 Dec 2026 13:15:02 GMT</pubDate>
-            <description><![CDATA[زعيم الديمقراطيين بمجلس الشيوخ الأمريكي: مغامرات ترمب العسكرية أوصلتنا إلى مهاجمة دولة مجاورة دون تقديم مبرر]]></description>
-            <content:encoded><![CDATA[زعيم الديمقراطيين بمجلس الشيوخ الأمريكي: مغامرات ترمب العسكرية أوصلتنا إلى مهاجمة دولة مجاورة دون تقديم مبرر]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>

@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 28 Dec 2026 21:10:32 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 21:37:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[الصحة الفلسطينية: استشهاد فتى برصاص الاحتلال خلال اقتحام طوباس شمال الضفة…]]></title>
+            <link>https://t.me/aljazeeraBrk/252062</link>
+            <guid isPermaLink="false">21d8f9f2090d93d3f2ac20cdd1dcf1284aed968f93124b8783fdebd452c0e695</guid>
+            <pubDate>Mon, 28 Dec 2026 21:25:02 GMT</pubDate>
+            <description><![CDATA[الصحة الفلسطينية: استشهاد فتى برصاص الاحتلال خلال اقتحام طوباس شمال الضفة الغربية واحتجاز جثمانه]]></description>
+            <content:encoded><![CDATA[الصحة الفلسطينية: استشهاد فتى برصاص الاحتلال خلال اقتحام طوباس شمال الضفة الغربية واحتجاز جثمانه]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[مندوب السودان بالأمم المتحدة: طلبنا اجتماع مجلس الأمن للفت الانتباه إلى…]]></title>
             <link>https://t.me/aljazeeraBrk/252061</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 28 Dec 2026 08:59:02 GMT</pubDate>
             <description><![CDATA[سفير كوبا لدى قطر للجزيرة: نرفض سيطرة الولايات المتحدة على بلدنا]]></description>
             <content:encoded><![CDATA[سفير كوبا لدى قطر للجزيرة: نرفض سيطرة الولايات المتحدة على بلدنا]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[سفير كوبا لدى قطر للجزيرة: الهجوم الأمريكي على بلدنا انتهاك للقانون الدولي]]></title>
-            <link>https://t.me/aljazeeraBrk/251862</link>
-            <guid isPermaLink="false">02a1b8962cf99e283044b5aaf73ccfa793ea994f79fda65f1baf1ec3fdb1470a</guid>
-            <pubDate>Mon, 28 Dec 2026 08:58:02 GMT</pubDate>
-            <description><![CDATA[سفير كوبا لدى قطر للجزيرة: الهجوم الأمريكي على بلدنا انتهاك للقانون الدولي]]></description>
-            <content:encoded><![CDATA[سفير كوبا لدى قطر للجزيرة: الهجوم الأمريكي على بلدنا انتهاك للقانون الدولي]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
