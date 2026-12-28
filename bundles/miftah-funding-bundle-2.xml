@@ -4,10 +4,17 @@
         <title>Miftah Funding Bundle 2</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "Miftah Funding Bundle 2" (type: bundle)</description>
-        <lastBuildDate>Sat, 26 Dec 2026 21:29:54 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 13:30:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[More about «Federal Presidency 2027: Ignazio Cassis in Ticino for celebrations»]]></title>
+            <link>https://www.eda.admin.ch/en/presidency-2027</link>
+            <guid isPermaLink="false">70de42719c51cf6793a0f329a465322df5acb555e5244828f6b6c09ea0d4385c</guid>
+            <pubDate>Mon, 28 Dec 2026 13:30:03 GMT</pubDate>
+            <enclosure url="https://prod-edach-hcms-sdweb.imgix.net/dam/en/sd-web/rZAX0jSgdgKA/cassis-chiesa-bellinzona.jpg?rect=0%2C0%2C1920%2C1080&amp;w=1024&amp;auto=format" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[More about «Joint statement on the protection of humanitarian personnel»]]></title>
             <link>https://www.eda.admin.ch/en/joint-statement-on-the-protection-of-humanitarian-personnel</link>
@@ -7929,13 +7936,6 @@ taken in these projects is growing.</p>
             <description><![CDATA[The fight for democracy and climate justice is inseparable. While philanthropy often approaches attacks on democracy and climate injustice as separate issues, Urgent Action Fund recognizes that neither can be effectively addressed in isolation.]]></description>
             <content:encoded><![CDATA[The fight for democracy and climate justice is inseparable. While philanthropy often approaches attacks on democracy and climate injustice as separate issues, Urgent Action Fund recognizes that neither can be effectively addressed in isolation.]]></content:encoded>
             <author>socialmedia</author>
-        </item>
-        <item>
-            <title><![CDATA[How violence affects women’s mental health during war and conflict]]></title>
-            <link>https://kvinnatillkvinna.org/2026/11/16/how-violence-affects-womens-mental-health-during-war-and-conflict/</link>
-            <guid isPermaLink="false">1408b10de8f5b7a31cf8bfab852a2a4448cc4579fc141b99a9e084f8931c2db7</guid>
-            <pubDate>Mon, 16 Nov 2026 12:52:09 GMT</pubDate>
-            <author>Hanna</author>
         </item>
     </channel>
 </rss>

@@ -5,6 +5,13 @@
     "description": "RSS Factory feed \"Miftah Funding Bundle 2\" (type: bundle)",
     "items": [
         {
+            "id": "70de42719c51cf6793a0f329a465322df5acb555e5244828f6b6c09ea0d4385c",
+            "url": "https://www.eda.admin.ch/en/presidency-2027",
+            "title": "More about «Federal Presidency 2027: Ignazio Cassis in Ticino for celebrations»",
+            "image": "https://prod-edach-hcms-sdweb.imgix.net/dam/en/sd-web/rZAX0jSgdgKA/cassis-chiesa-bellinzona.jpg?rect=0%2C0%2C1920%2C1080&w=1024&auto=format",
+            "date_modified": "2026-12-28T13:30:03.793Z"
+        },
+        {
             "id": "e4d8ef67aefe788805e34360427fd9134d918a15a713a46dbee9c86be306195c",
             "url": "https://www.eda.admin.ch/en/joint-statement-on-the-protection-of-humanitarian-personnel",
             "title": "More about «Joint statement on the protection of humanitarian personnel»",
@@ -870,15 +877,6 @@
             "date_modified": "2026-11-16T14:44:22.000Z",
             "author": {
                 "name": "socialmedia"
-            }
-        },
-        {
-            "id": "1408b10de8f5b7a31cf8bfab852a2a4448cc4579fc141b99a9e084f8931c2db7",
-            "url": "https://kvinnatillkvinna.org/2026/11/16/how-violence-affects-womens-mental-health-during-war-and-conflict/",
-            "title": "How violence affects women’s mental health during war and conflict",
-            "date_modified": "2026-11-16T12:52:09.000Z",
-            "author": {
-                "name": "Hanna"
             }
         }
     ]

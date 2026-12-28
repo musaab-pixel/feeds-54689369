@@ -5,6 +5,13 @@
     "description": "RSS Factory feed \"eda.admin.ch\" (type: website)",
     "items": [
         {
+            "id": "70de42719c51cf6793a0f329a465322df5acb555e5244828f6b6c09ea0d4385c",
+            "url": "https://www.eda.admin.ch/en/presidency-2027",
+            "title": "More about «Federal Presidency 2027: Ignazio Cassis in Ticino for celebrations»",
+            "image": "https://prod-edach-hcms-sdweb.imgix.net/dam/en/sd-web/rZAX0jSgdgKA/cassis-chiesa-bellinzona.jpg?rect=0%2C0%2C1920%2C1080&w=1024&auto=format",
+            "date_modified": "2026-12-28T13:30:03.793Z"
+        },
+        {
             "id": "e4d8ef67aefe788805e34360427fd9134d918a15a713a46dbee9c86be306195c",
             "url": "https://www.eda.admin.ch/en/joint-statement-on-the-protection-of-humanitarian-personnel",
             "title": "More about «Joint statement on the protection of humanitarian personnel»",
