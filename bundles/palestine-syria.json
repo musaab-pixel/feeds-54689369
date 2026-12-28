@@ -5,6 +5,18 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "c91d492c99c353f2d216c742ce72d5e605806c69013acb4abf2eb5ccf98c6d83",
+            "content_html": "<b>قوى الأمن الداخلي:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i> تفكيك عصابة متخصصة بسرقة الدراجات النارية في اللاذقية وإلقاء القبض على أفرادها الثلاثة<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>كشفت التحقيقات عن تورط الموقوفين بسرقة نحو 25 دراجة نارية كما ضُبطت بحوزتهم كمية من قطع الغيار ومعدات قطع وتفكيك<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "url": "https://t.me/HalabTodayTV/144532",
+            "title": "قوى الأمن الداخلي: 📌 تفكيك عصابة متخصصة بسرقة الدراجات النارية في اللاذقية…",
+            "summary": "<b>قوى الأمن الداخلي:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i> تفكيك عصابة متخصصة بسرقة الدراجات النارية في اللاذقية وإلقاء القبض على أفرادها الثلاثة<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>كشفت التحقيقات عن تورط الموقوفين بسرقة نحو 25 دراجة نارية كما ضُبطت بحوزتهم كمية من قطع الغيار ومعدات قطع وتفكيك<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "image": "https://cdn4.telesco.pe/file/MNktHXQn_BpLh8ZIj93ie9kumN3VwKezL15SO_DIF8C9kq6FFJtyNOFGdf-qeE-zmRhgMGnn0w_op5mL1Mtv0sAHvAMtVi1VU487UaiamaQ2bdiW65AZYvuMBAWnAJZ9Negj9ayMuC0-SddDOxLvRcI6csWDv-43hejwTOi41sN1ylRq9CgEQDTgE0CU2ceVIGd4C2rrbYMYJSu851pJDFDDoqVvrmvGLaurRNkKuYt-FeJNWEgW-tIRtcXEdIMMenN1FRBGDMZPEWb7k036UyQ7UAJ0YDJmhtCtWrv83-xBkXF2vxn_ILWlWVQQh4p_c8DPEvZceoM3v71-zDok4w.jpg",
+            "date_modified": "2026-12-28T18:44:33.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
             "id": "4b4d573916db5949351361304f4cfc367b00b64db19daacca619f97c7ff61874",
             "content_html": "ترمب: الهجوم على كوبا حظي بتأييد واسع داخل الولايات المتحدة لا سيما في أوساط الجالية ذات الأصول اللاتينية",
             "url": "https://t.me/aljazeeraBrk/252058",
@@ -1628,17 +1640,6 @@
             "title": "الرئاسة الفلسطينية: حكومة آيزنكوت أقرت وبحثت إنشاء حوالي 10483 وحدة استيطانية…",
             "summary": "الرئاسة الفلسطينية: حكومة آيزنكوت أقرت وبحثت إنشاء حوالي 10483 وحدة استيطانية في الضفة الغربية",
             "date_modified": "2026-12-28T12:55:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
-            }
-        },
-        {
-            "id": "88e0ae3038003cdf19bdc84854a2dcdea7a34e7ae168655407d29768aff1f3b9",
-            "content_html": "الرئاسة الفلسطينية: حكومة إسرائيل الحالية تواصل التصعيد ضد الفلسطينيين ما أسفر عن 110 شهداء في الضفة وغزة",
-            "url": "https://t.me/aljazeeraBrk/251927",
-            "title": "الرئاسة الفلسطينية: حكومة إسرائيل الحالية تواصل التصعيد ضد الفلسطينيين ما أسفر…",
-            "summary": "الرئاسة الفلسطينية: حكومة إسرائيل الحالية تواصل التصعيد ضد الفلسطينيين ما أسفر عن 110 شهداء في الضفة وغزة",
-            "date_modified": "2026-12-28T12:53:02.000Z",
             "author": {
                 "name": "الجزيرة عاجل"
             }
