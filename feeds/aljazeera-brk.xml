@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 28 Dec 2026 16:16:34 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 16:28:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[ترمب: كوبا كانت لديها معدات متطورة بشكل مثير للدهشة وربما حصلوا على الكثير منها…]]></title>
+            <link>https://t.me/aljazeeraBrk/252033</link>
+            <guid isPermaLink="false">fa45050b0d2dbe065a5431213207d0c1f040a02a1a42c9c39362735e1c58a88b</guid>
+            <pubDate>Mon, 28 Dec 2026 16:16:02 GMT</pubDate>
+            <description><![CDATA[ترمب: كوبا كانت لديها معدات متطورة بشكل مثير للدهشة وربما حصلوا على الكثير منها كما صنعت بعض المعدات]]></description>
+            <content:encoded><![CDATA[ترمب: كوبا كانت لديها معدات متطورة بشكل مثير للدهشة وربما حصلوا على الكثير منها كما صنعت بعض المعدات]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[ترمب: لم يكن بوسعنا السماح لكوبا بامتلاك تلك الأسلحة ولذلك دمرناها وقد حققت…]]></title>
             <link>https://t.me/aljazeeraBrk/252032</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 28 Dec 2026 06:20:02 GMT</pubDate>
             <description><![CDATA[مراسلة الجزيرة: مستوطنون يقتحمون محيط منازل فلسطينيين بقرية المزرعة الشرقية في رام الله ويسرقون عشرات المواشي]]></description>
             <content:encoded><![CDATA[مراسلة الجزيرة: مستوطنون يقتحمون محيط منازل فلسطينيين بقرية المزرعة الشرقية في رام الله ويسرقون عشرات المواشي]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[مراسلة الجزيرة: مواجهات بين فلسطينيين ومستوطنين تحميهم قوات الاحتلال في قرية…]]></title>
-            <link>https://t.me/aljazeeraBrk/251833</link>
-            <guid isPermaLink="false">eb595b6c125d1dc53a5cca81581e735bba8ed058a38281266a867264956bd471</guid>
-            <pubDate>Mon, 28 Dec 2026 06:18:02 GMT</pubDate>
-            <description><![CDATA[مراسلة الجزيرة: مواجهات بين فلسطينيين ومستوطنين تحميهم قوات الاحتلال في قرية المزرعة الشرقية شرق رام الله]]></description>
-            <content:encoded><![CDATA[مراسلة الجزيرة: مواجهات بين فلسطينيين ومستوطنين تحميهم قوات الاحتلال في قرية المزرعة الشرقية شرق رام الله]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
