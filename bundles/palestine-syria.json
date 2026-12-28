@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"فلسطينيو سوريا — كل المصادر (All Sources)\" (type: bundle)",
     "items": [
         {
+            "id": "f23867c747d64493fa39c754d2d49a59a48b6c5d11f8ece4283096b9b7370cb4",
+            "content_html": "<b>وزارة الزراعة:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>نحذّر المزارعين وأصحاب الأراضي الزراعية القريبة من مجرى نهر الفرات في محافظتي الرقّة ودير الزور من احتمال ارتفاع منسوب المياه<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>ندعو إلى اتّخاذ الاحتياطات اللازمة وإخلاء الأراضي المنخفضة والمناطق القريبة من مجرى النهر من الآليّات والمعدّات والمستلزمات الزراعية وإبعاد المواشي عنها<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>ندعو إلى توخّي الحيطة والحذر وتجنّب الاقتراب من ضفاف النهر ومتابعة التنبيهات الصادرة عن الجهات المعنيّة والتقيّد بالإرشادات الوقائية<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "url": "https://t.me/HalabTodayTV/144491",
+            "title": "وزارة الزراعة: 📌نحذّر المزارعين وأصحاب الأراضي الزراعية القريبة من مجرى نهر…",
+            "summary": "<b>وزارة الزراعة:</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>نحذّر المزارعين وأصحاب الأراضي الزراعية القريبة من مجرى نهر الفرات في محافظتي الرقّة ودير الزور من احتمال ارتفاع منسوب المياه<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>ندعو إلى اتّخاذ الاحتياطات اللازمة وإخلاء الأراضي المنخفضة والمناطق القريبة من مجرى النهر من الآليّات والمعدّات والمستلزمات الزراعية وإبعاد المواشي عنها<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i>ندعو إلى توخّي الحيطة والحذر وتجنّب الاقتراب من ضفاف النهر ومتابعة التنبيهات الصادرة عن الجهات المعنيّة والتقيّد بالإرشادات الوقائية<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/HalabTodayTV\" target=\"_blank\">@HalabTodayTV</a>",
+            "date_modified": "2026-12-28T05:23:57.000Z",
+            "author": {
+                "name": "Halab Today TV قناة حلب اليوم"
+            }
+        },
+        {
             "id": "41681482b4215342812a608f6fa7bd7516a5de81104051c559126681b4582675",
             "content_html": "سلطات زابوروجيا الأوكرانية: مقتل 4 أشخاص وإصابة 5 آخرين في هجمات روسية على مدينة زابوروجيا ومحيطها",
             "url": "https://t.me/aljazeeraBrk/251829",
@@ -1628,17 +1639,6 @@
             "date_modified": "2026-12-27T11:48:59.000Z",
             "author": {
                 "name": "Halab Today TV قناة حلب اليوم"
-            }
-        },
-        {
-            "id": "2607f149b6f98ae9f84670c06079964bf986a7958e90beaf409adce1a9dabc1c",
-            "content_html": "وزارة الصحة بغزة: نطلق نداء استغاثة عاجلا للمجتمع الدولي للتدخل الفوري وإدخال مستلزمات الصيانة للمولدات",
-            "url": "https://t.me/aljazeeraBrk/251712",
-            "title": "وزارة الصحة بغزة: نطلق نداء استغاثة عاجلا للمجتمع الدولي للتدخل الفوري وإدخال…",
-            "summary": "وزارة الصحة بغزة: نطلق نداء استغاثة عاجلا للمجتمع الدولي للتدخل الفوري وإدخال مستلزمات الصيانة للمولدات",
-            "date_modified": "2026-12-27T11:42:02.000Z",
-            "author": {
-                "name": "الجزيرة عاجل"
             }
         }
     ]
