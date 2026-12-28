@@ -5,6 +5,39 @@
     "description": "RSS Factory feed \"bosch-stiftung.de\" (type: native)",
     "items": [
         {
+            "id": "cc534c565cffac603679096c38e172160536d545a4f0555c04cc336b09b560ff",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Werkstudent für den Bereich Personal (m/w/div.)</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>palasthotel</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-28T08:11:56+01:00\" title=\"Montag, 28 Dezember 2026 - 08:11\" class=\"datetime\">Mo. 28 Dez 2026 - 08:11</time>\n</span>\n",
+            "url": "https://bosch-stiftung.de/karriere/werkstudent-fuer-den-bereich-personal-mwdiv",
+            "title": "Werkstudent für den Bereich Personal (m/w/div.)",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Werkstudent für den Bereich Personal (m/w/div.)</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>palasthotel</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-28T08:11:56+01:00\" title=\"Montag, 28 Dezember 2026 - 08:11\" class=\"datetime\">Mo. 28 Dez 2026 - 08:11</time>\n</span>\n",
+            "date_modified": "2026-12-28T07:11:56.000Z",
+            "author": {
+                "name": "palasthotel"
+            }
+        },
+        {
+            "id": "5791aa298cb1799223cf3cceebe5b893f94413acc356cb8b2526b9e578fc8fc5",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Werkstudent für das Thema Demokratie (w/m/div.)</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>palasthotel</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-28T08:11:56+01:00\" title=\"Montag, 28 Dezember 2026 - 08:11\" class=\"datetime\">Mo. 28 Dez 2026 - 08:11</time>\n</span>\n",
+            "url": "https://bosch-stiftung.de/karriere/werkstudent-fuer-das-thema-demokratie-wmdiv-0",
+            "title": "Werkstudent für das Thema Demokratie (w/m/div.)",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Werkstudent für das Thema Demokratie (w/m/div.)</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>palasthotel</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-28T08:11:56+01:00\" title=\"Montag, 28 Dezember 2026 - 08:11\" class=\"datetime\">Mo. 28 Dez 2026 - 08:11</time>\n</span>\n",
+            "date_modified": "2026-12-28T07:11:56.000Z",
+            "author": {
+                "name": "palasthotel"
+            }
+        },
+        {
+            "id": "fac570832f4e0b5a1e0df1d5c24facd83131892d324aecd202015fc50e649f09",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Human Resources</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>palasthotel</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-28T08:11:56+01:00\" title=\"Montag, 28 Dezember 2026 - 08:11\" class=\"datetime\">Mo. 28 Dez 2026 - 08:11</time>\n</span>\n",
+            "url": "https://bosch-stiftung.de/karriere/freiwilliges-praktikum-fuer-absolventen-wmdiv-fuer-den-bereich-human-resources",
+            "title": "Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Human Resources",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Human Resources</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>palasthotel</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-28T08:11:56+01:00\" title=\"Montag, 28 Dezember 2026 - 08:11\" class=\"datetime\">Mo. 28 Dez 2026 - 08:11</time>\n</span>\n",
+            "date_modified": "2026-12-28T07:11:56.000Z",
+            "author": {
+                "name": "palasthotel"
+            }
+        },
+        {
             "id": "9deb4ed1144c55aaab8a1f81a1e38e048979b7bae75be2d10108e391e4aabd24",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Was uns 2026 Mut gemacht hat</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>Claudia Hagen</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-17T10:35:11+01:00\" title=\"Donnerstag, 17 Dezember 2026 - 10:35\" class=\"datetime\">Do. 17 Dez 2026 - 10:35</time>\n</span>\n",
             "url": "https://bosch-stiftung.de/story/was-uns-2026-mut-gemacht-hat",
