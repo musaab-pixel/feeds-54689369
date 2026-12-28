@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Mon, 28 Dec 2026 00:03:57 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 00:27:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[وسائل إعلام إسرائيلية عن الجيش: لم نشن غارات على الضاحية الجنوبية لبيروت]]></title>
+            <link>https://t.me/aljazeeraBrk/251812</link>
+            <guid isPermaLink="false">352e13c0947725f278e8b2ad1e2af5546a31f1bf9a3d887564467277893bdf73</guid>
+            <pubDate>Mon, 28 Dec 2026 00:17:02 GMT</pubDate>
+            <description><![CDATA[وسائل إعلام إسرائيلية عن الجيش: لم نشن غارات على الضاحية الجنوبية لبيروت]]></description>
+            <content:encoded><![CDATA[وسائل إعلام إسرائيلية عن الجيش: لم نشن غارات على الضاحية الجنوبية لبيروت]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[القناة ١٢ الإسرائيلية عن مصدر عسكري: لم تكن هناك غارة للجيش الإسرائيلي في منطقة…]]></title>
             <link>https://t.me/aljazeeraBrk/251811</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Sat, 26 Dec 2026 20:19:03 GMT</pubDate>
             <description><![CDATA[موقع واللا: حالة تأهب مرتفعة في قيادة المنطقة الشمالية في الجيش الإسرائيلي]]></description>
             <content:encoded><![CDATA[موقع واللا: حالة تأهب مرتفعة في قيادة المنطقة الشمالية في الجيش الإسرائيلي]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[هيئة البث الإسرائيلية عن مصدر عسكري: الاستهداف في لبنان تم بذخائر دقيقة بعد…]]></title>
-            <link>https://t.me/aljazeeraBrk/251612</link>
-            <guid isPermaLink="false">904eca04b3b7fcc125edf354b18669c047219ccd8bbfe3025e9dc0c68a5c0adc</guid>
-            <pubDate>Sat, 26 Dec 2026 20:13:02 GMT</pubDate>
-            <description><![CDATA[هيئة البث الإسرائيلية عن مصدر عسكري: الاستهداف في لبنان تم بذخائر دقيقة بعد توفر فرصة لتنفيذه]]></description>
-            <content:encoded><![CDATA[هيئة البث الإسرائيلية عن مصدر عسكري: الاستهداف في لبنان تم بذخائر دقيقة بعد توفر فرصة لتنفيذه]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
