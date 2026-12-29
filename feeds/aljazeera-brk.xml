@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 29 Dec 2026 13:13:10 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 13:24:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسلة الجزيرة: غارتان إسرائيليتان على محيط بلدة محيبيب في قضاء مرجعيون جنوبي…]]></title>
+            <link>https://t.me/aljazeeraBrk/252145</link>
+            <guid isPermaLink="false">aa222d919ca0d92fda1a366879defd94dcf943bc95e7cbb4544525afe01e46dd</guid>
+            <pubDate>Tue, 29 Dec 2026 13:17:02 GMT</pubDate>
+            <description><![CDATA[مراسلة الجزيرة: غارتان إسرائيليتان على محيط بلدة محيبيب في قضاء مرجعيون جنوبي لبنان]]></description>
+            <content:encoded><![CDATA[مراسلة الجزيرة: غارتان إسرائيليتان على محيط بلدة محيبيب في قضاء مرجعيون جنوبي لبنان]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[هيئة عمليات التجارة البحرية البريطانية: تلقينا بلاغا متأخرا عن إصابة ناقلة…]]></title>
             <link>https://t.me/aljazeeraBrk/252144</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 28 Dec 2026 12:33:02 GMT</pubDate>
             <description><![CDATA[رئيسة المكسيك: نعارض بشدة الهجوم العسكري الأمريكي على كوبا وندعو لتجنب تعريض حياة الشعب الكوبي للخطر]]></description>
             <content:encoded><![CDATA[رئيسة المكسيك: نعارض بشدة الهجوم العسكري الأمريكي على كوبا وندعو لتجنب تعريض حياة الشعب الكوبي للخطر]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[رئيسة المكسيك: لا يمكن للقوة أن تحل محل سيادة القانون ولا يمكن للسلاح أن يتغلب…]]></title>
-            <link>https://t.me/aljazeeraBrk/251921</link>
-            <guid isPermaLink="false">d9b91d292ab2494de869dc8450031805df3da49fe56d17f1ed869647527d9bf0</guid>
-            <pubDate>Mon, 28 Dec 2026 12:33:02 GMT</pubDate>
-            <description><![CDATA[رئيسة المكسيك: لا يمكن للقوة أن تحل محل سيادة القانون ولا يمكن للسلاح أن يتغلب على السلام]]></description>
-            <content:encoded><![CDATA[رئيسة المكسيك: لا يمكن للقوة أن تحل محل سيادة القانون ولا يمكن للسلاح أن يتغلب على السلام]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
