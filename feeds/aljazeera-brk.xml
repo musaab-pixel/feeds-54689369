@@ -4,10 +4,19 @@
         <title>الجزيرة عاجل (Telegram)</title>
         <link>https://t.me/s/aljazeeraBrk</link>
         <description>RSS Factory feed "الجزيرة عاجل (Telegram)" (type: telegram)</description>
-        <lastBuildDate>Tue, 29 Dec 2026 13:48:26 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 14:00:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[مراسلة الجزيرة: سلسلة غارات إسرائيلية على محيط بلدتي محيبيب وميس الجبل جنوبي…]]></title>
+            <link>https://t.me/aljazeeraBrk/252150</link>
+            <guid isPermaLink="false">a3ce0d0bcc6bf34e0246aa1b058ce5eb84bb40f97f195b74c56085ee1b8c4108</guid>
+            <pubDate>Tue, 29 Dec 2026 13:51:02 GMT</pubDate>
+            <description><![CDATA[مراسلة الجزيرة: سلسلة غارات إسرائيلية على محيط بلدتي محيبيب وميس الجبل جنوبي لبنان]]></description>
+            <content:encoded><![CDATA[مراسلة الجزيرة: سلسلة غارات إسرائيلية على محيط بلدتي محيبيب وميس الجبل جنوبي لبنان]]></content:encoded>
+            <author>الجزيرة عاجل</author>
+        </item>
         <item>
             <title><![CDATA[وسائل إعلام تابعة لجماعة أنصار الله الحوثيين: غارة جوية تستهدف جامعة تعز فرع…]]></title>
             <link>https://t.me/aljazeeraBrk/252149</link>
@@ -1797,15 +1806,6 @@
             <pubDate>Mon, 28 Dec 2026 12:52:02 GMT</pubDate>
             <description><![CDATA[الرئاسة الفلسطينية: الأفعال تؤكد أن حكومة إسرائيل الحالية تواصل فرض الوقائع والاستيلاء على الأرض الفلسطينية]]></description>
             <content:encoded><![CDATA[الرئاسة الفلسطينية: الأفعال تؤكد أن حكومة إسرائيل الحالية تواصل فرض الوقائع والاستيلاء على الأرض الفلسطينية]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[الرئاسة الفلسطينية: حكومة إسرائيل الحالية تتصرف خلافا لما أعلنته للعالم عن…]]></title>
-            <link>https://t.me/aljazeeraBrk/251926</link>
-            <guid isPermaLink="false">0672681710d7bb67ca4eff8c915f4ff68e3084eb1b07561e28a93b366ec9931b</guid>
-            <pubDate>Mon, 28 Dec 2026 12:52:02 GMT</pubDate>
-            <description><![CDATA[الرئاسة الفلسطينية: حكومة إسرائيل الحالية تتصرف خلافا لما أعلنته للعالم عن نيتها تغيير سياسات الحكومة السابقة]]></description>
-            <content:encoded><![CDATA[الرئاسة الفلسطينية: حكومة إسرائيل الحالية تتصرف خلافا لما أعلنته للعالم عن نيتها تغيير سياسات الحكومة السابقة]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
