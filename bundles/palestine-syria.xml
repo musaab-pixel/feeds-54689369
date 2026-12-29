@@ -4,10 +4,20 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Tue, 29 Dec 2026 17:27:34 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 17:39:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[سانا: ارتفاع منسوب نهر الفرات في الرقة واتساع مجراه نتيجة زيادة تدفق المياه بعد…]]></title>
+            <link>https://t.me/HalabTodayTV/144559</link>
+            <guid isPermaLink="false">a1ac01c7ea6a4ef15557ee6d95cee1f5bb652b13a4266f01bf054a18ea33ed43</guid>
+            <pubDate>Tue, 29 Dec 2026 17:37:31 GMT</pubDate>
+            <description><![CDATA[<b>سانا: </b>ارتفاع منسوب نهر الفرات في الرقة واتساع مجراه نتيجة زيادة تدفق المياه بعد فتح بوابات المفيض<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9187.png')"><b>👇</b></i><br><a href="https://t.me/HalabTodayTV" target="_blank">@HalabTodayTV</a>]]></description>
+            <content:encoded><![CDATA[<b>سانا: </b>ارتفاع منسوب نهر الفرات في الرقة واتساع مجراه نتيجة زيادة تدفق المياه بعد فتح بوابات المفيض<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9187.png')"><b>👇</b></i><br><a href="https://t.me/HalabTodayTV" target="_blank">@HalabTodayTV</a>]]></content:encoded>
+            <author>Halab Today TV قناة حلب اليوم</author>
+            <enclosure url="https://cdn4.telesco.pe/file/QJxekJhJH8bS259rF-KUk2fwFhSUTm4bR3u-gWvdZzSlwhX7UjJAWl_4VJUNQZVGdi0CKUFxJdtvKgXoBl9oPt_FfK6aUJEGMY1vwu0zAxnlQqgDz9-JxlJCwLMndSxTUD-4Iiyb_6hy1l89GwGKNdY18OFHeepYpG--NC5hqQQqSWwF7RIQ2wVfRbZ3QwCe6IoJuq8gu_f9ihPPP-GYgUzwjdbHwvT-4xobGQV1MBAwrT0ihR0bTO2KI1eyPAh2QeWkD2fA2rhXM4s7ZxADlelkQJVUGtHsvA3XSo7BxNvoV6xSv3e1Y7_5oUdPzPY2Bq-8rlQNAy96WsV3Jw4L5g.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[رئيس خلية الإعلام الأمني في العراق: ملف تنظيم السلاح سينتهي قبل يونيو 2027]]></title>
             <link>https://t.me/aljazeeraBrk/252262</link>
@@ -2436,15 +2446,6 @@ function init(){q(document,'.mfx').forEach(function(c){
             <pubDate>Tue, 29 Dec 2026 05:17:02 GMT</pubDate>
             <description><![CDATA[شركة ناقلات القطرية: ناقلتنا للغاز الطبيعي المسال "بو سمرة" تعرضت للإصابة بأجسام مجهولة في مضيق هرمز أمس]]></description>
             <content:encoded><![CDATA[شركة ناقلات القطرية: ناقلتنا للغاز الطبيعي المسال "بو سمرة" تعرضت للإصابة بأجسام مجهولة في مضيق هرمز أمس]]></content:encoded>
-            <author>الجزيرة عاجل</author>
-        </item>
-        <item>
-            <title><![CDATA[بوليتيكو عن مصدر مطلع: ملف كوبا يقع ضمن نطاق مسؤوليات روبيو وليس ضمن اختصاص…]]></title>
-            <link>https://t.me/aljazeeraBrk/252108</link>
-            <guid isPermaLink="false">599b8520676312fa47bc0a64769b9db520310ea7966a1c328027c86e4357f7c9</guid>
-            <pubDate>Tue, 29 Dec 2026 04:41:02 GMT</pubDate>
-            <description><![CDATA[بوليتيكو عن مصدر مطلع: ملف كوبا يقع ضمن نطاق مسؤوليات روبيو وليس ضمن اختصاص نائب الرئيس الأمريكي]]></description>
-            <content:encoded><![CDATA[بوليتيكو عن مصدر مطلع: ملف كوبا يقع ضمن نطاق مسؤوليات روبيو وليس ضمن اختصاص نائب الرئيس الأمريكي]]></content:encoded>
             <author>الجزيرة عاجل</author>
         </item>
     </channel>
