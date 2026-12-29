@@ -4,7 +4,7 @@
         <title>gulbenkian.pt</title>
         <link>https://gulbenkian.pt/en/</link>
         <description>RSS Factory feed "gulbenkian.pt" (type: website)</description>
-        <lastBuildDate>Tue, 29 Dec 2026 06:11:04 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 11:51:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -3520,6 +3520,221 @@ Renata Cristina de Oliveira Maia Zago Mazzoni Marcato, Federal University of Jui
 			
 		</h2>
 <p>E-mail: <a href="/cdn-cgi/l/email-protection#b3d1dcdfc0d2c0d4c6dfd1d6ddd8dad2ddf3d4c6dfd1d6ddd8dad2dd9dc3c7"><span class="__cf_email__" data-cfemail="e684898a95879581938a8483888d8f8788a681938a8483888d8f8788c89692">[email&nbsp;protected]</span></a></p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Dance E se fosse (N)um outro lugar? 29 Jan 2027 / 19:00]]></title>
+            <link>https://gulbenkian.pt/en/agenda/e-se-fosse-num-outro-lugar/</link>
+            <guid isPermaLink="false">49144923a44293f4f5d78e19bcfd3068f3135a00ae56dc8022b6378daacdfa7e</guid>
+            <pubDate>Fri, 29 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[<h2 class="assist">Event Slider</h2>
+<h4 class="assist">Date</h4>
+<ul class="fcg-event-schedule">
+					<li class="fcg-event-schedule__item">
+						<span x-cloak="" x-show="isCancelled()">
+							<span x-bind="sessionStartTime">
+								19:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Cancelled							</span>
+						</span>
+						<span x-cloak="" x-show="isSoldOut()">
+							<span x-bind="sessionStartTime">
+								19:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Sold out							</span>
+						</span>
+						<span x-show="!isSoldOut()">
+															<span x-bind="sessionDuration">
+									Friday, 19:00								</span>
+													</span>
+					</li>
+				</ul>
+<h4 class="assist">Location</h4>
+<p>Calouste Gulbenkian Foundation</p>
+<h4 class="assist">Pricing</h4>
+<p class="tw-mb-3">Ticket collection, subject to room capacity (max. 2 per person):</p>
+<p>In-person – 2 hours before<br>
+Online – 2 days before (Cartão Gulbenkian Mais) and 1 day before (Cartão Gulbenkian), from 10:00.</p>
+<p>“<em>E se fosse (N)um outro lugar?</em> (What if it were somewhere else?) emerges from the collapse of certainties and the vertigo of imagining “tomorrow”.</p>
+<p>This performance is a poetic surrender to the crossroads of creation, to the detours and intervals that displace the body from desire and desire from waiting.</p>
+<p>We dance to dissolve the distance between this place and that other place.</p>
+<p>We dance to bring closer together what we pursue and what persists in finding us.”</p>
+<p>— Catarina Câmara</p>
+<h4 class="fcg-accordion__title tw-flex" id="about-the-project">
+					<svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M240 48l0-16-32 0 0 208-208 0 0 32 208 0 0 208 32 0 0-208 208 0 0-32-208 0 0-192z"></path></svg>
+About the project				</h4>
+<p><em>Corpo em Cadeia</em> is an artistic and social project whose mission is to uphold the dignity and visibility of people deprived of their liberty, contributing to the humanisation of prisons and fostering critical and constructive reflection on the prison system.</p>
+<p>Rooted in artistic practices for social inclusion and transformation, the project brings together social justice, participatory art and psychosocial development. It draws on an ethical understanding of justice that recognises each person's uniqueness and their cultural and social context. From this perspective, freedom and responsibility are not merely individual matters, but are also shaped by the relationships between people and institutions.</p>
+<p>The project combines contemporary dance and Gestalt psychotherapy, making artistic experience a space for discovery, reflection and connection with others. The sessions serve as experimental laboratories, where the body and movement enable participants to explore individual and collective dynamics, opening up possibilities for encounter and transformation.</p>
+<h4>Background</h4>
+<p>Led by Companhia Olga Roriz, <a href="https://corpoemcadeia.com/" target="_blank" rel="noopener">the project</a> was launched in 2019 at Linhó Prison as part of the Calouste Gulbenkian Foundation’s PARTIS initiative. Following its first edition (2019–2022) and the presentation of the performance <a href="https://gulbenkian.pt/agenda/a-minha-historia-nao-e-igual-a-tua/?utm_source=chatgpt.com"><em>A Minha História Não é Igual à Tua</em></a> (My Story Is Not the Same as Yours) at the Calouste Gulbenkian Foundation’s Grand Auditorium in July 2022, its methodological and philosophical foundations were consolidated. Since then, Companhia Olga Roriz has continued the project at Linhó Prison (male prison population) and extended its activities to the Padre António Oliveira Educational Centre in Caxias (young people), with support from the Directorate-General for the Arts and the “la Caixa” Foundation since 2025.</p>
+<p>In October 2025, the Calouste Gulbenkian Foundation published Catarina Câmara’s book <a href="https://gulbenkian.pt/publications/corpoemcadeia-danca-prisao-e-gestalt/?utm_source=chatgpt.com"><em>corpoemcadeia – dança, prisão e gestalt</em></a> (corpoemcadeia – dance, prison and gestalt). At the end of that same year, <a href="https://corpoemcadeia-cc.com/" target="_blank" rel="noopener">the project</a> expanded its activities to Odemira and Tires prisons (female prison populations) and Vale de Judeus Prison (male prison population), led by Creative Connections with support from the Calouste Gulbenkian Foundation.</p>
+<h2 class="fcg-section__title" id="credits">
+			<span>Credits</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Close</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Artistic direction and creation</p>
+<p class="tw-font-serif tw-mb-0">Catarina Câmara</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Artistic direction and creation support</p>
+<p class="tw-font-serif tw-mb-0">Amélia Caldas</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Co-creation and performance</p>
+<p class="tw-font-serif tw-mb-0">Ápio Gomes,  Claudio Megi, Davi Chagas, Elves Oliveira, José Manuel Sá, Nilson Neto, Vilson Júnior e Wilson Gonçalves</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Costume design</p>
+<p class="tw-font-serif tw-mb-0">Catarina Câmara e Amélia Caldas</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Music selection</p>
+<p class="tw-font-serif tw-mb-0">Catarina Câmara e Amélia Caldas</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Lighting design</p>
+<p class="tw-font-serif tw-mb-0">Cristina Piedade</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Sound editing</p>
+<p class="tw-font-serif tw-mb-0">João Neca e Nuno Simões</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Sound recording and operation</p>
+<p class="tw-font-serif tw-mb-0">Nuno Simões</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Production</p>
+<p class="tw-font-serif tw-mb-0">João Pissarra e António Quadros Ferro</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Management</p>
+<p class="tw-font-serif tw-mb-0">Georgina Pires</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Production support</p>
+<p class="tw-font-serif tw-mb-0">Nuno Afonso e Daniela Casimiro</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Promoting organisation</p>
+<p class="tw-font-serif tw-mb-0">Companhia Olga Roriz</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Institutional partners</p>
+<p class="tw-font-serif tw-mb-0">Direção Geral de Reinserção e Serviços Prisionais, Fundação Calouste Gulbenkian,  Direção-Geral das Artes,  Fórum Europeu de Justiça Restaurativa, Instituto Gestalt de Florença, Instituto Politécnico de Santarém, Creative Connection, AND LAB: Arte-Pensamento &amp; Políticas da Convivência, Observatório Europeu das Prisões</p>
+<p class="tw-text-xs tw-mb-0">
+		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>
+<h2 class="section-title">
+		Read, Watch, Listen	</h2>
+<ul class="fcg-card__meta">
+								<li class="fcg-card__meta-item">
+					Article											/
+									</li>
+								<li class="fcg-card__meta-item">
+					Interview											/
+									</li>
+								<li class="fcg-card__meta-item">
+					11 min									</li>
+							</ul>
+<h3 class="fcg-card__title">
+				“We have to dive into violence”			</h3>
+<p class="fcg-card__description">
+					Catarina Câmara combines dance and Gestalt psychotherapy to reflect on freedom from the perspective of imprisonment. Her book corpoemcadeia, now published by the Gulbenkian Foundation, explores art, violence and humanity in movement.				</p>]]></description>
+            <content:encoded><![CDATA[<h2 class="assist">Event Slider</h2>
+<h4 class="assist">Date</h4>
+<ul class="fcg-event-schedule">
+					<li class="fcg-event-schedule__item">
+						<span x-cloak="" x-show="isCancelled()">
+							<span x-bind="sessionStartTime">
+								19:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Cancelled							</span>
+						</span>
+						<span x-cloak="" x-show="isSoldOut()">
+							<span x-bind="sessionStartTime">
+								19:00							</span>
+							/
+							<span class="tw-text-red-500">
+								Sold out							</span>
+						</span>
+						<span x-show="!isSoldOut()">
+															<span x-bind="sessionDuration">
+									Friday, 19:00								</span>
+													</span>
+					</li>
+				</ul>
+<h4 class="assist">Location</h4>
+<p>Calouste Gulbenkian Foundation</p>
+<h4 class="assist">Pricing</h4>
+<p class="tw-mb-3">Ticket collection, subject to room capacity (max. 2 per person):</p>
+<p>In-person – 2 hours before<br>
+Online – 2 days before (Cartão Gulbenkian Mais) and 1 day before (Cartão Gulbenkian), from 10:00.</p>
+<p>“<em>E se fosse (N)um outro lugar?</em> (What if it were somewhere else?) emerges from the collapse of certainties and the vertigo of imagining “tomorrow”.</p>
+<p>This performance is a poetic surrender to the crossroads of creation, to the detours and intervals that displace the body from desire and desire from waiting.</p>
+<p>We dance to dissolve the distance between this place and that other place.</p>
+<p>We dance to bring closer together what we pursue and what persists in finding us.”</p>
+<p>— Catarina Câmara</p>
+<h4 class="fcg-accordion__title tw-flex" id="about-the-project">
+					<svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M240 48l0-16-32 0 0 208-208 0 0 32 208 0 0 208 32 0 0-208 208 0 0-32-208 0 0-192z"></path></svg>
+About the project				</h4>
+<p><em>Corpo em Cadeia</em> is an artistic and social project whose mission is to uphold the dignity and visibility of people deprived of their liberty, contributing to the humanisation of prisons and fostering critical and constructive reflection on the prison system.</p>
+<p>Rooted in artistic practices for social inclusion and transformation, the project brings together social justice, participatory art and psychosocial development. It draws on an ethical understanding of justice that recognises each person's uniqueness and their cultural and social context. From this perspective, freedom and responsibility are not merely individual matters, but are also shaped by the relationships between people and institutions.</p>
+<p>The project combines contemporary dance and Gestalt psychotherapy, making artistic experience a space for discovery, reflection and connection with others. The sessions serve as experimental laboratories, where the body and movement enable participants to explore individual and collective dynamics, opening up possibilities for encounter and transformation.</p>
+<h4>Background</h4>
+<p>Led by Companhia Olga Roriz, <a href="https://corpoemcadeia.com/" target="_blank" rel="noopener">the project</a> was launched in 2019 at Linhó Prison as part of the Calouste Gulbenkian Foundation’s PARTIS initiative. Following its first edition (2019–2022) and the presentation of the performance <a href="https://gulbenkian.pt/agenda/a-minha-historia-nao-e-igual-a-tua/?utm_source=chatgpt.com"><em>A Minha História Não é Igual à Tua</em></a> (My Story Is Not the Same as Yours) at the Calouste Gulbenkian Foundation’s Grand Auditorium in July 2022, its methodological and philosophical foundations were consolidated. Since then, Companhia Olga Roriz has continued the project at Linhó Prison (male prison population) and extended its activities to the Padre António Oliveira Educational Centre in Caxias (young people), with support from the Directorate-General for the Arts and the “la Caixa” Foundation since 2025.</p>
+<p>In October 2025, the Calouste Gulbenkian Foundation published Catarina Câmara’s book <a href="https://gulbenkian.pt/publications/corpoemcadeia-danca-prisao-e-gestalt/?utm_source=chatgpt.com"><em>corpoemcadeia – dança, prisão e gestalt</em></a> (corpoemcadeia – dance, prison and gestalt). At the end of that same year, <a href="https://corpoemcadeia-cc.com/" target="_blank" rel="noopener">the project</a> expanded its activities to Odemira and Tires prisons (female prison populations) and Vale de Judeus Prison (male prison population), led by Creative Connections with support from the Calouste Gulbenkian Foundation.</p>
+<h2 class="fcg-section__title" id="credits">
+			<span>Credits</span>
+
+						<button @click="open = ! open" class="button-text fcg-collapse-button tw-text-lg tw-static">
+				<span x-show="open" class="assist">Close</span>
+				<span x-show="!open" class="assist">Open</span>
+				<span x-show="open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 89.4l11.3 11.3 208 208 11.3 11.3-22.6 22.6-11.3-11.3-196.7-196.7-196.7 196.7-11.3 11.3-22.6-22.6 11.3-11.3 208-208 11.3-11.3z"></path></svg>
+</span>
+				<span x-show="!open"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 448 512" aria-hidden="true">
+		<path d="M224.1 422.6l11.3-11.3 208-208 11.3-11.3-22.6-22.6-11.3 11.3-196.7 196.7-196.7-196.7-11.3-11.3-22.6 22.6 11.3 11.3 208 208 11.3 11.3z"></path></svg>
+</span>
+			</button>
+			
+		</h2>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Artistic direction and creation</p>
+<p class="tw-font-serif tw-mb-0">Catarina Câmara</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Artistic direction and creation support</p>
+<p class="tw-font-serif tw-mb-0">Amélia Caldas</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Co-creation and performance</p>
+<p class="tw-font-serif tw-mb-0">Ápio Gomes,  Claudio Megi, Davi Chagas, Elves Oliveira, José Manuel Sá, Nilson Neto, Vilson Júnior e Wilson Gonçalves</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Costume design</p>
+<p class="tw-font-serif tw-mb-0">Catarina Câmara e Amélia Caldas</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Music selection</p>
+<p class="tw-font-serif tw-mb-0">Catarina Câmara e Amélia Caldas</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Lighting design</p>
+<p class="tw-font-serif tw-mb-0">Cristina Piedade</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Sound editing</p>
+<p class="tw-font-serif tw-mb-0">João Neca e Nuno Simões</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Sound recording and operation</p>
+<p class="tw-font-serif tw-mb-0">Nuno Simões</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Production</p>
+<p class="tw-font-serif tw-mb-0">João Pissarra e António Quadros Ferro</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Management</p>
+<p class="tw-font-serif tw-mb-0">Georgina Pires</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Production support</p>
+<p class="tw-font-serif tw-mb-0">Nuno Afonso e Daniela Casimiro</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Promoting organisation</p>
+<p class="tw-font-serif tw-mb-0">Companhia Olga Roriz</p>
+<p class="tw-font-sans tw-text-lg tw-mb-3xs">Institutional partners</p>
+<p class="tw-font-serif tw-mb-0">Direção Geral de Reinserção e Serviços Prisionais, Fundação Calouste Gulbenkian,  Direção-Geral das Artes,  Fórum Europeu de Justiça Restaurativa, Instituto Gestalt de Florença, Instituto Politécnico de Santarém, Creative Connection, AND LAB: Arte-Pensamento &amp; Políticas da Convivência, Observatório Europeu das Prisões</p>
+<p class="tw-text-xs tw-mb-0">
+		The Calouste Gulbenkian Foundation reserves the right to collect and keep records of images, sounds and voice for the diffusion and preservation of the memory of its cultural and artistic activity. For further information, please contact us through the <a href="https://gulbenkian.pt/en/information-request/">Information Request</a> form.	</p>
+<h2 class="section-title">
+		Read, Watch, Listen	</h2>
+<ul class="fcg-card__meta">
+								<li class="fcg-card__meta-item">
+					Article											/
+									</li>
+								<li class="fcg-card__meta-item">
+					Interview											/
+									</li>
+								<li class="fcg-card__meta-item">
+					11 min									</li>
+							</ul>
+<h3 class="fcg-card__title">
+				“We have to dive into violence”			</h3>
+<p class="fcg-card__description">
+					Catarina Câmara combines dance and Gestalt psychotherapy to reflect on freedom from the perspective of imprisonment. Her book corpoemcadeia, now published by the Gulbenkian Foundation, explores art, violence and humanity in movement.				</p>]]></content:encoded>
+            <enclosure url="https://gulbenkian.pt/wp-content/uploads/2026/12/DSC03171_Miguel-Afonso_4x3-1-576x432.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Gulbenkian Orchestra Soloists 25 Jan 2027 / 20:00]]></title>
