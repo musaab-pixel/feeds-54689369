@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"الأونروا في سوريا (Google News)\" (type: googlenews)",
     "items": [
         {
+            "id": "56f915e46b9eaaf8d65688fe0a989d344985877b2d4ad3337d9369459edb7358",
+            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGhia092MlFVTnJ5cUpvZWJSNnk4MXhidnoxSkZ1MXZ1N0JaZUktNEo2TTFMQnBKRlY5Uk1TcTlkZV9uWDlOV1JIN21WZU9Qa3pVU3JNZjhBWWVYczRxM1BMWUZ0WDFLTnFSdlpPS0ZGYTBCNl9ua1pXd0FENXNuaUM0ZHZ6QTd2?oc=5\" target=\"_blank\">الأونروا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">تلفزيون سوريا</font>",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGhia092MlFVTnJ5cUpvZWJSNnk4MXhidnoxSkZ1MXZ1N0JaZUktNEo2TTFMQnBKRlY5Uk1TcTlkZV9uWDlOV1JIN21WZU9Qa3pVU3JNZjhBWWVYczRxM1BMWUZ0WDFLTnFSdlpPS0ZGYTBCNl9ua1pXd0FENXNuaUM0ZHZ6QTd2?oc=5",
+            "title": "الأونروا - تلفزيون سوريا",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGhia092MlFVTnJ5cUpvZWJSNnk4MXhidnoxSkZ1MXZ1N0JaZUktNEo2TTFMQnBKRlY5Uk1TcTlkZV9uWDlOV1JIN21WZU9Qa3pVU3JNZjhBWWVYczRxM1BMWUZ0WDFLTnFSdlpPS0ZGYTBCNl9ua1pXd0FENXNuaUM0ZHZ6QTd2?oc=5\" target=\"_blank\">الأونروا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">تلفزيون سوريا</font>",
+            "date_modified": "2026-12-30T18:38:19.000Z",
+            "author": {
+                "name": "تلفزيون سوريا"
+            }
+        },
+        {
             "id": "6b32bd0f13c2f3fe6a0b62c40151d92d7cd5e3b010c07ea6ba6924df042c28a2",
             "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiiwRBVV95cUxQWk9MbUQ0cmluSzh3TXFpZ2hRcjlsQWliN2Y1LS1adzk2WjUtMXVjOEJkbEpVbDV4UldOR2NIc0xONVlGS0JKXzNhSDd4a1cxT1k1RFo0TTRJbnBtcVBKc3NjdEhFTTB2TE9Dam1nOWNteW9FTWRLQ2MtZFRUMEVRQUZNeVJyenNYWUFiQWNMc25NSFhhUk81Vllzc3QzeFVFUHphTUQ4UlBHNzJfMlduMkJ3SWNUMTFIQjgyYmE3MmhzMnlZVjJHeXJJQzNsYjN3bFEtbWxiMnE4N2xOQ1UzdEthV3FTU0k0VXZhZUx0NnF4Q0dOS3NxcHpkLWNXS3pNOHBXV0lqc29kRGgtWVFmOGQyUngtXzNrT2R0SWE4R0F1RnMySmdTM1VaOE44UzdXOFVQRmtmT0MxYkJfMnVMd0YzNUc2dlJEVUxiR0VlUEJtVVdIN3k2VDFIemMtbGhSS2ltYzN3WVlIalNRQlhFWFJwVmp5ZzBkQ3lsUnNJQXZTQnlrV2M2UC1RcEZFQmFjMFd4UWFmdWZvbmFmQ2RMem9JUGNOeXhZQlI5bWs3d044QWNwTzV4OEk2Mml4djJUQWV0RFV4aDR5SnExdVZZVHpTZkNYWUpyV1NDTzItMmlqVkRZV3FKS3dnSlRJZV9lZlBBYWFZN1pxOHJndzN4c2N2UkFZWUwybHA0?oc=5\" target=\"_blank\">إيطاليا تتبرع بـ(3) مليون يورو لخدمات \"الأونروا\" في الضفة الغربية وسوريا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">أمد للإعلام</font>",
             "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxQWk9MbUQ0cmluSzh3TXFpZ2hRcjlsQWliN2Y1LS1adzk2WjUtMXVjOEJkbEpVbDV4UldOR2NIc0xONVlGS0JKXzNhSDd4a1cxT1k1RFo0TTRJbnBtcVBKc3NjdEhFTTB2TE9Dam1nOWNteW9FTWRLQ2MtZFRUMEVRQUZNeVJyenNYWUFiQWNMc25NSFhhUk81Vllzc3QzeFVFUHphTUQ4UlBHNzJfMlduMkJ3SWNUMTFIQjgyYmE3MmhzMnlZVjJHeXJJQzNsYjN3bFEtbWxiMnE4N2xOQ1UzdEthV3FTU0k0VXZhZUx0NnF4Q0dOS3NxcHpkLWNXS3pNOHBXV0lqc29kRGgtWVFmOGQyUngtXzNrT2R0SWE4R0F1RnMySmdTM1VaOE44UzdXOFVQRmtmT0MxYkJfMnVMd0YzNUc2dlJEVUxiR0VlUEJtVVdIN3k2VDFIemMtbGhSS2ltYzN3WVlIalNRQlhFWFJwVmp5ZzBkQ3lsUnNJQXZTQnlrV2M2UC1RcEZFQmFjMFd4UWFmdWZvbmFmQ2RMem9JUGNOeXhZQlI5bWs3d044QWNwTzV4OEk2Mml4djJUQWV0RFV4aDR5SnExdVZZVHpTZkNYWUpyV1NDTzItMmlqVkRZV3FKS3dnSlRJZV9lZlBBYWFZN1pxOHJndzN4c2N2UkFZWUwybHA0?oc=5",
@@ -2191,17 +2202,6 @@
             "date_modified": "2026-07-01T07:00:00.000Z",
             "author": {
                 "name": "بوابة اللاجئين الفلسطينيين"
-            }
-        },
-        {
-            "id": "331276b0244aae299bc0d38e6f9929863a5e27c7e8d44de4b32a7f4b447bc87d",
-            "content_html": "<a href=\"https://news.google.com/rss/articles/CBMiogNBVV95cUxNckZrY1JxTUhaSzR5RnIxRW9MV1k1TTIycUJ5eUFHZGxFV3NacE41UmVGWjYyQU01d0VIT2xtX1VRbkFJVUFIUTZjNVVxQU5qb0luVTJUYW9KNFZtQ0xxYk9BbmtQTjRfQUpuSl9DLU1CR2FHTmdBbk9qbkFOclRUNXhYRTdsWHNGV1NHQ25ubGh4cFZSTWJkSlNSaXdYdFg1eGkweVNYYU5valFBaU5OZjVPV2plOGtidHZuTm9SM1ZPZVM4aWQ3OHY1enpOZnJpZ2NlWW5rbE1IWkxCUUs4SXRFUk1mUkJyZWZVUVlsSGRCdHZBbGxtUmYzTHVhQ1RqczhmU25DdHF6ekg2TlFoZ1JmTUlFZXEzejhqWVF2RTdsemRqM0xRSUpyOVlCV0pudFhOWlByR09PSGl4dFZTU3JkdFNaYmduYld5cFI0ZkxXLXZ0WjdWOVZnOWp1em5iUnA1X3FHdHVXQlRqVXpGLUdIRXRtM3JZSWotZENyREU4TXROMG41ejluckU2Xy1mQTh1ZUp4a3BmdlBGUUJQQkhR?oc=5\" target=\"_blank\">\"أونروا\" تتلقى مليون يورو من إيطاليا لدعم لاجئ سوريا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">وكالة الرأي الفلسطينية -</font>",
-            "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNckZrY1JxTUhaSzR5RnIxRW9MV1k1TTIycUJ5eUFHZGxFV3NacE41UmVGWjYyQU01d0VIT2xtX1VRbkFJVUFIUTZjNVVxQU5qb0luVTJUYW9KNFZtQ0xxYk9BbmtQTjRfQUpuSl9DLU1CR2FHTmdBbk9qbkFOclRUNXhYRTdsWHNGV1NHQ25ubGh4cFZSTWJkSlNSaXdYdFg1eGkweVNYYU5valFBaU5OZjVPV2plOGtidHZuTm9SM1ZPZVM4aWQ3OHY1enpOZnJpZ2NlWW5rbE1IWkxCUUs4SXRFUk1mUkJyZWZVUVlsSGRCdHZBbGxtUmYzTHVhQ1RqczhmU25DdHF6ekg2TlFoZ1JmTUlFZXEzejhqWVF2RTdsemRqM0xRSUpyOVlCV0pudFhOWlByR09PSGl4dFZTU3JkdFNaYmduYld5cFI0ZkxXLXZ0WjdWOVZnOWp1em5iUnA1X3FHdHVXQlRqVXpGLUdIRXRtM3JZSWotZENyREU4TXROMG41ejluckU2Xy1mQTh1ZUp4a3BmdlBGUUJQQkhR?oc=5",
-            "title": "\"أونروا\" تتلقى مليون يورو من إيطاليا لدعم لاجئ سوريا - وكالة الرأي الفلسطينية -",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogNBVV95cUxNckZrY1JxTUhaSzR5RnIxRW9MV1k1TTIycUJ5eUFHZGxFV3NacE41UmVGWjYyQU01d0VIT2xtX1VRbkFJVUFIUTZjNVVxQU5qb0luVTJUYW9KNFZtQ0xxYk9BbmtQTjRfQUpuSl9DLU1CR2FHTmdBbk9qbkFOclRUNXhYRTdsWHNGV1NHQ25ubGh4cFZSTWJkSlNSaXdYdFg1eGkweVNYYU5valFBaU5OZjVPV2plOGtidHZuTm9SM1ZPZVM4aWQ3OHY1enpOZnJpZ2NlWW5rbE1IWkxCUUs4SXRFUk1mUkJyZWZVUVlsSGRCdHZBbGxtUmYzTHVhQ1RqczhmU25DdHF6ekg2TlFoZ1JmTUlFZXEzejhqWVF2RTdsemRqM0xRSUpyOVlCV0pudFhOWlByR09PSGl4dFZTU3JkdFNaYmduYld5cFI0ZkxXLXZ0WjdWOVZnOWp1em5iUnA1X3FHdHVXQlRqVXpGLUdIRXRtM3JZSWotZENyREU4TXROMG41ejluckU2Xy1mQTh1ZUp4a3BmdlBGUUJQQkhR?oc=5\" target=\"_blank\">\"أونروا\" تتلقى مليون يورو من إيطاليا لدعم لاجئ سوريا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">وكالة الرأي الفلسطينية -</font>",
-            "date_modified": "2026-07-01T07:00:00.000Z",
-            "author": {
-                "name": "وكالة الرأي الفلسطينية -"
             }
         }
     ]
