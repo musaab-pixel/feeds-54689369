@@ -5,6 +5,17 @@
     "description": "RSS Factory feed \"francophonie.org\" (type: native)",
     "items": [
         {
+            "id": "7e286bbf5e085d9a5999c83d82fa90ba9900a507b4f2e9a692bb1442bb9c90f1",
+            "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Madagascar s'inspire de la transition au Gabon</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">mer 30/12/2026 - 11:03</span>\n",
+            "url": "https://www.francophonie.org/madagascar-sinspire-de-la-transition-au-gabon-8850",
+            "title": "Madagascar s'inspire de la transition au Gabon",
+            "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Madagascar s'inspire de la transition au Gabon</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">mer 30/12/2026 - 11:03</span>\n",
+            "date_modified": "2026-12-30T11:03:32.000Z",
+            "author": {
+                "name": "skanderh"
+            }
+        },
+        {
             "id": "56b6f2b81c5ee16e390e7c54e681f7d8d0f6a5311d2d91cb6e351d3a1e8e12af",
             "content_html": "<span class=\"field field--name-title field--type-string field--label-hidden\">Gabon : 300 jeunes formés aux métiers du numérique à Libreville et Port-Gentil</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>skanderh</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\">mar 15/12/2026 - 16:01</span>\n",
             "url": "https://www.francophonie.org/gabon-300-jeunes-formes-aux-metiers-du-numerique-a-libreville-et-port-gentil-8849",
@@ -2188,17 +2199,6 @@
             "url": "https://www.francophonie.org/laos-accompagner-levolution-des-pratiques-denseignement-du-fle-8629",
             "title": "Laos : accompagner l’évolution des pratiques d’enseignement du FLE",
             "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Laos : accompagner l’évolution des pratiques d’enseignement du FLE</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/index.php/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-24T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">lun 24/08/2026 - 15:43</span>\n",
-            "date_modified": "2026-08-24T15:43:13.000Z",
-            "author": {
-                "name": "skanderh"
-            }
-        },
-        {
-            "id": "9c2b58f8827e77ef31292da78b082c1213214106ea1ce62584375848f7adf570",
-            "content_html": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Madagascar : Quand l'identité juridique devient un tremplin vers l'emploi</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/index.php/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-24T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">lun 24/08/2026 - 15:43</span>\n",
-            "url": "https://www.francophonie.org/madagascar-quand-lidentite-juridique-devient-un-tremplin-vers-lemploi-8628",
-            "title": "Madagascar : Quand l'identité juridique devient un tremplin vers l'emploi",
-            "summary": "<span property=\"schema:name\" class=\"field field--name-title field--type-string field--label-hidden\">Madagascar : Quand l'identité juridique devient un tremplin vers l'emploi</span>\n<span rel=\"schema:author\" class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"\" about=\"https://www.francophonie.org/index.php/user/40\" typeof=\"schema:Person\" property=\"schema:name\" datatype=\"\" xml:lang=\"\">skanderh</span></span>\n<span property=\"schema:dateCreated\" content=\"2026-08-24T15:43:13+00:00\" class=\"field field--name-created field--type-created field--label-hidden\">lun 24/08/2026 - 15:43</span>\n",
             "date_modified": "2026-08-24T15:43:13.000Z",
             "author": {
                 "name": "skanderh"
