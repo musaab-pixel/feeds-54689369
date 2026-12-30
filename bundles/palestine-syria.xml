@@ -4,10 +4,19 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Wed, 30 Dec 2026 13:03:43 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 14:02:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
+        <item>
+            <title><![CDATA[UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw]]></title>
+            <link>https://news.un.org/feed/view/en/story/2026/12/1169088</link>
+            <guid isPermaLink="false">38b3bde889806717938a96af8b0c0d87f1a545ee0c5314aec1782fe2d434cde8</guid>
+            <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp;]]></description>
+            <content:encoded><![CDATA[The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp;]]></content:encoded>
+            <enclosure url="https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/06-01-2026-UNIFIL-Lebanon-03.jpg/image560x340cropped.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[مقتل حسام الخطيب برصاص مجهولين في مخيم اليرموك]]></title>
             <link>https://actionpal.org.uk/post/999138529</link>
@@ -2992,16 +3001,6 @@ function init(){q(document,'.mfx').forEach(function(c){
 <p>وأكدت النقاشات، رغم القيود المفروضة على التمويل، أهمية تعزيز التواصل وضمان حصول اللاجئين على معلومات واضحة وفي الوقت المناسب، وتحويل ملاحظات المجتمعات المحلية إلى إجراءات ملموسة، كما حدد المشاركون الأولويات وخطوات المتابعة لتحسين المساءلة عبر برامج الأونروا ومناطق عملها.</p>
 <p>وشددت الأونروا على أن المساءلة لا تقتصر على الاستماع فحسب، بل تعني أيضاً إظهار الاحترام والاستجابة للملاحظات وتحسين الخدمات وإبقاء المجتمعات المحلية على اطلاع مستمر.</p>]]></content:encoded>
             <enclosure url="https://actionpal.org.uk/wp-content/uploads/2026/12/1-2.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[في مثل هذا اليوم عام 2012 ارتكبت قوات النظام البائد مجزرة في حي دير بعلبة بحمص…]]></title>
-            <link>https://t.me/HalabTodayTV/144544</link>
-            <guid isPermaLink="false">15f5f5c10c6bf39be32a25e0ffa2ffd0acb1ad45be11b7996bf74671eab58fee</guid>
-            <pubDate>Tue, 29 Dec 2026 09:06:49 GMT</pubDate>
-            <description><![CDATA[في مثل هذا اليوم عام 2012 ارتكبت قوات النظام البائد مجزرة في حي دير بعلبة بحمص عقب حملة عسكرية وحصار أسفرا عن استشهاد أكثر من 243 شخصًا<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9187.png')"><b>👇</b></i><br><a href="https://t.me/HalabTodayTV" target="_blank">@HalabTodayTV</a>]]></description>
-            <content:encoded><![CDATA[في مثل هذا اليوم عام 2012 ارتكبت قوات النظام البائد مجزرة في حي دير بعلبة بحمص عقب حملة عسكرية وحصار أسفرا عن استشهاد أكثر من 243 شخصًا<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9187.png')"><b>👇</b></i><br><a href="https://t.me/HalabTodayTV" target="_blank">@HalabTodayTV</a>]]></content:encoded>
-            <author>Halab Today TV قناة حلب اليوم</author>
-            <enclosure url="https://cdn4.telesco.pe/file/nPw7LnbLCNvxlWbXFksZcUobeq3OAW2dUBQNUTM6slAo5xJrzhNqQpKC0nvkEmVPHLfG0d7yrIFWDLbuzwXLsEdCp2inmZPO1K-qRd4IrVdn3rtQUlouGZzUGJsbM3Tb92R22DHJ9JxAqEVfZaZJO5N51AvFVyiF4KXCuCfCdP3Y4AFHdX0RGGXbGjyAee2KDSHr16glzaYcMXGZ-h-PWcQDbt_BALDh0ehkpDCesPn5_cR_84JeYm6_RjyuoadXM6eQrFzzOuwcl23Iw5sU_Rtq4vD-eKahz9Sj-cTo82AOPgjKu-dJYdbgUSGqBhJUPq7kK3gK_slsKK2-RRnRKw.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
