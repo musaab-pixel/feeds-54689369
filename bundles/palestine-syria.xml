@@ -4,7 +4,7 @@
         <title>فلسطينيو سوريا — كل المصادر (All Sources)</title>
         <link>https://miftah.media/</link>
         <description>RSS Factory feed "فلسطينيو سوريا — كل المصادر (All Sources)" (type: bundle)</description>
-        <lastBuildDate>Wed, 30 Dec 2026 11:18:22 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 13:03:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -2645,6 +2645,15 @@ function init(){q(document,'.mfx').forEach(function(c){
             <author>الجزيرة عاجل</author>
         </item>
         <item>
+            <title><![CDATA[World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis]]></title>
+            <link>https://news.un.org/feed/view/en/story/2026/12/1169087</link>
+            <guid isPermaLink="false">875877349a0c0e880acf17aeda6c983af45aa45d23d9a9978c9523a4b5a0f7cb</guid>
+            <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp;]]></description>
+            <content:encoded><![CDATA[The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp;]]></content:encoded>
+            <enclosure url="https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[هيئة عمليات التجارة البحرية البريطانية: بلاغ عن حادث على بعد 42 ميلا بحريا جنوب…]]></title>
             <link>https://t.me/aljazeeraBrk/252141</link>
             <guid isPermaLink="false">6fc20a59ac66f10f3889f95ccf96b9a6a26784a6a8131468d1fecb7f8d3822a0</guid>
@@ -2993,15 +3002,6 @@ function init(){q(document,'.mfx').forEach(function(c){
             <content:encoded><![CDATA[في مثل هذا اليوم عام 2012 ارتكبت قوات النظام البائد مجزرة في حي دير بعلبة بحمص عقب حملة عسكرية وحصار أسفرا عن استشهاد أكثر من 243 شخصًا<br><br>لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا<i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9187.png')"><b>👇</b></i><br><a href="https://t.me/HalabTodayTV" target="_blank">@HalabTodayTV</a>]]></content:encoded>
             <author>Halab Today TV قناة حلب اليوم</author>
             <enclosure url="https://cdn4.telesco.pe/file/nPw7LnbLCNvxlWbXFksZcUobeq3OAW2dUBQNUTM6slAo5xJrzhNqQpKC0nvkEmVPHLfG0d7yrIFWDLbuzwXLsEdCp2inmZPO1K-qRd4IrVdn3rtQUlouGZzUGJsbM3Tb92R22DHJ9JxAqEVfZaZJO5N51AvFVyiF4KXCuCfCdP3Y4AFHdX0RGGXbGjyAee2KDSHr16glzaYcMXGZ-h-PWcQDbt_BALDh0ehkpDCesPn5_cR_84JeYm6_RjyuoadXM6eQrFzzOuwcl23Iw5sU_Rtq4vD-eKahz9Sj-cTo82AOPgjKu-dJYdbgUSGqBhJUPq7kK3gK_slsKK2-RRnRKw.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[وزير الخارجية الإيراني: أعتقد أن نتائج محادثات الوفد العراقي في طهران أسهمت في…]]></title>
-            <link>https://t.me/aljazeeraBrk/252126</link>
-            <guid isPermaLink="false">5b68e6e712b9c700fe29387d7c2f70e688b74d9ad2741823b871853bffd8d22b</guid>
-            <pubDate>Tue, 29 Dec 2026 08:48:02 GMT</pubDate>
-            <description><![CDATA[وزير الخارجية الإيراني: أعتقد أن نتائج محادثات الوفد العراقي في طهران أسهمت في تعزيز الهدوء والاستقرار بالعراق]]></description>
-            <content:encoded><![CDATA[وزير الخارجية الإيراني: أعتقد أن نتائج محادثات الوفد العراقي في طهران أسهمت في تعزيز الهدوء والاستقرار بالعراق]]></content:encoded>
-            <author>الجزيرة عاجل</author>
         </item>
     </channel>
 </rss>
