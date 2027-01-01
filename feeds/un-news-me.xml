@@ -4,7 +4,7 @@
         <title>UN News — Middle East</title>
         <link>https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml</link>
         <description>RSS Factory feed "UN News — Middle East" (type: native)</description>
-        <lastBuildDate>Fri, 01 Jan 2027 14:53:05 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 15:35:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>rss-factory</generator>
         <language>ar</language>
@@ -16,6 +16,15 @@
             <description><![CDATA[Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.]]></description>
             <content:encoded><![CDATA[Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.]]></content:encoded>
             <enclosure url="https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/31-12-2026_FAO_Gaza_Farmer_Support_Cabbage.jpg/image560x340cropped.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Gaza and West Bank: Palestinians still facing death and violence]]></title>
+            <link>https://news.un.org/feed/view/en/story/2026/12/1169096</link>
+            <guid isPermaLink="false">69d91dd01d7a8d22013d5d4f8ea19804b52453c9b466f23fa7ff6c5b27e22f6e</guid>
+            <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.]]></description>
+            <content:encoded><![CDATA[The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.]]></content:encoded>
+            <enclosure url="https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/24-12-2026-UNICEF-Gaza-05.jpg/image560x340cropped.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw]]></title>
